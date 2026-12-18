@@ -1,0 +1,5 @@
+a battery demand forecaster to be developed. features and attributes includes , 
+-a trend based forecaster , with variable such as weather, summer and winter. 
+-a factor based forecaster with variables such as region, Electric tariff / fuel adjustment charges , load shedding schedule , lithium import tax , government subsidies. 
+this is centered around pakistan so factor are linked to it.
+both online and offline sales data will be considered. 
