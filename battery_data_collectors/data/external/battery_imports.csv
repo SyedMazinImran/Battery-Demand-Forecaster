@@ -1,22 +1,45 @@
-year,hs_code,product,import_value_usd,net_weight_kg,quantity
-2019,850710,"lead-acid, engine starting",989123.385,341322.312,147922.0
-2020,850710,"lead-acid, engine starting",918190.654,307323.608,47276.0
-2021,850710,"lead-acid, engine starting",1716393.069,548719.608,26252.0
-2022,850710,"lead-acid, engine starting",2812863.832,863285.426,33049.0
-2023,850710,"lead-acid, engine starting",2399161.47,708430.293,100989.0
-2024,850710,"lead-acid, engine starting",2842882.519,899905.55,139320.0
-2025,850710,"lead-acid, engine starting",1742642.023,539360.46,184473.0
-2019,850720,"lead-acid, other",46549614.315,12086071.369,1985326.0
-2020,850720,"lead-acid, other",18913675.632,0.0,1091819.0
-2021,850720,"lead-acid, other",20624704.519,5177267.597,632647.0
-2022,850720,"lead-acid, other",19814317.357,4626994.543,573933.0
-2023,850720,"lead-acid, other",13339823.486,3033575.022,1141446.0
-2024,850720,"lead-acid, other",13856795.43,3228060.686,2729316.0
-2025,850720,"lead-acid, other",14911394.819,3405166.217,3582822.0
-2019,850760,lithium-ion,22255318.265,364987.654,692084.0
-2020,850760,lithium-ion,32736328.666,514789.384,1092781.0
-2021,850760,lithium-ion,76862339.527,1228130.069,2925144.0
-2022,850760,lithium-ion,74941228.806,1260313.545,1872987.0
-2023,850760,lithium-ion,40314422.169,658063.344,6327446.0
-2024,850760,lithium-ion,60107956.481,1190502.347,10029183.0
-2025,850760,lithium-ion,171858306.53,4122797.831,16544660.0
+year,hs_code,product,import_value_usd,net_weight_kg,quantity,is_qty_estimated,alt_qty,alt_qty_unit_code,is_alt_qty_estimated,is_net_weight_estimated,gross_weight_kg,is_gross_weight_estimated,cif_value_usd,fob_value_usd,legacy_estimation_flag,is_reported,is_aggregate,qty_unit_code
+2015,850650,lithium (primary cells),3528461.0,38575.0,757275.0,False,,-1,False,True,,False,3528461.0,,4,True,False,5
+2016,850650,lithium (primary cells),3474082.0,47432.0,580415.0,False,,-1,False,True,,False,3474082.0,,4,True,False,5
+2017,850650,lithium (primary cells),3545035.187,55725.15,549719.0,False,549719.0,5,False,True,,False,3545035.187,,0,False,True,5
+2018,850650,lithium (primary cells),4430247.841,,756624.0,False,756624.0,5,False,True,,False,4430247.841,,0,False,True,5
+2019,850650,lithium (primary cells),3745666.287,60510.402,641373.0,False,641373.0,5,False,True,0.0,False,3745666.287,,4,False,True,5
+2020,850650,lithium (primary cells),2261673.27,36888.597,606219.888,True,606218.0,5,False,True,0.0,False,2261673.27,0.0,6,False,True,5
+2021,850650,lithium (primary cells),1536499.035,23575.742,484687.0,False,484687.0,5,False,True,0.0,False,1536499.035,0.0,4,False,True,5
+2022,850650,lithium (primary cells),3515834.712,49538.101,1576903.0,False,1576903.0,5,False,True,0.0,False,3515834.712,,4,False,True,5
+2023,850650,lithium (primary cells),2320745.847,31435.074,3781383.0,False,3781383.0,5,False,True,0.0,False,2320745.847,,4,False,True,5
+2024,850650,lithium (primary cells),3708493.285,52439.731,5840966.0,False,5840966.0,5,False,True,0.0,False,3708493.285,,4,False,True,5
+2025,850650,lithium (primary cells),4376934.209,,6853067.0,False,6853067.0,5,False,False,0.0,False,4376934.209,,0,False,True,5
+2015,850710,"lead-acid, engine starting",298304.0,94581.0,12734.0,False,,-1,False,True,,False,298304.0,,4,True,False,5
+2016,850710,"lead-acid, engine starting",3380191.0,1241377.0,122729.0,True,,-1,False,True,,False,3380191.0,,6,True,False,5
+2017,850710,"lead-acid, engine starting",4827680.316,1642876.814,233680.0,False,233680.0,5,False,True,,False,4827680.316,,0,False,True,5
+2018,850710,"lead-acid, engine starting",742924.762,232802.658,89504.0,False,89504.0,5,False,True,,False,742924.762,,0,False,True,5
+2019,850710,"lead-acid, engine starting",989123.385,341322.312,147922.0,False,147922.0,5,False,True,0.0,False,989123.385,,4,False,True,5
+2020,850710,"lead-acid, engine starting",918190.654,307323.608,47276.0,False,47276.0,5,False,True,0.0,False,918190.654,0.0,4,False,True,5
+2021,850710,"lead-acid, engine starting",1716393.069,548719.608,26252.0,False,26252.0,5,False,True,0.0,False,1716393.069,0.0,4,False,True,5
+2022,850710,"lead-acid, engine starting",2812863.832,863285.426,33049.0,False,33049.0,5,False,True,0.0,False,2812863.832,,4,False,True,5
+2023,850710,"lead-acid, engine starting",2399161.47,708430.293,100989.0,False,100989.0,5,False,True,0.0,False,2399161.47,,4,False,True,5
+2024,850710,"lead-acid, engine starting",2842882.519,899905.55,139320.0,False,139320.0,5,False,True,0.0,False,2842882.519,,4,False,True,5
+2025,850710,"lead-acid, engine starting",1742642.023,539360.46,184473.0,False,184473.0,5,False,True,0.0,False,1742642.023,,4,False,True,5
+2015,850720,"lead-acid, other",59323371.0,13885312.0,2019035.0,False,,-1,False,True,,False,59323371.0,,4,True,False,5
+2016,850720,"lead-acid, other",59353600.0,15550711.0,1939334.0,False,,-1,False,True,,False,59353600.0,,4,True,False,5
+2017,850720,"lead-acid, other",60602799.472,,2292584.0,False,2292584.0,5,False,True,,False,60602799.472,,0,False,True,5
+2018,850720,"lead-acid, other",43511984.43,10216758.083,2055136.0,False,2055136.0,5,False,True,,False,43511984.43,,0,False,True,5
+2019,850720,"lead-acid, other",46549614.315,12086071.369,1985326.0,False,1985326.0,5,False,True,0.0,False,46549614.315,,4,False,True,5
+2020,850720,"lead-acid, other",18913675.632,0.0,1091819.0,False,1091819.0,5,False,True,0.0,False,18913675.632,0.0,4,False,True,5
+2021,850720,"lead-acid, other",20624704.519,5177267.597,632647.0,False,632647.0,5,False,True,0.0,False,20624704.519,0.0,4,False,True,5
+2022,850720,"lead-acid, other",19814317.357,4626994.543,573933.0,False,573933.0,5,False,True,0.0,False,19814317.357,,4,False,True,5
+2023,850720,"lead-acid, other",13339823.486,3033575.022,1141446.0,False,1141446.0,5,False,True,0.0,False,13339823.486,,4,False,True,5
+2024,850720,"lead-acid, other",13856795.43,3228060.686,2729316.0,False,2729316.0,5,False,True,0.0,False,13856795.43,,4,False,True,5
+2025,850720,"lead-acid, other",14911394.819,3405166.217,3582822.0,False,3582822.0,5,False,True,0.0,False,14911394.819,,4,False,True,5
+2015,850760,lithium-ion,1320323.0,15741.0,47200.0,True,,-1,False,True,,False,1320323.0,,6,True,False,5
+2016,850760,lithium-ion,5533971.0,79508.0,157162.0,False,,-1,False,True,,False,5533971.0,,4,True,False,5
+2017,850760,lithium-ion,4275412.81,72401.868,120892.0,False,120892.0,5,False,True,,False,4275412.81,,0,False,True,5
+2018,850760,lithium-ion,9213990.723,150774.867,250465.0,False,250465.0,5,False,True,,False,9213990.723,,0,False,True,5
+2019,850760,lithium-ion,22255318.265,364987.654,692084.0,False,692084.0,5,False,True,0.0,False,22255318.265,,4,False,True,5
+2020,850760,lithium-ion,32736328.666,514789.384,1092781.0,False,1092781.0,5,False,True,0.0,False,32736328.666,0.0,4,False,True,5
+2021,850760,lithium-ion,76862339.527,1228130.069,2925144.0,False,2925144.0,5,False,True,0.0,False,76862339.527,0.0,4,False,True,5
+2022,850760,lithium-ion,74941228.806,1260313.545,1872987.0,False,1872987.0,5,False,True,0.0,False,74941228.806,,4,False,True,5
+2023,850760,lithium-ion,40314422.169,658063.344,6327446.0,False,6327446.0,5,False,True,0.0,False,40314422.169,,4,False,True,5
+2024,850760,lithium-ion,60107956.481,1190502.347,10029183.0,False,10029183.0,5,False,True,0.0,False,60107956.481,,4,False,True,5
+2025,850760,lithium-ion,171858306.53,4122797.831,16544660.0,False,16544660.0,5,False,True,0.0,False,171858306.53,,4,False,True,5

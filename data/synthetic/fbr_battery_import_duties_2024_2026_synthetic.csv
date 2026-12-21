@@ -1,0 +1,613 @@
+year_month,fiscal_year,hs_heading,pct_code,description,customs_duty_pct,is_synthetic,data_source
+2024-01,2023-24,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.06,8506.1000,Manganese dioxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.06,8506.3000,Mercuric oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.06,8506.4000,Silver oxide,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.06,8506.5000,Lithium,0.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.06,8506.6000,Air- zinc,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.06,8506.8000,Other primary cells and primary batteries,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.06,8506.9010,Brass caps for dry battery cell,0.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.07,8507.1090,Other,35.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.07,8507.2000,Other lead- acid accumulators,20.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.07,8507.3000,Nickel- cadmium,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.07,8507.5000,Nickel-metal hydride,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.07,8507.6000,Lithium-ion,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.07,8507.8000,Other,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,85.07,8507.9000,Parts,10.0,True,synthetic_backfill_from_fy2025_26
+2025-07,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",35.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",35.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.07,8507.1090,Other,35.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",25.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",25.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.07,8507.1090,Other,25.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",25.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",25.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.07,8507.1090,Other,25.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",25.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",25.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.07,8507.1090,Other,25.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",25.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",25.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.07,8507.1090,Other,25.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",25.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",25.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.07,8507.1090,Other,25.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.06,8506.1000,Manganese dioxide,10.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.06,8506.3000,Mercuric oxide,10.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.06,8506.4000,Silver oxide,10.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.06,8506.5000,Lithium,0.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.06,8506.6000,Air- zinc,10.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.06,8506.8000,Other primary cells and primary batteries,10.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.06,8506.9010,Brass caps for dry battery cell,0.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.06,8506.9090,Other whether or not rectangular (including square).,0.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.07,8507.1010,"Meant for vehicles of heading 87.03, vehicles of subheadings 8704.2190, 8704.3130, 8704.3150, 8704.3190 and vehicles of heading 87.11",25.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.07,8507.1020,"Meant for vehicles of heading 87.02 and sub-headings 8701.2020, 8701.2090, 8701.9220, 8701.9320, 8701.2040, 8704.2219, 8704.2299 and 8704.2390",25.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.07,8507.1090,Other,25.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.07,8507.2000,Other lead- acid accumulators,20.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.07,8507.3000,Nickel- cadmium,10.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.07,8507.5000,Nickel-metal hydride,10.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.07,8507.6000,Lithium-ion,10.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.07,8507.8000,Other,10.0,False,fbr_first_schedule_official
+2026-12,2026-27,85.07,8507.9000,Parts,10.0,False,fbr_first_schedule_official
