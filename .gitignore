@@ -16,9 +16,8 @@ __pycache__/
 trained_models/
 
 # Data
-data/raw/
-data/processed/
-data/external/
+battery_data_collectors\data
+
 
 # IDE
 .vscode/

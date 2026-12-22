@@ -1,0 +1,237 @@
+year_month,fiscal_year,segment,pct_code,customs_duty_pct,lithium_ion_duty_pct,is_synthetic,data_source
+2022-01,2021-22,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-01,2021-22,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-01,2021-22,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-01,2021-22,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-02,2021-22,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-02,2021-22,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-02,2021-22,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-02,2021-22,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-03,2021-22,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-03,2021-22,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-03,2021-22,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-03,2021-22,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-04,2021-22,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-04,2021-22,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-04,2021-22,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-04,2021-22,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-05,2021-22,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-05,2021-22,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-05,2021-22,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-05,2021-22,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-06,2021-22,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-06,2021-22,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-06,2021-22,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-06,2021-22,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-07,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-07,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-07,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-07,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-08,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-08,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-08,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-08,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-09,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-09,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-09,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-09,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-10,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-10,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-10,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-10,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-11,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-11,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-11,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-11,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-12,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-12,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-12,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2022-12,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-01,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-01,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-01,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-01,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-02,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-02,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-02,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-02,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-03,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-03,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-03,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-03,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-04,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-04,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-04,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-04,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-05,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-05,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-05,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-05,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-06,2022-23,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-06,2022-23,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-06,2022-23,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-06,2022-23,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-07,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-07,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-07,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-07,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-08,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-08,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-08,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-08,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-09,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-09,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-09,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-09,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-10,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-10,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-10,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-10,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-11,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-11,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-11,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-11,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-12,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-12,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-12,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2023-12,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-01,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-02,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-03,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-04,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-05,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-06,2023-24,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-07,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-08,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-09,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-10,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-11,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2024-12,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-01,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-02,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-03,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-04,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-05,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,Automotive,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,Motorcycle,8507.1010,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,Truck / Tractor,8507.1020,35.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-06,2024-25,UPS / Solar,8507.2000,20.0,10.0,True,synthetic_backfill_from_fy2025_26
+2025-07,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2025-07,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2025-08,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2025-09,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2025-10,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2025-11,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2025-12,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2026-01,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2026-02,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2026-03,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2026-04,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2026-05,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,Automotive,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,Motorcycle,8507.1010,35.0,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,Truck / Tractor,8507.1020,35.0,10.0,False,fbr_first_schedule_official
+2026-06,2025-26,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,Automotive,8507.1010,25.0,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,Motorcycle,8507.1010,25.0,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,Truck / Tractor,8507.1020,25.0,10.0,False,fbr_first_schedule_official
+2026-07,2026-27,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,Automotive,8507.1010,25.0,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,Motorcycle,8507.1010,25.0,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,Truck / Tractor,8507.1020,25.0,10.0,False,fbr_first_schedule_official
+2026-08,2026-27,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,Automotive,8507.1010,25.0,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,Motorcycle,8507.1010,25.0,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,Truck / Tractor,8507.1020,25.0,10.0,False,fbr_first_schedule_official
+2026-09,2026-27,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,Automotive,8507.1010,25.0,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,Motorcycle,8507.1010,25.0,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,Truck / Tractor,8507.1020,25.0,10.0,False,fbr_first_schedule_official
+2026-10,2026-27,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,Automotive,8507.1010,25.0,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,Motorcycle,8507.1010,25.0,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,Truck / Tractor,8507.1020,25.0,10.0,False,fbr_first_schedule_official
+2026-11,2026-27,UPS / Solar,8507.2000,20.0,10.0,False,fbr_first_schedule_official

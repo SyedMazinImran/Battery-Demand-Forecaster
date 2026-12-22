@@ -1,0 +1,42 @@
+[
+  {
+    "pdf_url": "https://download1.fbr.gov.pk/Docs/2026825118858478FifthSchedule2026-27.pdf",
+    "filename": "2026825118858478FifthSchedule2026-27.pdf",
+    "label": "Fifth Schedule to the Customs Act, 1969",
+    "doc_kind": "Fifth_Schedule",
+    "fiscal_year": "2026-27",
+    "sha256": "101ed302d3e2c439a24549d9cc8ce7ab3d2ca2995339c184438f5c183a49118e",
+    "local_path": "data\\raw\\fbr\\pdfs\\2026825118858478FifthSchedule2026-27.pdf",
+    "collected_at": "2026-12-17T11:25:13.450726+00:00"
+  },
+  {
+    "pdf_url": "https://download1.fbr.gov.pk/Docs/20268251181330180Tariff-2026-27.pdf",
+    "filename": "20268251181330180Tariff-2026-27.pdf",
+    "label": "Pakistan Customs Tariff",
+    "doc_kind": "Customs_Tariff",
+    "fiscal_year": "2026-27",
+    "sha256": "62848bdc97f16211e2528279ca2b4ebeef2689d6316557ad8c0180683e9af066",
+    "local_path": "data\\raw\\fbr\\pdfs\\20268251181330180Tariff-2026-27.pdf",
+    "collected_at": "2026-12-17T11:25:13.450726+00:00"
+  },
+  {
+    "pdf_url": "https://download1.fbr.gov.pk/Docs/202585238495687Fifth-Schedule.pdf",
+    "filename": "202585238495687Fifth-Schedule.pdf",
+    "label": "Fifth Schedule to the Customs Act, 1969 (Updated 2025-26)",
+    "doc_kind": "Fifth_Schedule",
+    "fiscal_year": "",
+    "sha256": "36aa4bba5f2cdf8b3d71db8b5e794e6361c8032a9795a5c6452b7fccda259d41",
+    "local_path": "data\\raw\\fbr\\pdfs\\202585238495687Fifth-Schedule.pdf",
+    "collected_at": "2026-12-17T11:25:13.450726+00:00"
+  },
+  {
+    "pdf_url": "https://download1.fbr.gov.pk/Docs/20258111683941732Tariff-2025-26.pdf",
+    "filename": "20258111683941732Tariff-2025-26.pdf",
+    "label": "Pakistan Customs Tariff - (F.Y 2025-26)",
+    "doc_kind": "Customs_Tariff",
+    "fiscal_year": "2025-26",
+    "sha256": "7fd91a8b358f50d1ea83301716cabcc2029ff5a1ad6c465e3c6265e97d979fea",
+    "local_path": "data\\raw\\fbr\\pdfs\\20258111683941732Tariff-2025-26.pdf",
+    "collected_at": "2026-12-17T11:25:13.450726+00:00"
+  }
+]

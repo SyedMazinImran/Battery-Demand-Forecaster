@@ -1,0 +1,52 @@
+[
+  {
+    "source": "Open-Meteo Archive API",
+    "url": "https://archive-api.open-meteo.com/v1/archive",
+    "region": "Karachi",
+    "start_date": "2022-01-01",
+    "end_date": "2026-12-17",
+    "rows": 1812,
+    "raw_file": "data\\raw\\weather\\karachi_2022-01-01_2026-12-17.json",
+    "collected_at": "2026-12-17T11:18:46.126820+00:00"
+  },
+  {
+    "source": "Open-Meteo Archive API",
+    "url": "https://archive-api.open-meteo.com/v1/archive",
+    "region": "Lahore",
+    "start_date": "2022-01-01",
+    "end_date": "2026-12-17",
+    "rows": 1812,
+    "raw_file": "data\\raw\\weather\\lahore_2022-01-01_2026-12-17.json",
+    "collected_at": "2026-12-17T11:18:46.126820+00:00"
+  },
+  {
+    "source": "Open-Meteo Archive API",
+    "url": "https://archive-api.open-meteo.com/v1/archive",
+    "region": "Islamabad",
+    "start_date": "2022-01-01",
+    "end_date": "2026-12-17",
+    "rows": 1812,
+    "raw_file": "data\\raw\\weather\\islamabad_2022-01-01_2026-12-17.json",
+    "collected_at": "2026-12-17T11:18:46.126820+00:00"
+  },
+  {
+    "source": "Open-Meteo Archive API",
+    "url": "https://archive-api.open-meteo.com/v1/archive",
+    "region": "Peshawar",
+    "start_date": "2022-01-01",
+    "end_date": "2026-12-17",
+    "rows": 1812,
+    "raw_file": "data\\raw\\weather\\peshawar_2022-01-01_2026-12-17.json",
+    "collected_at": "2026-12-17T11:18:46.126820+00:00"
+  },
+  {
+    "source": "Open-Meteo Archive API",
+    "url": "https://archive-api.open-meteo.com/v1/archive",
+    "region": "Quetta",
+    "start_date": "2022-01-01",
+    "end_date": "2026-12-17",
+    "rows": 1812,
+    "raw_file": "data\\raw\\weather\\quetta_2022-01-01_2026-12-17.json",
+    "collected_at": "2026-12-17T11:18:46.126820+00:00"
+  }
+]

@@ -1,0 +1,6 @@
+year_month,region,disco,scheduled_hours_per_day,actual_outage_hours_per_day,source
+2026-01,Karachi,K-Electric,,,Manual / DISCO Schedule
+2026-01,Lahore,LESCO,,,Manual / DISCO Schedule
+2026-01,Islamabad,IESCO,,,Manual / DISCO Schedule
+2026-01,Peshawar,PESCO,,,Manual / DISCO Schedule
+2026-01,Quetta,QESCO,,,Manual / DISCO Schedule
