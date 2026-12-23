@@ -1,0 +1,40 @@
+{
+  "best_method": "xgb_raw_core",
+  "target_transform": "raw",
+  "features": [
+    "region",
+    "channel",
+    "segment",
+    "horizon",
+    "month_sin",
+    "month_cos",
+    "units_origin",
+    "units_trailing_3m_mean",
+    "units_trailing_6m_mean",
+    "units_lag_12",
+    "avg_temp_c",
+    "hot_days_gt_35c",
+    "cold_days_lt_10c",
+    "scheduled_hours_per_day",
+    "pama_prod_lag_2",
+    "pama_prod_rolling_3m_lag_2"
+  ],
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 1.0
+  },
+  "validation_metrics": {
+    "split": "val",
+    "method": "xgb_raw_core",
+    "n": 384,
+    "wape_pct": 9.916816135218188,
+    "mae": 444.9277694225311,
+    "rmse": 654.1076950995666,
+    "bias_pct": -5.388306681590252,
+    "monthly_aggregate_wape_pct": 5.388306681590252
+  }
+}

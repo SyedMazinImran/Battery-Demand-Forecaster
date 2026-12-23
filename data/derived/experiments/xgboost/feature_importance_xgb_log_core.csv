@@ -1,0 +1,17 @@
+feature,importance
+units_trailing_6m_mean,0.7719028
+units_trailing_3m_mean,0.111146405
+units_origin,0.070126474
+units_lag_12,0.035901666
+region,0.0034050567
+channel,0.0020990928
+segment,0.00201489
+scheduled_hours_per_day,0.000603929
+pama_prod_lag_2,0.00050963054
+pama_prod_rolling_3m_lag_2,0.0004361528
+month_cos,0.0004354481
+cold_days_lt_10c,0.00036576224
+avg_temp_c,0.0003458009
+hot_days_gt_35c,0.00030460514
+month_sin,0.00024083165
+horizon,0.00016151363

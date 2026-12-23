@@ -1,0 +1,13 @@
+{
+  "selected_model": "ensemble",
+  "sarimax_method": "sarimax_temp_raw",
+  "xgboost_method": "xgb_raw_core",
+  "weight_sarimax": 0.65,
+  "weight_xgboost": 0.35,
+  "validation_wape": {
+    "sarimax": 8.793128398518393,
+    "xgboost": 9.916816135218188,
+    "ensemble_best": 8.045514752673661
+  },
+  "ensemble_best_weight_sarimax": 0.65
+}

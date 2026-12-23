@@ -1,0 +1,2 @@
+split,method,n,wape_pct,mae,rmse,bias_pct,monthly_aggregate_wape_pct
+test,ensemble_final,352,8.510385711746958,387.48777412101464,595.4020880657788,3.125408108238948,3.479580298538706

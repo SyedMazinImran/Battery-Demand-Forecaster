@@ -1,0 +1,482 @@
+{
+  "Central|Dealer|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "Central|Dealer|Motorcycle": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "Central|Dealer|Truck / Tractor": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "Central|Dealer|UPS / Solar": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "Central|Export|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "Central|Institutional|UPS / Solar": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "Central|OEM|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "Central|OEM|Motorcycle": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "North|Dealer|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "North|Dealer|Motorcycle": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "North|Dealer|Truck / Tractor": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "North|Dealer|UPS / Solar": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "North|Export|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "North|Institutional|UPS / Solar": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "North|OEM|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "North|OEM|Motorcycle": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "South|Dealer|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "South|Dealer|Motorcycle": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "South|Dealer|Truck / Tractor": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "South|Dealer|UPS / Solar": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "South|Export|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "South|Institutional|UPS / Solar": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "South|OEM|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "South|OEM|Motorcycle": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "West|Dealer|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "West|Dealer|Motorcycle": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "West|Dealer|Truck / Tractor": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "West|Dealer|UPS / Solar": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "West|Export|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "West|Institutional|UPS / Solar": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "West|OEM|Automotive": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  },
+  "West|OEM|Motorcycle": {
+    "fallback": false,
+    "reason": null,
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ]
+  }
+}

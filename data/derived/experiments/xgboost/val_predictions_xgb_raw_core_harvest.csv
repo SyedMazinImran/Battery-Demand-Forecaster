@@ -1,0 +1,385 @@
+split,origin_month,year_month,horizon,region,channel,segment,units_sold,method,prediction,subperiod
+val,2024-12,2025-01,1,Central,Dealer,Automotive,14056,xgb_raw_core_harvest,14317.1005859375,2025_H1
+val,2024-12,2025-01,1,Central,Dealer,Motorcycle,9312,xgb_raw_core_harvest,9106.1435546875,2025_H1
+val,2024-12,2025-01,1,Central,Dealer,Truck / Tractor,1474,xgb_raw_core_harvest,1634.9378662109375,2025_H1
+val,2024-12,2025-01,1,Central,Dealer,UPS / Solar,9990,xgb_raw_core_harvest,8346.951171875,2025_H1
+val,2024-12,2025-01,1,Central,Export,Automotive,538,xgb_raw_core_harvest,490.9522705078125,2025_H1
+val,2024-12,2025-01,1,Central,Institutional,UPS / Solar,850,xgb_raw_core_harvest,888.461181640625,2025_H1
+val,2024-12,2025-01,1,Central,OEM,Automotive,2677,xgb_raw_core_harvest,2215.443359375,2025_H1
+val,2024-12,2025-01,1,Central,OEM,Motorcycle,4041,xgb_raw_core_harvest,3957.04248046875,2025_H1
+val,2024-12,2025-01,1,North,Dealer,Automotive,14490,xgb_raw_core_harvest,14718.103515625,2025_H1
+val,2024-12,2025-01,1,North,Dealer,Motorcycle,10120,xgb_raw_core_harvest,10469.82421875,2025_H1
+val,2024-12,2025-01,1,North,Dealer,Truck / Tractor,1638,xgb_raw_core_harvest,1726.6468505859375,2025_H1
+val,2024-12,2025-01,1,North,Dealer,UPS / Solar,10032,xgb_raw_core_harvest,8758.85546875,2025_H1
+val,2024-12,2025-01,1,North,Export,Automotive,548,xgb_raw_core_harvest,500.05377197265625,2025_H1
+val,2024-12,2025-01,1,North,Institutional,UPS / Solar,892,xgb_raw_core_harvest,974.24658203125,2025_H1
+val,2024-12,2025-01,1,North,OEM,Automotive,2926,xgb_raw_core_harvest,2307.370361328125,2025_H1
+val,2024-12,2025-01,1,North,OEM,Motorcycle,4303,xgb_raw_core_harvest,3934.181396484375,2025_H1
+val,2024-12,2025-01,1,South,Dealer,Automotive,10935,xgb_raw_core_harvest,10459.17578125,2025_H1
+val,2024-12,2025-01,1,South,Dealer,Motorcycle,8323,xgb_raw_core_harvest,7567.060546875,2025_H1
+val,2024-12,2025-01,1,South,Dealer,Truck / Tractor,1219,xgb_raw_core_harvest,1213.0838623046875,2025_H1
+val,2024-12,2025-01,1,South,Dealer,UPS / Solar,7208,xgb_raw_core_harvest,7092.01025390625,2025_H1
+val,2024-12,2025-01,1,South,Export,Automotive,405,xgb_raw_core_harvest,398.7012023925781,2025_H1
+val,2024-12,2025-01,1,South,Institutional,UPS / Solar,667,xgb_raw_core_harvest,701.7346801757812,2025_H1
+val,2024-12,2025-01,1,South,OEM,Automotive,2131,xgb_raw_core_harvest,1814.93212890625,2025_H1
+val,2024-12,2025-01,1,South,OEM,Motorcycle,3216,xgb_raw_core_harvest,3231.545166015625,2025_H1
+val,2024-12,2025-01,1,West,Dealer,Automotive,6408,xgb_raw_core_harvest,6135.74365234375,2025_H1
+val,2024-12,2025-01,1,West,Dealer,Motorcycle,4548,xgb_raw_core_harvest,4305.2392578125,2025_H1
+val,2024-12,2025-01,1,West,Dealer,Truck / Tractor,741,xgb_raw_core_harvest,818.91357421875,2025_H1
+val,2024-12,2025-01,1,West,Dealer,UPS / Solar,4369,xgb_raw_core_harvest,4117.603515625,2025_H1
+val,2024-12,2025-01,1,West,Export,Automotive,254,xgb_raw_core_harvest,229.46890258789062,2025_H1
+val,2024-12,2025-01,1,West,Institutional,UPS / Solar,374,xgb_raw_core_harvest,396.1994323730469,2025_H1
+val,2024-12,2025-01,1,West,OEM,Automotive,1306,xgb_raw_core_harvest,1153.228759765625,2025_H1
+val,2024-12,2025-01,1,West,OEM,Motorcycle,1772,xgb_raw_core_harvest,2003.271484375,2025_H1
+val,2024-12,2025-02,2,Central,Dealer,Automotive,13762,xgb_raw_core_harvest,13389.2626953125,2025_H1
+val,2024-12,2025-02,2,Central,Dealer,Motorcycle,10138,xgb_raw_core_harvest,9160.59375,2025_H1
+val,2024-12,2025-02,2,Central,Dealer,Truck / Tractor,1768,xgb_raw_core_harvest,1437.4949951171875,2025_H1
+val,2024-12,2025-02,2,Central,Dealer,UPS / Solar,9279,xgb_raw_core_harvest,8564.421875,2025_H1
+val,2024-12,2025-02,2,Central,Export,Automotive,591,xgb_raw_core_harvest,496.91064453125,2025_H1
+val,2024-12,2025-02,2,Central,Institutional,UPS / Solar,880,xgb_raw_core_harvest,861.1243896484375,2025_H1
+val,2024-12,2025-02,2,Central,OEM,Automotive,2703,xgb_raw_core_harvest,2141.17431640625,2025_H1
+val,2024-12,2025-02,2,Central,OEM,Motorcycle,4640,xgb_raw_core_harvest,3674.46728515625,2025_H1
+val,2024-12,2025-02,2,North,Dealer,Automotive,14900,xgb_raw_core_harvest,12966.7470703125,2025_H1
+val,2024-12,2025-02,2,North,Dealer,Motorcycle,10752,xgb_raw_core_harvest,9420.2939453125,2025_H1
+val,2024-12,2025-02,2,North,Dealer,Truck / Tractor,1775,xgb_raw_core_harvest,1622.634033203125,2025_H1
+val,2024-12,2025-02,2,North,Dealer,UPS / Solar,9914,xgb_raw_core_harvest,8531.8740234375,2025_H1
+val,2024-12,2025-02,2,North,Export,Automotive,619,xgb_raw_core_harvest,503.13330078125,2025_H1
+val,2024-12,2025-02,2,North,Institutional,UPS / Solar,952,xgb_raw_core_harvest,872.0679931640625,2025_H1
+val,2024-12,2025-02,2,North,OEM,Automotive,2850,xgb_raw_core_harvest,2157.690185546875,2025_H1
+val,2024-12,2025-02,2,North,OEM,Motorcycle,4957,xgb_raw_core_harvest,3840.98095703125,2025_H1
+val,2024-12,2025-02,2,South,Dealer,Automotive,10912,xgb_raw_core_harvest,9501.4248046875,2025_H1
+val,2024-12,2025-02,2,South,Dealer,Motorcycle,8084,xgb_raw_core_harvest,7548.4853515625,2025_H1
+val,2024-12,2025-02,2,South,Dealer,Truck / Tractor,1427,xgb_raw_core_harvest,1146.3292236328125,2025_H1
+val,2024-12,2025-02,2,South,Dealer,UPS / Solar,7601,xgb_raw_core_harvest,7128.12646484375,2025_H1
+val,2024-12,2025-02,2,South,Export,Automotive,474,xgb_raw_core_harvest,416.7012023925781,2025_H1
+val,2024-12,2025-02,2,South,Institutional,UPS / Solar,729,xgb_raw_core_harvest,664.8651733398438,2025_H1
+val,2024-12,2025-02,2,South,OEM,Automotive,2263,xgb_raw_core_harvest,1642.927001953125,2025_H1
+val,2024-12,2025-02,2,South,OEM,Motorcycle,3733,xgb_raw_core_harvest,3061.95947265625,2025_H1
+val,2024-12,2025-02,2,West,Dealer,Automotive,6187,xgb_raw_core_harvest,5990.00244140625,2025_H1
+val,2024-12,2025-02,2,West,Dealer,Motorcycle,4986,xgb_raw_core_harvest,4196.392578125,2025_H1
+val,2024-12,2025-02,2,West,Dealer,Truck / Tractor,786,xgb_raw_core_harvest,708.2339477539062,2025_H1
+val,2024-12,2025-02,2,West,Dealer,UPS / Solar,4056,xgb_raw_core_harvest,4054.577880859375,2025_H1
+val,2024-12,2025-02,2,West,Export,Automotive,283,xgb_raw_core_harvest,229.17367553710938,2025_H1
+val,2024-12,2025-02,2,West,Institutional,UPS / Solar,428,xgb_raw_core_harvest,378.1513977050781,2025_H1
+val,2024-12,2025-02,2,West,OEM,Automotive,1322,xgb_raw_core_harvest,1010.6498413085938,2025_H1
+val,2024-12,2025-02,2,West,OEM,Motorcycle,2179,xgb_raw_core_harvest,1758.706787109375,2025_H1
+val,2024-12,2025-03,3,Central,Dealer,Automotive,11693,xgb_raw_core_harvest,11226.7509765625,2025_H1
+val,2024-12,2025-03,3,Central,Dealer,Motorcycle,9074,xgb_raw_core_harvest,9181.3349609375,2025_H1
+val,2024-12,2025-03,3,Central,Dealer,Truck / Tractor,1447,xgb_raw_core_harvest,1501.78564453125,2025_H1
+val,2024-12,2025-03,3,Central,Dealer,UPS / Solar,10350,xgb_raw_core_harvest,8992.2802734375,2025_H1
+val,2024-12,2025-03,3,Central,Export,Automotive,513,xgb_raw_core_harvest,517.6029052734375,2025_H1
+val,2024-12,2025-03,3,Central,Institutional,UPS / Solar,935,xgb_raw_core_harvest,911.05224609375,2025_H1
+val,2024-12,2025-03,3,Central,OEM,Automotive,2998,xgb_raw_core_harvest,2334.29736328125,2025_H1
+val,2024-12,2025-03,3,Central,OEM,Motorcycle,5006,xgb_raw_core_harvest,3953.89453125,2025_H1
+val,2024-12,2025-03,3,North,Dealer,Automotive,12467,xgb_raw_core_harvest,11665.453125,2025_H1
+val,2024-12,2025-03,3,North,Dealer,Motorcycle,9522,xgb_raw_core_harvest,9635.5009765625,2025_H1
+val,2024-12,2025-03,3,North,Dealer,Truck / Tractor,1614,xgb_raw_core_harvest,1542.209228515625,2025_H1
+val,2024-12,2025-03,3,North,Dealer,UPS / Solar,11164,xgb_raw_core_harvest,9533.642578125,2025_H1
+val,2024-12,2025-03,3,North,Export,Automotive,573,xgb_raw_core_harvest,519.9774169921875,2025_H1
+val,2024-12,2025-03,3,North,Institutional,UPS / Solar,930,xgb_raw_core_harvest,959.4842529296875,2025_H1
+val,2024-12,2025-03,3,North,OEM,Automotive,3203,xgb_raw_core_harvest,2339.732666015625,2025_H1
+val,2024-12,2025-03,3,North,OEM,Motorcycle,5285,xgb_raw_core_harvest,4086.261474609375,2025_H1
+val,2024-12,2025-03,3,South,Dealer,Automotive,9049,xgb_raw_core_harvest,8646.2587890625,2025_H1
+val,2024-12,2025-03,3,South,Dealer,Motorcycle,7190,xgb_raw_core_harvest,7523.07177734375,2025_H1
+val,2024-12,2025-03,3,South,Dealer,Truck / Tractor,1269,xgb_raw_core_harvest,1147.41943359375,2025_H1
+val,2024-12,2025-03,3,South,Dealer,UPS / Solar,8585,xgb_raw_core_harvest,7723.20654296875,2025_H1
+val,2024-12,2025-03,3,South,Export,Automotive,406,xgb_raw_core_harvest,416.1271057128906,2025_H1
+val,2024-12,2025-03,3,South,Institutional,UPS / Solar,745,xgb_raw_core_harvest,690.4349365234375,2025_H1
+val,2024-12,2025-03,3,South,OEM,Automotive,2235,xgb_raw_core_harvest,1769.9310302734375,2025_H1
+val,2024-12,2025-03,3,South,OEM,Motorcycle,4154,xgb_raw_core_harvest,3227.14794921875,2025_H1
+val,2024-12,2025-03,3,West,Dealer,Automotive,5388,xgb_raw_core_harvest,5203.818359375,2025_H1
+val,2024-12,2025-03,3,West,Dealer,Motorcycle,4464,xgb_raw_core_harvest,4233.1572265625,2025_H1
+val,2024-12,2025-03,3,West,Dealer,Truck / Tractor,659,xgb_raw_core_harvest,674.1048583984375,2025_H1
+val,2024-12,2025-03,3,West,Dealer,UPS / Solar,4793,xgb_raw_core_harvest,4397.72265625,2025_H1
+val,2024-12,2025-03,3,West,Export,Automotive,243,xgb_raw_core_harvest,237.47076416015625,2025_H1
+val,2024-12,2025-03,3,West,Institutional,UPS / Solar,407,xgb_raw_core_harvest,401.3470764160156,2025_H1
+val,2024-12,2025-03,3,West,OEM,Automotive,1362,xgb_raw_core_harvest,1074.8033447265625,2025_H1
+val,2024-12,2025-03,3,West,OEM,Motorcycle,2413,xgb_raw_core_harvest,1940.032470703125,2025_H1
+val,2024-12,2025-04,4,Central,Dealer,Automotive,12199,xgb_raw_core_harvest,12200.748046875,2025_H1
+val,2024-12,2025-04,4,Central,Dealer,Motorcycle,9593,xgb_raw_core_harvest,9052.3017578125,2025_H1
+val,2024-12,2025-04,4,Central,Dealer,Truck / Tractor,1465,xgb_raw_core_harvest,1434.8487548828125,2025_H1
+val,2024-12,2025-04,4,Central,Dealer,UPS / Solar,9683,xgb_raw_core_harvest,11129.55859375,2025_H1
+val,2024-12,2025-04,4,Central,Export,Automotive,512,xgb_raw_core_harvest,512.3206787109375,2025_H1
+val,2024-12,2025-04,4,Central,Institutional,UPS / Solar,919,xgb_raw_core_harvest,936.3341064453125,2025_H1
+val,2024-12,2025-04,4,Central,OEM,Automotive,2856,xgb_raw_core_harvest,2193.489501953125,2025_H1
+val,2024-12,2025-04,4,Central,OEM,Motorcycle,4790,xgb_raw_core_harvest,3901.01611328125,2025_H1
+val,2024-12,2025-04,4,North,Dealer,Automotive,12978,xgb_raw_core_harvest,12751.5087890625,2025_H1
+val,2024-12,2025-04,4,North,Dealer,Motorcycle,10365,xgb_raw_core_harvest,9877.525390625,2025_H1
+val,2024-12,2025-04,4,North,Dealer,Truck / Tractor,1561,xgb_raw_core_harvest,1514.3948974609375,2025_H1
+val,2024-12,2025-04,4,North,Dealer,UPS / Solar,10684,xgb_raw_core_harvest,11996.78125,2025_H1
+val,2024-12,2025-04,4,North,Export,Automotive,556,xgb_raw_core_harvest,522.4142456054688,2025_H1
+val,2024-12,2025-04,4,North,Institutional,UPS / Solar,976,xgb_raw_core_harvest,957.931640625,2025_H1
+val,2024-12,2025-04,4,North,OEM,Automotive,3193,xgb_raw_core_harvest,2292.307373046875,2025_H1
+val,2024-12,2025-04,4,North,OEM,Motorcycle,5149,xgb_raw_core_harvest,4474.8974609375,2025_H1
+val,2024-12,2025-04,4,South,Dealer,Automotive,9365,xgb_raw_core_harvest,9373.5390625,2025_H1
+val,2024-12,2025-04,4,South,Dealer,Motorcycle,7917,xgb_raw_core_harvest,7169.29541015625,2025_H1
+val,2024-12,2025-04,4,South,Dealer,Truck / Tractor,1186,xgb_raw_core_harvest,1155.36767578125,2025_H1
+val,2024-12,2025-04,4,South,Dealer,UPS / Solar,7946,xgb_raw_core_harvest,8882.921875,2025_H1
+val,2024-12,2025-04,4,South,Export,Automotive,418,xgb_raw_core_harvest,430.3125305175781,2025_H1
+val,2024-12,2025-04,4,South,Institutional,UPS / Solar,712,xgb_raw_core_harvest,718.8178100585938,2025_H1
+val,2024-12,2025-04,4,South,OEM,Automotive,2416,xgb_raw_core_harvest,1740.8997802734375,2025_H1
+val,2024-12,2025-04,4,South,OEM,Motorcycle,3922,xgb_raw_core_harvest,3160.195556640625,2025_H1
+val,2024-12,2025-04,4,West,Dealer,Automotive,5795,xgb_raw_core_harvest,5252.890625,2025_H1
+val,2024-12,2025-04,4,West,Dealer,Motorcycle,4866,xgb_raw_core_harvest,4291.857421875,2025_H1
+val,2024-12,2025-04,4,West,Dealer,Truck / Tractor,694,xgb_raw_core_harvest,700.5917358398438,2025_H1
+val,2024-12,2025-04,4,West,Dealer,UPS / Solar,4779,xgb_raw_core_harvest,5020.20703125,2025_H1
+val,2024-12,2025-04,4,West,Export,Automotive,262,xgb_raw_core_harvest,239.6733856201172,2025_H1
+val,2024-12,2025-04,4,West,Institutional,UPS / Solar,436,xgb_raw_core_harvest,423.9350280761719,2025_H1
+val,2024-12,2025-04,4,West,OEM,Automotive,1454,xgb_raw_core_harvest,1071.6290283203125,2025_H1
+val,2024-12,2025-04,4,West,OEM,Motorcycle,2374,xgb_raw_core_harvest,1907.1875,2025_H1
+val,2024-12,2025-05,5,Central,Dealer,Automotive,11677,xgb_raw_core_harvest,11920.3076171875,2025_H1
+val,2024-12,2025-05,5,Central,Dealer,Motorcycle,8826,xgb_raw_core_harvest,9839.8359375,2025_H1
+val,2024-12,2025-05,5,Central,Dealer,Truck / Tractor,1459,xgb_raw_core_harvest,1466.2567138671875,2025_H1
+val,2024-12,2025-05,5,Central,Dealer,UPS / Solar,11194,xgb_raw_core_harvest,11170.171875,2025_H1
+val,2024-12,2025-05,5,Central,Export,Automotive,624,xgb_raw_core_harvest,551.8192138671875,2025_H1
+val,2024-12,2025-05,5,Central,Institutional,UPS / Solar,941,xgb_raw_core_harvest,1002.2630004882812,2025_H1
+val,2024-12,2025-05,5,Central,OEM,Automotive,3542,xgb_raw_core_harvest,2372.4638671875,2025_H1
+val,2024-12,2025-05,5,Central,OEM,Motorcycle,4995,xgb_raw_core_harvest,3852.640869140625,2025_H1
+val,2024-12,2025-05,5,North,Dealer,Automotive,12594,xgb_raw_core_harvest,12898.0224609375,2025_H1
+val,2024-12,2025-05,5,North,Dealer,Motorcycle,9877,xgb_raw_core_harvest,9821.78515625,2025_H1
+val,2024-12,2025-05,5,North,Dealer,Truck / Tractor,1717,xgb_raw_core_harvest,1535.9002685546875,2025_H1
+val,2024-12,2025-05,5,North,Dealer,UPS / Solar,12598,xgb_raw_core_harvest,11567.3720703125,2025_H1
+val,2024-12,2025-05,5,North,Export,Automotive,655,xgb_raw_core_harvest,541.907958984375,2025_H1
+val,2024-12,2025-05,5,North,Institutional,UPS / Solar,942,xgb_raw_core_harvest,1075.2421875,2025_H1
+val,2024-12,2025-05,5,North,OEM,Automotive,3271,xgb_raw_core_harvest,2330.934814453125,2025_H1
+val,2024-12,2025-05,5,North,OEM,Motorcycle,5438,xgb_raw_core_harvest,4069.981201171875,2025_H1
+val,2024-12,2025-05,5,South,Dealer,Automotive,9449,xgb_raw_core_harvest,9396.0517578125,2025_H1
+val,2024-12,2025-05,5,South,Dealer,Motorcycle,7523,xgb_raw_core_harvest,7637.64453125,2025_H1
+val,2024-12,2025-05,5,South,Dealer,Truck / Tractor,1244,xgb_raw_core_harvest,1209.169189453125,2025_H1
+val,2024-12,2025-05,5,South,Dealer,UPS / Solar,8604,xgb_raw_core_harvest,9132.8427734375,2025_H1
+val,2024-12,2025-05,5,South,Export,Automotive,474,xgb_raw_core_harvest,436.84075927734375,2025_H1
+val,2024-12,2025-05,5,South,Institutional,UPS / Solar,718,xgb_raw_core_harvest,768.43408203125,2025_H1
+val,2024-12,2025-05,5,South,OEM,Automotive,2533,xgb_raw_core_harvest,1801.0950927734375,2025_H1
+val,2024-12,2025-05,5,South,OEM,Motorcycle,3843,xgb_raw_core_harvest,3143.62255859375,2025_H1
+val,2024-12,2025-05,5,West,Dealer,Automotive,5681,xgb_raw_core_harvest,5304.7763671875,2025_H1
+val,2024-12,2025-05,5,West,Dealer,Motorcycle,4118,xgb_raw_core_harvest,4540.27978515625,2025_H1
+val,2024-12,2025-05,5,West,Dealer,Truck / Tractor,710,xgb_raw_core_harvest,676.359619140625,2025_H1
+val,2024-12,2025-05,5,West,Dealer,UPS / Solar,5138,xgb_raw_core_harvest,5310.96533203125,2025_H1
+val,2024-12,2025-05,5,West,Export,Automotive,280,xgb_raw_core_harvest,249.8434295654297,2025_H1
+val,2024-12,2025-05,5,West,Institutional,UPS / Solar,426,xgb_raw_core_harvest,413.9474792480469,2025_H1
+val,2024-12,2025-05,5,West,OEM,Automotive,1573,xgb_raw_core_harvest,1087.83251953125,2025_H1
+val,2024-12,2025-05,5,West,OEM,Motorcycle,2327,xgb_raw_core_harvest,1910.8804931640625,2025_H1
+val,2024-12,2025-06,6,Central,Dealer,Automotive,13221,xgb_raw_core_harvest,11343.263671875,2025_H1
+val,2024-12,2025-06,6,Central,Dealer,Motorcycle,10052,xgb_raw_core_harvest,9592.25,2025_H1
+val,2024-12,2025-06,6,Central,Dealer,Truck / Tractor,1560,xgb_raw_core_harvest,1465.263671875,2025_H1
+val,2024-12,2025-06,6,Central,Dealer,UPS / Solar,11029,xgb_raw_core_harvest,11263.224609375,2025_H1
+val,2024-12,2025-06,6,Central,Export,Automotive,541,xgb_raw_core_harvest,540.9293212890625,2025_H1
+val,2024-12,2025-06,6,Central,Institutional,UPS / Solar,1033,xgb_raw_core_harvest,1114.5489501953125,2025_H1
+val,2024-12,2025-06,6,Central,OEM,Automotive,3401,xgb_raw_core_harvest,2357.573486328125,2025_H1
+val,2024-12,2025-06,6,Central,OEM,Motorcycle,4656,xgb_raw_core_harvest,3849.64599609375,2025_H1
+val,2024-12,2025-06,6,North,Dealer,Automotive,14334,xgb_raw_core_harvest,12818.798828125,2025_H1
+val,2024-12,2025-06,6,North,Dealer,Motorcycle,10553,xgb_raw_core_harvest,10194.8681640625,2025_H1
+val,2024-12,2025-06,6,North,Dealer,Truck / Tractor,1722,xgb_raw_core_harvest,1614.4249267578125,2025_H1
+val,2024-12,2025-06,6,North,Dealer,UPS / Solar,11195,xgb_raw_core_harvest,12241.7734375,2025_H1
+val,2024-12,2025-06,6,North,Export,Automotive,576,xgb_raw_core_harvest,556.2235107421875,2025_H1
+val,2024-12,2025-06,6,North,Institutional,UPS / Solar,1141,xgb_raw_core_harvest,1172.037353515625,2025_H1
+val,2024-12,2025-06,6,North,OEM,Automotive,3719,xgb_raw_core_harvest,2391.262451171875,2025_H1
+val,2024-12,2025-06,6,North,OEM,Motorcycle,4902,xgb_raw_core_harvest,4055.402587890625,2025_H1
+val,2024-12,2025-06,6,South,Dealer,Automotive,11402,xgb_raw_core_harvest,9372.0029296875,2025_H1
+val,2024-12,2025-06,6,South,Dealer,Motorcycle,8633,xgb_raw_core_harvest,7722.26171875,2025_H1
+val,2024-12,2025-06,6,South,Dealer,Truck / Tractor,1258,xgb_raw_core_harvest,1174.803955078125,2025_H1
+val,2024-12,2025-06,6,South,Dealer,UPS / Solar,8542,xgb_raw_core_harvest,9181.4814453125,2025_H1
+val,2024-12,2025-06,6,South,Export,Automotive,447,xgb_raw_core_harvest,412.5198974609375,2025_H1
+val,2024-12,2025-06,6,South,Institutional,UPS / Solar,836,xgb_raw_core_harvest,893.8284301757812,2025_H1
+val,2024-12,2025-06,6,South,OEM,Automotive,2616,xgb_raw_core_harvest,1783.488037109375,2025_H1
+val,2024-12,2025-06,6,South,OEM,Motorcycle,3825,xgb_raw_core_harvest,3129.14794921875,2025_H1
+val,2024-12,2025-06,6,West,Dealer,Automotive,6296,xgb_raw_core_harvest,5353.56201171875,2025_H1
+val,2024-12,2025-06,6,West,Dealer,Motorcycle,4951,xgb_raw_core_harvest,4512.31005859375,2025_H1
+val,2024-12,2025-06,6,West,Dealer,Truck / Tractor,766,xgb_raw_core_harvest,699.1505737304688,2025_H1
+val,2024-12,2025-06,6,West,Dealer,UPS / Solar,4788,xgb_raw_core_harvest,5496.57568359375,2025_H1
+val,2024-12,2025-06,6,West,Export,Automotive,258,xgb_raw_core_harvest,261.63134765625,2025_H1
+val,2024-12,2025-06,6,West,Institutional,UPS / Solar,475,xgb_raw_core_harvest,533.7073364257812,2025_H1
+val,2024-12,2025-06,6,West,OEM,Automotive,1610,xgb_raw_core_harvest,1105.2926025390625,2025_H1
+val,2024-12,2025-06,6,West,OEM,Motorcycle,2237,xgb_raw_core_harvest,1923.7408447265625,2025_H1
+val,2024-12,2025-07,7,Central,Dealer,Automotive,11843,xgb_raw_core_harvest,11261.005859375,2025_H2
+val,2024-12,2025-07,7,Central,Dealer,Motorcycle,9345,xgb_raw_core_harvest,9134.7158203125,2025_H2
+val,2024-12,2025-07,7,Central,Dealer,Truck / Tractor,1684,xgb_raw_core_harvest,1454.810302734375,2025_H2
+val,2024-12,2025-07,7,Central,Dealer,UPS / Solar,11073,xgb_raw_core_harvest,11681.8427734375,2025_H2
+val,2024-12,2025-07,7,Central,Export,Automotive,522,xgb_raw_core_harvest,541.1425170898438,2025_H2
+val,2024-12,2025-07,7,Central,Institutional,UPS / Solar,972,xgb_raw_core_harvest,1088.0677490234375,2025_H2
+val,2024-12,2025-07,7,Central,OEM,Automotive,2894,xgb_raw_core_harvest,2270.068603515625,2025_H2
+val,2024-12,2025-07,7,Central,OEM,Motorcycle,4243,xgb_raw_core_harvest,3792.710205078125,2025_H2
+val,2024-12,2025-07,7,North,Dealer,Automotive,13610,xgb_raw_core_harvest,11990.2802734375,2025_H2
+val,2024-12,2025-07,7,North,Dealer,Motorcycle,10279,xgb_raw_core_harvest,10111.0732421875,2025_H2
+val,2024-12,2025-07,7,North,Dealer,Truck / Tractor,1656,xgb_raw_core_harvest,1564.130859375,2025_H2
+val,2024-12,2025-07,7,North,Dealer,UPS / Solar,11646,xgb_raw_core_harvest,11553.0498046875,2025_H2
+val,2024-12,2025-07,7,North,Export,Automotive,568,xgb_raw_core_harvest,535.8403930664062,2025_H2
+val,2024-12,2025-07,7,North,Institutional,UPS / Solar,1093,xgb_raw_core_harvest,1105.0977783203125,2025_H2
+val,2024-12,2025-07,7,North,OEM,Automotive,2629,xgb_raw_core_harvest,2299.145263671875,2025_H2
+val,2024-12,2025-07,7,North,OEM,Motorcycle,4839,xgb_raw_core_harvest,3957.702880859375,2025_H2
+val,2024-12,2025-07,7,South,Dealer,Automotive,9343,xgb_raw_core_harvest,9028.47265625,2025_H2
+val,2024-12,2025-07,7,South,Dealer,Motorcycle,7821,xgb_raw_core_harvest,7481.35546875,2025_H2
+val,2024-12,2025-07,7,South,Dealer,Truck / Tractor,1358,xgb_raw_core_harvest,1164.2855224609375,2025_H2
+val,2024-12,2025-07,7,South,Dealer,UPS / Solar,8792,xgb_raw_core_harvest,9059.4501953125,2025_H2
+val,2024-12,2025-07,7,South,Export,Automotive,434,xgb_raw_core_harvest,414.6435241699219,2025_H2
+val,2024-12,2025-07,7,South,Institutional,UPS / Solar,804,xgb_raw_core_harvest,791.015869140625,2025_H2
+val,2024-12,2025-07,7,South,OEM,Automotive,2172,xgb_raw_core_harvest,1742.6787109375,2025_H2
+val,2024-12,2025-07,7,South,OEM,Motorcycle,3673,xgb_raw_core_harvest,3080.38916015625,2025_H2
+val,2024-12,2025-07,7,West,Dealer,Automotive,5851,xgb_raw_core_harvest,5400.90283203125,2025_H2
+val,2024-12,2025-07,7,West,Dealer,Motorcycle,4612,xgb_raw_core_harvest,4554.42041015625,2025_H2
+val,2024-12,2025-07,7,West,Dealer,Truck / Tractor,708,xgb_raw_core_harvest,697.3579711914062,2025_H2
+val,2024-12,2025-07,7,West,Dealer,UPS / Solar,5210,xgb_raw_core_harvest,5725.12451171875,2025_H2
+val,2024-12,2025-07,7,West,Export,Automotive,245,xgb_raw_core_harvest,268.14703369140625,2025_H2
+val,2024-12,2025-07,7,West,Institutional,UPS / Solar,479,xgb_raw_core_harvest,522.569091796875,2025_H2
+val,2024-12,2025-07,7,West,OEM,Automotive,1310,xgb_raw_core_harvest,1057.1201171875,2025_H2
+val,2024-12,2025-07,7,West,OEM,Motorcycle,2023,xgb_raw_core_harvest,1864.3468017578125,2025_H2
+val,2024-12,2025-08,8,Central,Dealer,Automotive,11720,xgb_raw_core_harvest,11208.8935546875,2025_H2
+val,2024-12,2025-08,8,Central,Dealer,Motorcycle,9331,xgb_raw_core_harvest,8869.2275390625,2025_H2
+val,2024-12,2025-08,8,Central,Dealer,Truck / Tractor,1592,xgb_raw_core_harvest,1502.126220703125,2025_H2
+val,2024-12,2025-08,8,Central,Dealer,UPS / Solar,10841,xgb_raw_core_harvest,11479.8447265625,2025_H2
+val,2024-12,2025-08,8,Central,Export,Automotive,543,xgb_raw_core_harvest,541.9839477539062,2025_H2
+val,2024-12,2025-08,8,Central,Institutional,UPS / Solar,999,xgb_raw_core_harvest,985.820556640625,2025_H2
+val,2024-12,2025-08,8,Central,OEM,Automotive,3021,xgb_raw_core_harvest,2219.52685546875,2025_H2
+val,2024-12,2025-08,8,Central,OEM,Motorcycle,4655,xgb_raw_core_harvest,3611.760986328125,2025_H2
+val,2024-12,2025-08,8,North,Dealer,Automotive,12395,xgb_raw_core_harvest,11571.056640625,2025_H2
+val,2024-12,2025-08,8,North,Dealer,Motorcycle,10264,xgb_raw_core_harvest,10210.6533203125,2025_H2
+val,2024-12,2025-08,8,North,Dealer,Truck / Tractor,1788,xgb_raw_core_harvest,1580.5247802734375,2025_H2
+val,2024-12,2025-08,8,North,Dealer,UPS / Solar,11848,xgb_raw_core_harvest,12559.3447265625,2025_H2
+val,2024-12,2025-08,8,North,Export,Automotive,584,xgb_raw_core_harvest,547.3622436523438,2025_H2
+val,2024-12,2025-08,8,North,Institutional,UPS / Solar,1081,xgb_raw_core_harvest,1099.2161865234375,2025_H2
+val,2024-12,2025-08,8,North,OEM,Automotive,3210,xgb_raw_core_harvest,2291.564697265625,2025_H2
+val,2024-12,2025-08,8,North,OEM,Motorcycle,5078,xgb_raw_core_harvest,4017.259521484375,2025_H2
+val,2024-12,2025-08,8,South,Dealer,Automotive,9127,xgb_raw_core_harvest,9839.712890625,2025_H2
+val,2024-12,2025-08,8,South,Dealer,Motorcycle,7705,xgb_raw_core_harvest,7471.87060546875,2025_H2
+val,2024-12,2025-08,8,South,Dealer,Truck / Tractor,1252,xgb_raw_core_harvest,1171.116943359375,2025_H2
+val,2024-12,2025-08,8,South,Dealer,UPS / Solar,8664,xgb_raw_core_harvest,10020.171875,2025_H2
+val,2024-12,2025-08,8,South,Export,Automotive,428,xgb_raw_core_harvest,482.2293701171875,2025_H2
+val,2024-12,2025-08,8,South,Institutional,UPS / Solar,755,xgb_raw_core_harvest,759.66943359375,2025_H2
+val,2024-12,2025-08,8,South,OEM,Automotive,2414,xgb_raw_core_harvest,1742.4720458984375,2025_H2
+val,2024-12,2025-08,8,South,OEM,Motorcycle,3700,xgb_raw_core_harvest,3075.64306640625,2025_H2
+val,2024-12,2025-08,8,West,Dealer,Automotive,5221,xgb_raw_core_harvest,5288.30517578125,2025_H2
+val,2024-12,2025-08,8,West,Dealer,Motorcycle,4498,xgb_raw_core_harvest,4479.14697265625,2025_H2
+val,2024-12,2025-08,8,West,Dealer,Truck / Tractor,721,xgb_raw_core_harvest,702.3412475585938,2025_H2
+val,2024-12,2025-08,8,West,Dealer,UPS / Solar,5057,xgb_raw_core_harvest,6123.31640625,2025_H2
+val,2024-12,2025-08,8,West,Export,Automotive,252,xgb_raw_core_harvest,261.8827209472656,2025_H2
+val,2024-12,2025-08,8,West,Institutional,UPS / Solar,446,xgb_raw_core_harvest,470.0527648925781,2025_H2
+val,2024-12,2025-08,8,West,OEM,Automotive,1343,xgb_raw_core_harvest,1095.366943359375,2025_H2
+val,2024-12,2025-08,8,West,OEM,Motorcycle,2182,xgb_raw_core_harvest,1854.5531005859375,2025_H2
+val,2024-12,2025-09,9,Central,Dealer,Automotive,10750,xgb_raw_core_harvest,11102.3173828125,2025_H2
+val,2024-12,2025-09,9,Central,Dealer,Motorcycle,10420,xgb_raw_core_harvest,9134.005859375,2025_H2
+val,2024-12,2025-09,9,Central,Dealer,Truck / Tractor,1510,xgb_raw_core_harvest,1454.1500244140625,2025_H2
+val,2024-12,2025-09,9,Central,Dealer,UPS / Solar,9273,xgb_raw_core_harvest,11595.5625,2025_H2
+val,2024-12,2025-09,9,Central,Export,Automotive,600,xgb_raw_core_harvest,544.402099609375,2025_H2
+val,2024-12,2025-09,9,Central,Institutional,UPS / Solar,877,xgb_raw_core_harvest,988.0018310546875,2025_H2
+val,2024-12,2025-09,9,Central,OEM,Automotive,2801,xgb_raw_core_harvest,2273.89794921875,2025_H2
+val,2024-12,2025-09,9,Central,OEM,Motorcycle,5271,xgb_raw_core_harvest,3789.758544921875,2025_H2
+val,2024-12,2025-09,9,North,Dealer,Automotive,11700,xgb_raw_core_harvest,11429.7763671875,2025_H2
+val,2024-12,2025-09,9,North,Dealer,Motorcycle,11803,xgb_raw_core_harvest,10090.7509765625,2025_H2
+val,2024-12,2025-09,9,North,Dealer,Truck / Tractor,1627,xgb_raw_core_harvest,1683.0826416015625,2025_H2
+val,2024-12,2025-09,9,North,Dealer,UPS / Solar,9920,xgb_raw_core_harvest,11640.3544921875,2025_H2
+val,2024-12,2025-09,9,North,Export,Automotive,628,xgb_raw_core_harvest,556.0238037109375,2025_H2
+val,2024-12,2025-09,9,North,Institutional,UPS / Solar,938,xgb_raw_core_harvest,1083.98681640625,2025_H2
+val,2024-12,2025-09,9,North,OEM,Automotive,3175,xgb_raw_core_harvest,2307.027587890625,2025_H2
+val,2024-12,2025-09,9,North,OEM,Motorcycle,5626,xgb_raw_core_harvest,4039.06298828125,2025_H2
+val,2024-12,2025-09,9,South,Dealer,Automotive,9173,xgb_raw_core_harvest,8913.7705078125,2025_H2
+val,2024-12,2025-09,9,South,Dealer,Motorcycle,8180,xgb_raw_core_harvest,7778.5390625,2025_H2
+val,2024-12,2025-09,9,South,Dealer,Truck / Tractor,1256,xgb_raw_core_harvest,1192.66943359375,2025_H2
+val,2024-12,2025-09,9,South,Dealer,UPS / Solar,7523,xgb_raw_core_harvest,8972.3046875,2025_H2
+val,2024-12,2025-09,9,South,Export,Automotive,439,xgb_raw_core_harvest,435.85546875,2025_H2
+val,2024-12,2025-09,9,South,Institutional,UPS / Solar,758,xgb_raw_core_harvest,788.3055419921875,2025_H2
+val,2024-12,2025-09,9,South,OEM,Automotive,2275,xgb_raw_core_harvest,1752.5235595703125,2025_H2
+val,2024-12,2025-09,9,South,OEM,Motorcycle,4024,xgb_raw_core_harvest,3142.154541015625,2025_H2
+val,2024-12,2025-09,9,West,Dealer,Automotive,5260,xgb_raw_core_harvest,5174.52197265625,2025_H2
+val,2024-12,2025-09,9,West,Dealer,Motorcycle,4873,xgb_raw_core_harvest,4403.86376953125,2025_H2
+val,2024-12,2025-09,9,West,Dealer,Truck / Tractor,708,xgb_raw_core_harvest,686.7420654296875,2025_H2
+val,2024-12,2025-09,9,West,Dealer,UPS / Solar,4187,xgb_raw_core_harvest,5333.7197265625,2025_H2
+val,2024-12,2025-09,9,West,Export,Automotive,266,xgb_raw_core_harvest,250.91799926757812,2025_H2
+val,2024-12,2025-09,9,West,Institutional,UPS / Solar,409,xgb_raw_core_harvest,490.61962890625,2025_H2
+val,2024-12,2025-09,9,West,OEM,Automotive,1400,xgb_raw_core_harvest,1075.0406494140625,2025_H2
+val,2024-12,2025-09,9,West,OEM,Motorcycle,2362,xgb_raw_core_harvest,1868.8853759765625,2025_H2
+val,2024-12,2025-10,10,Central,Dealer,Automotive,11686,xgb_raw_core_harvest,11063.154296875,2025_H2
+val,2024-12,2025-10,10,Central,Dealer,Motorcycle,9890,xgb_raw_core_harvest,9725.0498046875,2025_H2
+val,2024-12,2025-10,10,Central,Dealer,Truck / Tractor,1570,xgb_raw_core_harvest,1549.1658935546875,2025_H2
+val,2024-12,2025-10,10,Central,Dealer,UPS / Solar,9662,xgb_raw_core_harvest,10066.4228515625,2025_H2
+val,2024-12,2025-10,10,Central,Export,Automotive,542,xgb_raw_core_harvest,525.661376953125,2025_H2
+val,2024-12,2025-10,10,Central,Institutional,UPS / Solar,821,xgb_raw_core_harvest,926.1677856445312,2025_H2
+val,2024-12,2025-10,10,Central,OEM,Automotive,3071,xgb_raw_core_harvest,2273.517822265625,2025_H2
+val,2024-12,2025-10,10,Central,OEM,Motorcycle,4785,xgb_raw_core_harvest,3887.493896484375,2025_H2
+val,2024-12,2025-10,10,North,Dealer,Automotive,12342,xgb_raw_core_harvest,11242.431640625,2025_H2
+val,2024-12,2025-10,10,North,Dealer,Motorcycle,10335,xgb_raw_core_harvest,9836.2021484375,2025_H2
+val,2024-12,2025-10,10,North,Dealer,Truck / Tractor,1618,xgb_raw_core_harvest,1680.9871826171875,2025_H2
+val,2024-12,2025-10,10,North,Dealer,UPS / Solar,10721,xgb_raw_core_harvest,11272.525390625,2025_H2
+val,2024-12,2025-10,10,North,Export,Automotive,589,xgb_raw_core_harvest,529.304931640625,2025_H2
+val,2024-12,2025-10,10,North,Institutional,UPS / Solar,856,xgb_raw_core_harvest,1000.5891723632812,2025_H2
+val,2024-12,2025-10,10,North,OEM,Automotive,3271,xgb_raw_core_harvest,2260.726806640625,2025_H2
+val,2024-12,2025-10,10,North,OEM,Motorcycle,5499,xgb_raw_core_harvest,4167.04296875,2025_H2
+val,2024-12,2025-10,10,South,Dealer,Automotive,9253,xgb_raw_core_harvest,9149.0234375,2025_H2
+val,2024-12,2025-10,10,South,Dealer,Motorcycle,7682,xgb_raw_core_harvest,7894.6689453125,2025_H2
+val,2024-12,2025-10,10,South,Dealer,Truck / Tractor,1225,xgb_raw_core_harvest,1197.438232421875,2025_H2
+val,2024-12,2025-10,10,South,Dealer,UPS / Solar,7615,xgb_raw_core_harvest,9261.7763671875,2025_H2
+val,2024-12,2025-10,10,South,Export,Automotive,433,xgb_raw_core_harvest,446.0036315917969,2025_H2
+val,2024-12,2025-10,10,South,Institutional,UPS / Solar,631,xgb_raw_core_harvest,769.0446166992188,2025_H2
+val,2024-12,2025-10,10,South,OEM,Automotive,2612,xgb_raw_core_harvest,1808.409912109375,2025_H2
+val,2024-12,2025-10,10,South,OEM,Motorcycle,4223,xgb_raw_core_harvest,3158.75146484375,2025_H2
+val,2024-12,2025-10,10,West,Dealer,Automotive,5416,xgb_raw_core_harvest,5209.86474609375,2025_H2
+val,2024-12,2025-10,10,West,Dealer,Motorcycle,4708,xgb_raw_core_harvest,4421.1220703125,2025_H2
+val,2024-12,2025-10,10,West,Dealer,Truck / Tractor,730,xgb_raw_core_harvest,706.4420776367188,2025_H2
+val,2024-12,2025-10,10,West,Dealer,UPS / Solar,4637,xgb_raw_core_harvest,4752.12744140625,2025_H2
+val,2024-12,2025-10,10,West,Export,Automotive,262,xgb_raw_core_harvest,247.165283203125,2025_H2
+val,2024-12,2025-10,10,West,Institutional,UPS / Solar,372,xgb_raw_core_harvest,421.3106689453125,2025_H2
+val,2024-12,2025-10,10,West,OEM,Automotive,1495,xgb_raw_core_harvest,1069.1109619140625,2025_H2
+val,2024-12,2025-10,10,West,OEM,Motorcycle,2339,xgb_raw_core_harvest,1869.3994140625,2025_H2
+val,2024-12,2025-11,11,Central,Dealer,Automotive,12500,xgb_raw_core_harvest,11077.6591796875,2025_H2
+val,2024-12,2025-11,11,Central,Dealer,Motorcycle,10076,xgb_raw_core_harvest,8918.5244140625,2025_H2
+val,2024-12,2025-11,11,Central,Dealer,Truck / Tractor,1704,xgb_raw_core_harvest,1487.5069580078125,2025_H2
+val,2024-12,2025-11,11,Central,Dealer,UPS / Solar,8833,xgb_raw_core_harvest,10076.1435546875,2025_H2
+val,2024-12,2025-11,11,Central,Export,Automotive,589,xgb_raw_core_harvest,521.0051879882812,2025_H2
+val,2024-12,2025-11,11,Central,Institutional,UPS / Solar,883,xgb_raw_core_harvest,919.61328125,2025_H2
+val,2024-12,2025-11,11,Central,OEM,Automotive,3141,xgb_raw_core_harvest,2266.790771484375,2025_H2
+val,2024-12,2025-11,11,Central,OEM,Motorcycle,5292,xgb_raw_core_harvest,4171.15478515625,2025_H2
+val,2024-12,2025-11,11,North,Dealer,Automotive,12885,xgb_raw_core_harvest,12300.6455078125,2025_H2
+val,2024-12,2025-11,11,North,Dealer,Motorcycle,10888,xgb_raw_core_harvest,9378.689453125,2025_H2
+val,2024-12,2025-11,11,North,Dealer,Truck / Tractor,1810,xgb_raw_core_harvest,1684.0830078125,2025_H2
+val,2024-12,2025-11,11,North,Dealer,UPS / Solar,9195,xgb_raw_core_harvest,10963.1806640625,2025_H2
+val,2024-12,2025-11,11,North,Export,Automotive,583,xgb_raw_core_harvest,526.9135131835938,2025_H2
+val,2024-12,2025-11,11,North,Institutional,UPS / Solar,956,xgb_raw_core_harvest,1051.37548828125,2025_H2
+val,2024-12,2025-11,11,North,OEM,Automotive,3556,xgb_raw_core_harvest,2269.760986328125,2025_H2
+val,2024-12,2025-11,11,North,OEM,Motorcycle,5529,xgb_raw_core_harvest,4212.87255859375,2025_H2
+val,2024-12,2025-11,11,South,Dealer,Automotive,9995,xgb_raw_core_harvest,9040.947265625,2025_H2
+val,2024-12,2025-11,11,South,Dealer,Motorcycle,7930,xgb_raw_core_harvest,7086.16650390625,2025_H2
+val,2024-12,2025-11,11,South,Dealer,Truck / Tractor,1357,xgb_raw_core_harvest,1170.642578125,2025_H2
+val,2024-12,2025-11,11,South,Dealer,UPS / Solar,6912,xgb_raw_core_harvest,7956.681640625,2025_H2
+val,2024-12,2025-11,11,South,Export,Automotive,466,xgb_raw_core_harvest,471.25567626953125,2025_H2
+val,2024-12,2025-11,11,South,Institutional,UPS / Solar,691,xgb_raw_core_harvest,709.6271362304688,2025_H2
+val,2024-12,2025-11,11,South,OEM,Automotive,2546,xgb_raw_core_harvest,1745.2708740234375,2025_H2
+val,2024-12,2025-11,11,South,OEM,Motorcycle,4147,xgb_raw_core_harvest,3146.575927734375,2025_H2
+val,2024-12,2025-11,11,West,Dealer,Automotive,6133,xgb_raw_core_harvest,5118.7255859375,2025_H2
+val,2024-12,2025-11,11,West,Dealer,Motorcycle,4595,xgb_raw_core_harvest,4082.173095703125,2025_H2
+val,2024-12,2025-11,11,West,Dealer,Truck / Tractor,785,xgb_raw_core_harvest,699.423095703125,2025_H2
+val,2024-12,2025-11,11,West,Dealer,UPS / Solar,4179,xgb_raw_core_harvest,4411.9150390625,2025_H2
+val,2024-12,2025-11,11,West,Export,Automotive,260,xgb_raw_core_harvest,254.16400146484375,2025_H2
+val,2024-12,2025-11,11,West,Institutional,UPS / Solar,424,xgb_raw_core_harvest,418.77496337890625,2025_H2
+val,2024-12,2025-11,11,West,OEM,Automotive,1542,xgb_raw_core_harvest,1117.4176025390625,2025_H2
+val,2024-12,2025-11,11,West,OEM,Motorcycle,2471,xgb_raw_core_harvest,1874.7158203125,2025_H2
+val,2024-12,2025-12,12,Central,Dealer,Automotive,12989,xgb_raw_core_harvest,12890.451171875,2025_H2
+val,2024-12,2025-12,12,Central,Dealer,Motorcycle,10416,xgb_raw_core_harvest,9896.30859375,2025_H2
+val,2024-12,2025-12,12,Central,Dealer,Truck / Tractor,1657,xgb_raw_core_harvest,1596.5987548828125,2025_H2
+val,2024-12,2025-12,12,Central,Dealer,UPS / Solar,8736,xgb_raw_core_harvest,10055.3427734375,2025_H2
+val,2024-12,2025-12,12,Central,Export,Automotive,603,xgb_raw_core_harvest,517.3712158203125,2025_H2
+val,2024-12,2025-12,12,Central,Institutional,UPS / Solar,846,xgb_raw_core_harvest,976.621826171875,2025_H2
+val,2024-12,2025-12,12,Central,OEM,Automotive,2957,xgb_raw_core_harvest,2495.4716796875,2025_H2
+val,2024-12,2025-12,12,Central,OEM,Motorcycle,5510,xgb_raw_core_harvest,4518.10205078125,2025_H2
+val,2024-12,2025-12,12,North,Dealer,Automotive,14267,xgb_raw_core_harvest,14001.0009765625,2025_H2
+val,2024-12,2025-12,12,North,Dealer,Motorcycle,10852,xgb_raw_core_harvest,10246.2470703125,2025_H2
+val,2024-12,2025-12,12,North,Dealer,Truck / Tractor,1712,xgb_raw_core_harvest,1759.7841796875,2025_H2
+val,2024-12,2025-12,12,North,Dealer,UPS / Solar,9039,xgb_raw_core_harvest,10606.5703125,2025_H2
+val,2024-12,2025-12,12,North,Export,Automotive,609,xgb_raw_core_harvest,514.60498046875,2025_H2
+val,2024-12,2025-12,12,North,Institutional,UPS / Solar,926,xgb_raw_core_harvest,985.4581298828125,2025_H2
+val,2024-12,2025-12,12,North,OEM,Automotive,3254,xgb_raw_core_harvest,2467.33056640625,2025_H2
+val,2024-12,2025-12,12,North,OEM,Motorcycle,5874,xgb_raw_core_harvest,4397.23681640625,2025_H2
+val,2024-12,2025-12,12,South,Dealer,Automotive,10415,xgb_raw_core_harvest,10431.5859375,2025_H2
+val,2024-12,2025-12,12,South,Dealer,Motorcycle,8273,xgb_raw_core_harvest,7917.3681640625,2025_H2
+val,2024-12,2025-12,12,South,Dealer,Truck / Tractor,1254,xgb_raw_core_harvest,1190.1173095703125,2025_H2
+val,2024-12,2025-12,12,South,Dealer,UPS / Solar,7331,xgb_raw_core_harvest,8520.16796875,2025_H2
+val,2024-12,2025-12,12,South,Export,Automotive,464,xgb_raw_core_harvest,415.6510009765625,2025_H2
+val,2024-12,2025-12,12,South,Institutional,UPS / Solar,689,xgb_raw_core_harvest,692.15869140625,2025_H2
+val,2024-12,2025-12,12,South,OEM,Automotive,2470,xgb_raw_core_harvest,1808.97412109375,2025_H2
+val,2024-12,2025-12,12,South,OEM,Motorcycle,4233,xgb_raw_core_harvest,3455.401611328125,2025_H2
+val,2024-12,2025-12,12,West,Dealer,Automotive,5819,xgb_raw_core_harvest,6198.15234375,2025_H2
+val,2024-12,2025-12,12,West,Dealer,Motorcycle,4633,xgb_raw_core_harvest,4499.287109375,2025_H2
+val,2024-12,2025-12,12,West,Dealer,Truck / Tractor,787,xgb_raw_core_harvest,743.5326538085938,2025_H2
+val,2024-12,2025-12,12,West,Dealer,UPS / Solar,3841,xgb_raw_core_harvest,4514.40234375,2025_H2
+val,2024-12,2025-12,12,West,Export,Automotive,266,xgb_raw_core_harvest,235.65762329101562,2025_H2
+val,2024-12,2025-12,12,West,Institutional,UPS / Solar,420,xgb_raw_core_harvest,389.22235107421875,2025_H2
+val,2024-12,2025-12,12,West,OEM,Automotive,1508,xgb_raw_core_harvest,1127.014892578125,2025_H2
+val,2024-12,2025-12,12,West,OEM,Motorcycle,2586,xgb_raw_core_harvest,2163.009033203125,2025_H2

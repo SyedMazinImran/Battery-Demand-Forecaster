@@ -1,0 +1,72 @@
+{
+  "selected_model": "ensemble",
+  "selected_method": "ensemble_final",
+  "ensemble_config": {
+    "selected_model": "ensemble",
+    "sarimax_method": "sarimax_temp_raw",
+    "xgboost_method": "xgb_raw_core",
+    "weight_sarimax": 0.65,
+    "weight_xgboost": 0.35,
+    "validation_wape": {
+      "sarimax": 8.793128398518393,
+      "xgboost": 9.916816135218188,
+      "ensemble_best": 8.045514752673661
+    },
+    "ensemble_best_weight_sarimax": 0.65
+  },
+  "test_metrics": [
+    {
+      "split": "test",
+      "method": "ensemble_final",
+      "n": 352,
+      "wape_pct": 8.510385711746958,
+      "mae": 387.48777412101464,
+      "rmse": 595.4020880657788,
+      "bias_pct": 3.125408108238948,
+      "monthly_aggregate_wape_pct": 3.479580298538706
+    }
+  ],
+  "baseline_test_metrics": [
+    {
+      "split": "test",
+      "method": "previous_month",
+      "n": 352,
+      "wape_pct": 9.086371285402045,
+      "mae": 413.7130681818182,
+      "rmse": 802.4425655601324,
+      "bias_pct": -0.3182760060073738,
+      "monthly_aggregate_wape_pct": 3.493423897343041
+    },
+    {
+      "split": "test",
+      "method": "seasonal_naive",
+      "n": 352,
+      "wape_pct": 6.990778668706562,
+      "mae": 318.29829545454544,
+      "rmse": 493.1578756756391,
+      "bias_pct": -1.5647998342793428,
+      "monthly_aggregate_wape_pct": 2.811323662551312
+    },
+    {
+      "split": "test",
+      "method": "series_mean",
+      "n": 352,
+      "wape_pct": 10.298059302538158,
+      "mae": 468.8826349431818,
+      "rmse": 694.6005553882616,
+      "bias_pct": -5.473327407904718,
+      "monthly_aggregate_wape_pct": 5.743759581505414
+    },
+    {
+      "split": "test",
+      "method": "trailing_3m_mean",
+      "n": 352,
+      "wape_pct": 7.55316403121322,
+      "mae": 343.90435606060606,
+      "rmse": 659.5053694901685,
+      "bias_pct": -1.857514760015983,
+      "monthly_aggregate_wape_pct": 3.6625138750493735
+    }
+  ],
+  "note": "Single final test evaluation. Do not tune after viewing these results."
+}

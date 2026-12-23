@@ -1,0 +1,15 @@
+feature,importance
+units_trailing_6m_mean,0.66304064
+units_trailing_3m_mean,0.19887187
+units_origin,0.09078433
+units_lag_12,0.03856204
+region,0.0033150364
+channel,0.0017007395
+segment,0.0013324941
+scheduled_hours_per_day,0.0005669851
+month_cos,0.00041657337
+cold_days_lt_10c,0.00036453007
+avg_temp_c,0.00033633265
+hot_days_gt_35c,0.000326992
+month_sin,0.00023679137
+horizon,0.00014469711
