@@ -1,0 +1,282 @@
+{
+  "source_csv": "battery_data_collectors/data/synthetic/modeling_dataset_2022_2026.csv",
+  "source_sha256": "460578e56f370b3aa05e43c27bebbb1130510369fae2100918ebe2e558696df5",
+  "grain": [
+    "year_month",
+    "region",
+    "channel",
+    "segment"
+  ],
+  "months": [
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "series": [
+    {
+      "region": "Central",
+      "channel": "Dealer",
+      "segment": "Automotive"
+    },
+    {
+      "region": "Central",
+      "channel": "Dealer",
+      "segment": "Motorcycle"
+    },
+    {
+      "region": "Central",
+      "channel": "Dealer",
+      "segment": "Truck / Tractor"
+    },
+    {
+      "region": "Central",
+      "channel": "Dealer",
+      "segment": "UPS / Solar"
+    },
+    {
+      "region": "Central",
+      "channel": "Export",
+      "segment": "Automotive"
+    },
+    {
+      "region": "Central",
+      "channel": "Institutional",
+      "segment": "UPS / Solar"
+    },
+    {
+      "region": "Central",
+      "channel": "OEM",
+      "segment": "Automotive"
+    },
+    {
+      "region": "Central",
+      "channel": "OEM",
+      "segment": "Motorcycle"
+    },
+    {
+      "region": "North",
+      "channel": "Dealer",
+      "segment": "Automotive"
+    },
+    {
+      "region": "North",
+      "channel": "Dealer",
+      "segment": "Motorcycle"
+    },
+    {
+      "region": "North",
+      "channel": "Dealer",
+      "segment": "Truck / Tractor"
+    },
+    {
+      "region": "North",
+      "channel": "Dealer",
+      "segment": "UPS / Solar"
+    },
+    {
+      "region": "North",
+      "channel": "Export",
+      "segment": "Automotive"
+    },
+    {
+      "region": "North",
+      "channel": "Institutional",
+      "segment": "UPS / Solar"
+    },
+    {
+      "region": "North",
+      "channel": "OEM",
+      "segment": "Automotive"
+    },
+    {
+      "region": "North",
+      "channel": "OEM",
+      "segment": "Motorcycle"
+    },
+    {
+      "region": "South",
+      "channel": "Dealer",
+      "segment": "Automotive"
+    },
+    {
+      "region": "South",
+      "channel": "Dealer",
+      "segment": "Motorcycle"
+    },
+    {
+      "region": "South",
+      "channel": "Dealer",
+      "segment": "Truck / Tractor"
+    },
+    {
+      "region": "South",
+      "channel": "Dealer",
+      "segment": "UPS / Solar"
+    },
+    {
+      "region": "South",
+      "channel": "Export",
+      "segment": "Automotive"
+    },
+    {
+      "region": "South",
+      "channel": "Institutional",
+      "segment": "UPS / Solar"
+    },
+    {
+      "region": "South",
+      "channel": "OEM",
+      "segment": "Automotive"
+    },
+    {
+      "region": "South",
+      "channel": "OEM",
+      "segment": "Motorcycle"
+    },
+    {
+      "region": "West",
+      "channel": "Dealer",
+      "segment": "Automotive"
+    },
+    {
+      "region": "West",
+      "channel": "Dealer",
+      "segment": "Motorcycle"
+    },
+    {
+      "region": "West",
+      "channel": "Dealer",
+      "segment": "Truck / Tractor"
+    },
+    {
+      "region": "West",
+      "channel": "Dealer",
+      "segment": "UPS / Solar"
+    },
+    {
+      "region": "West",
+      "channel": "Export",
+      "segment": "Automotive"
+    },
+    {
+      "region": "West",
+      "channel": "Institutional",
+      "segment": "UPS / Solar"
+    },
+    {
+      "region": "West",
+      "channel": "OEM",
+      "segment": "Automotive"
+    },
+    {
+      "region": "West",
+      "channel": "OEM",
+      "segment": "Motorcycle"
+    }
+  ],
+  "splits": {
+    "train": {
+      "start": "2022-01",
+      "end": "2024-12",
+      "months": 36,
+      "rows": 1152,
+      "series": 32
+    },
+    "val": {
+      "start": "2025-01",
+      "end": "2025-12",
+      "months": 12,
+      "rows": 384,
+      "series": 32
+    },
+    "test": {
+      "start": "2026-01",
+      "end": "2026-11",
+      "months": 11,
+      "rows": 352,
+      "series": 32
+    }
+  },
+  "forecast_origins": {
+    "validation": {
+      "origin": "2024-12",
+      "target_start": "2025-01",
+      "target_end": "2025-12",
+      "horizon_months": 12
+    },
+    "test": {
+      "origin": "2025-12",
+      "target_start": "2026-01",
+      "target_end": "2026-11",
+      "horizon_months": 11
+    }
+  },
+  "test_subperiods": {
+    "pre_duty_change": {
+      "start": "2026-01",
+      "end": "2026-06",
+      "reason": "Customs duty still 35/20 before July 2026."
+    },
+    "post_duty_change": {
+      "start": "2026-07",
+      "end": "2026-11",
+      "reason": "Customs duty changes to 25/20 from July 2026."
+    }
+  }
+}

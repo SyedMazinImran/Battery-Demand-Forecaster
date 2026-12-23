@@ -1,0 +1,1475 @@
+{
+  "Central|Dealer|Automotive": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 228.93705662271321,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "Central|Dealer|Motorcycle": {
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      1,
+      0,
+      0,
+      12
+    ],
+    "aicc": 361.1076448562956,
+    "converged": true,
+    "warnings_count": 0,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "Central|Dealer|Truck / Tractor": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 181.32610816444677,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "Central|Dealer|UPS / Solar": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 229.98031065171645,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "non_finite_aicc"
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          1,
+          0,
+          0,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 1
+      }
+    ]
+  },
+  "Central|Export|Automotive": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 159.49056769389898,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "non_finite_aicc"
+      }
+    ]
+  },
+  "Central|Institutional|UPS / Solar": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 174.75124722926947,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "Central|OEM|Automotive": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 193.45588801701763,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "Central|OEM|Motorcycle": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 205.99702401261519,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "North|Dealer|Automotive": {
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 260.4077224369395,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "non_finite_aicc"
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          1,
+          0,
+          0,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 1
+      }
+    ]
+  },
+  "North|Dealer|Motorcycle": {
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      1,
+      0,
+      0,
+      12
+    ],
+    "aicc": 377.81863709975744,
+    "converged": true,
+    "warnings_count": 0,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "North|Dealer|Truck / Tractor": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 185.4063858993322,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "North|Dealer|UPS / Solar": {
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      1,
+      0,
+      0,
+      12
+    ],
+    "aicc": 394.5489507013,
+    "converged": true,
+    "warnings_count": 0,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "North|Export|Automotive": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 167.86706678819394,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "non_finite_aicc"
+      }
+    ]
+  },
+  "North|Institutional|UPS / Solar": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 177.77171016851992,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "non_finite_aicc"
+      }
+    ]
+  },
+  "North|OEM|Automotive": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 195.3457266562635,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "North|OEM|Motorcycle": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 206.3617722530893,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "South|Dealer|Automotive": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 221.33186949764655,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          1,
+          0,
+          0,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 1
+      }
+    ]
+  },
+  "South|Dealer|Motorcycle": {
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 265.16986575971225,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "non_finite_aicc"
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "South|Dealer|Truck / Tractor": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 174.62986654336336,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "South|Dealer|UPS / Solar": {
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 267.87095466631484,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "South|Export|Automotive": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 163.56747725478556,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "non_finite_aicc"
+      }
+    ]
+  },
+  "South|Institutional|UPS / Solar": {
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      1,
+      0,
+      0,
+      12
+    ],
+    "aicc": 261.70810184501664,
+    "converged": true,
+    "warnings_count": 0,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "South|OEM|Automotive": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 186.57680229258213,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "South|OEM|Motorcycle": {
+    "order": null,
+    "seasonal_order": null,
+    "aicc": null,
+    "converged": false,
+    "fallback": true,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          1,
+          0,
+          0,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 1
+      }
+    ]
+  },
+  "West|Dealer|Automotive": {
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 247.32840660822362,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "West|Dealer|Motorcycle": {
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 248.30868942666575,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "West|Dealer|Truck / Tractor": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 178.8214519662211,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "non_finite_aicc"
+      }
+    ]
+  },
+  "West|Dealer|UPS / Solar": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 219.969823571944,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "West|Export|Automotive": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 146.52028601063273,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "non_finite_aicc"
+      }
+    ]
+  },
+  "West|Institutional|UPS / Solar": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 165.73415918675084,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "non_finite_aicc"
+      }
+    ]
+  },
+  "West|OEM|Automotive": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 175.81036071402758,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  },
+  "West|OEM|Motorcycle": {
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "aicc": 208.21345171256266,
+    "converged": true,
+    "warnings_count": 1,
+    "fallback": false,
+    "errors": [
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "error": "did_not_converge",
+        "warnings_count": 2
+      }
+    ]
+  }
+}

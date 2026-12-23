@@ -1,0 +1,919 @@
+scenario_id,origin_month,year_month,feature,region,segment,value,source_or_assumption,is_forecast
+baseline_val_2025,2024-12,2025-01,avg_temp_c,Central,ALL,10.126666666666667,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,hot_days_gt_35c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,cold_days_lt_10c,Central,ALL,28.666666666666668,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,scheduled_hours_per_day,Central,ALL,0.4633333333333334,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-01,avg_temp_c,North,ALL,9.496666666666668,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,hot_days_gt_35c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,cold_days_lt_10c,North,ALL,31.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,scheduled_hours_per_day,North,ALL,6.363333333333333,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-01,avg_temp_c,South,ALL,18.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,hot_days_gt_35c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,cold_days_lt_10c,South,ALL,1.3333333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,scheduled_hours_per_day,South,ALL,7.773333333333333,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-01,avg_temp_c,West,ALL,5.473333333333334,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,cold_days_lt_10c,West,ALL,31.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-01,scheduled_hours_per_day,West,ALL,6.296666666666666,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-02,avg_temp_c,Central,ALL,14.920000000000002,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,hot_days_gt_35c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,cold_days_lt_10c,Central,ALL,20.333333333333332,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,scheduled_hours_per_day,Central,ALL,0.48333333333333334,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-02,avg_temp_c,North,ALL,12.843333333333334,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,hot_days_gt_35c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,cold_days_lt_10c,North,ALL,23.333333333333332,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,scheduled_hours_per_day,North,ALL,5.543333333333334,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-02,avg_temp_c,South,ALL,21.89,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,hot_days_gt_35c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,scheduled_hours_per_day,South,ALL,8.076666666666668,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-02,avg_temp_c,West,ALL,9.386666666666667,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,cold_days_lt_10c,West,ALL,28.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-02,scheduled_hours_per_day,West,ALL,5.586666666666667,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-03,avg_temp_c,Central,ALL,20.669999999999998,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,hot_days_gt_35c,Central,ALL,0.3333333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,cold_days_lt_10c,Central,ALL,2.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,scheduled_hours_per_day,Central,ALL,0.4,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-03,avg_temp_c,North,ALL,18.69333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,hot_days_gt_35c,North,ALL,0.16666666666666666,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,cold_days_lt_10c,North,ALL,5.333333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,scheduled_hours_per_day,North,ALL,6.2299999999999995,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-03,avg_temp_c,South,ALL,24.876666666666665,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,hot_days_gt_35c,South,ALL,1.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,scheduled_hours_per_day,South,ALL,8.093333333333334,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-03,avg_temp_c,West,ALL,13.346666666666666,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,cold_days_lt_10c,West,ALL,21.666666666666668,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-03,scheduled_hours_per_day,West,ALL,5.1066666666666665,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-04,avg_temp_c,Central,ALL,26.14,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,hot_days_gt_35c,Central,ALL,13.666666666666666,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,scheduled_hours_per_day,Central,ALL,0.6433333333333333,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-04,avg_temp_c,North,ALL,23.290000000000003,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,hot_days_gt_35c,North,ALL,5.666666666666667,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,cold_days_lt_10c,North,ALL,0.16666666666666666,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,scheduled_hours_per_day,North,ALL,8.24,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-04,avg_temp_c,South,ALL,27.413333333333338,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,hot_days_gt_35c,South,ALL,1.6666666666666667,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,scheduled_hours_per_day,South,ALL,9.236666666666666,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-04,avg_temp_c,West,ALL,18.66,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,cold_days_lt_10c,West,ALL,5.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-04,scheduled_hours_per_day,West,ALL,6.283333333333333,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-05,avg_temp_c,Central,ALL,30.876666666666665,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,hot_days_gt_35c,Central,ALL,23.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,scheduled_hours_per_day,Central,ALL,0.7666666666666667,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-05,avg_temp_c,North,ALL,28.290000000000003,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,hot_days_gt_35c,North,ALL,19.333333333333332,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,scheduled_hours_per_day,North,ALL,10.540000000000001,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-05,avg_temp_c,South,ALL,29.64333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,hot_days_gt_35c,South,ALL,6.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,scheduled_hours_per_day,South,ALL,12.0,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-05,avg_temp_c,West,ALL,24.28333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,hot_days_gt_35c,West,ALL,0.3333333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,cold_days_lt_10c,West,ALL,0.3333333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-05,scheduled_hours_per_day,West,ALL,9.43,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-06,avg_temp_c,Central,ALL,32.766666666666666,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,hot_days_gt_35c,Central,ALL,25.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,scheduled_hours_per_day,Central,ALL,0.8966666666666666,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-06,avg_temp_c,North,ALL,31.50333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,hot_days_gt_35c,North,ALL,24.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,scheduled_hours_per_day,North,ALL,11.943333333333333,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-06,avg_temp_c,South,ALL,30.286666666666665,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,hot_days_gt_35c,South,ALL,3.3333333333333335,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,scheduled_hours_per_day,South,ALL,12.0,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-06,avg_temp_c,West,ALL,27.516666666666666,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,hot_days_gt_35c,West,ALL,10.333333333333334,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-06,scheduled_hours_per_day,West,ALL,10.746666666666666,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-07,avg_temp_c,Central,ALL,30.19666666666667,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,hot_days_gt_35c,Central,ALL,13.333333333333334,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,scheduled_hours_per_day,Central,ALL,0.7766666666666666,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-07,avg_temp_c,North,ALL,29.526666666666667,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,hot_days_gt_35c,North,ALL,11.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,scheduled_hours_per_day,North,ALL,11.303333333333333,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-07,avg_temp_c,South,ALL,30.080000000000002,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,hot_days_gt_35c,South,ALL,3.3333333333333335,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,scheduled_hours_per_day,South,ALL,12.0,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-07,avg_temp_c,West,ALL,27.683333333333334,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,hot_days_gt_35c,West,ALL,15.666666666666666,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-07,scheduled_hours_per_day,West,ALL,9.966666666666667,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-08,avg_temp_c,Central,ALL,29.566666666666666,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,hot_days_gt_35c,Central,ALL,7.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,scheduled_hours_per_day,Central,ALL,0.7700000000000001,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-08,avg_temp_c,North,ALL,28.266666666666666,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,hot_days_gt_35c,North,ALL,5.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,scheduled_hours_per_day,North,ALL,11.073333333333332,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-08,avg_temp_c,South,ALL,28.146666666666665,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,hot_days_gt_35c,South,ALL,0.3333333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,scheduled_hours_per_day,South,ALL,11.520000000000001,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-08,avg_temp_c,West,ALL,25.936666666666667,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,hot_days_gt_35c,West,ALL,5.333333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-08,scheduled_hours_per_day,West,ALL,9.963333333333335,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-09,avg_temp_c,Central,ALL,28.92,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,hot_days_gt_35c,Central,ALL,10.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,scheduled_hours_per_day,Central,ALL,0.7233333333333333,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-09,avg_temp_c,North,ALL,27.583333333333332,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,hot_days_gt_35c,North,ALL,5.333333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,scheduled_hours_per_day,North,ALL,8.706666666666667,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-09,avg_temp_c,South,ALL,28.209999999999997,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,hot_days_gt_35c,South,ALL,1.6666666666666667,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,scheduled_hours_per_day,South,ALL,11.336666666666666,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-09,avg_temp_c,West,ALL,24.146666666666665,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,hot_days_gt_35c,West,ALL,0.3333333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-09,scheduled_hours_per_day,West,ALL,8.476666666666668,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-10,avg_temp_c,Central,ALL,24.36,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,hot_days_gt_35c,Central,ALL,1.6666666666666667,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,scheduled_hours_per_day,Central,ALL,0.5299999999999999,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-10,avg_temp_c,North,ALL,22.843333333333334,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,hot_days_gt_35c,North,ALL,1.1666666666666667,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,scheduled_hours_per_day,North,ALL,7.23,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-10,avg_temp_c,South,ALL,28.613333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,hot_days_gt_35c,South,ALL,6.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,scheduled_hours_per_day,South,ALL,9.716666666666667,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-10,avg_temp_c,West,ALL,19.466666666666665,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,cold_days_lt_10c,West,ALL,1.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-10,scheduled_hours_per_day,West,ALL,6.933333333333333,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-11,avg_temp_c,Central,ALL,18.790000000000003,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,hot_days_gt_35c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,cold_days_lt_10c,Central,ALL,3.6666666666666665,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,scheduled_hours_per_day,Central,ALL,0.48333333333333334,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-11,avg_temp_c,North,ALL,16.753333333333334,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,hot_days_gt_35c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,cold_days_lt_10c,North,ALL,9.166666666666666,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,scheduled_hours_per_day,North,ALL,7.193333333333333,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-11,avg_temp_c,South,ALL,25.92,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,hot_days_gt_35c,South,ALL,0.6666666666666666,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,scheduled_hours_per_day,South,ALL,8.786666666666665,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-11,avg_temp_c,West,ALL,13.61,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,cold_days_lt_10c,West,ALL,22.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-11,scheduled_hours_per_day,West,ALL,5.806666666666667,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-12,avg_temp_c,Central,ALL,13.339999999999998,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,hot_days_gt_35c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,cold_days_lt_10c,Central,ALL,25.666666666666668,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,scheduled_hours_per_day,Central,ALL,0.5033333333333333,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-12,avg_temp_c,North,ALL,11.703333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,hot_days_gt_35c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,cold_days_lt_10c,North,ALL,30.166666666666668,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,scheduled_hours_per_day,North,ALL,6.56,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-12,avg_temp_c,South,ALL,21.23,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,hot_days_gt_35c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,scheduled_hours_per_day,South,ALL,9.306666666666667,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-12,avg_temp_c,West,ALL,7.703333333333333,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,cold_days_lt_10c,West,ALL,31.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_val_2025,2024-12,2025-12,scheduled_hours_per_day,West,ALL,5.643333333333333,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_val_2025,2024-12,2025-01,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-01,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-01,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-01,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-01,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-01,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-02,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-02,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-02,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-02,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-02,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-02,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-03,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-03,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-03,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-03,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-03,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-03,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-04,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-04,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-04,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-04,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-04,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-04,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-05,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-05,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-05,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-05,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-05,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-05,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-06,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-06,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-06,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-06,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-06,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-06,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-07,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-07,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-07,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-07,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-07,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-07,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-08,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-08,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-08,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-08,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-08,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-08,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-09,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-09,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-09,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-09,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-09,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-09,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-10,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-10,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-10,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-10,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-10,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-10,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-11,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-11,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-11,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-11,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-11,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-11,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-12,pama_prod_lag_2,ALL,Automotive,12286.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-12,pama_prod_rolling_3m_lag_2,ALL,Automotive,10421.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-12,pama_prod_lag_2,ALL,Motorcycle,136926.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-12,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,123559.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-12,pama_prod_lag_2,ALL,Truck / Tractor,2686.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_val_2025,2024-12,2025-12,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2193.0,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_val_2025,2024-12,2025-01,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-01,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-01,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-01,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-02,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-02,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-02,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-02,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-03,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-03,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-03,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-03,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-04,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-04,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-04,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-04,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-05,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-05,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-05,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-05,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-06,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-06,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-06,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-06,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-07,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-07,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-07,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-07,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-08,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-08,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-08,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-08,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-09,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-09,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-09,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-09,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-10,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-10,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-10,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-10,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-11,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-11,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-11,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-11,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-12,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-12,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-12,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-12,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_val_2025,2024-12,2025-01,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_val_2025,2024-12,2025-02,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_val_2025,2024-12,2025-03,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_val_2025,2024-12,2025-04,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_val_2025,2024-12,2025-05,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_val_2025,2024-12,2025-06,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_val_2025,2024-12,2025-07,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_val_2025,2024-12,2025-08,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_val_2025,2024-12,2025-09,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_val_2025,2024-12,2025-10,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_val_2025,2024-12,2025-11,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_val_2025,2024-12,2025-12,fca_rs_per_kwh,ALL,ALL,-1.1445,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_test_2026,2025-12,2026-01,avg_temp_c,Central,ALL,10.715,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,hot_days_gt_35c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,cold_days_lt_10c,Central,ALL,29.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,scheduled_hours_per_day,Central,ALL,0.44749999999999995,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-01,avg_temp_c,North,ALL,10.0075,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,hot_days_gt_35c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,cold_days_lt_10c,North,ALL,30.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,scheduled_hours_per_day,North,ALL,6.71,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-01,avg_temp_c,South,ALL,18.7975,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,hot_days_gt_35c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,cold_days_lt_10c,South,ALL,1.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,scheduled_hours_per_day,South,ALL,8.1875,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-01,avg_temp_c,West,ALL,5.3875,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,cold_days_lt_10c,West,ALL,31.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-01,scheduled_hours_per_day,West,ALL,6.2299999999999995,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-02,avg_temp_c,Central,ALL,15.2575,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,hot_days_gt_35c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,cold_days_lt_10c,Central,ALL,18.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,scheduled_hours_per_day,Central,ALL,0.48,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-02,avg_temp_c,North,ALL,13.2175,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,hot_days_gt_35c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,cold_days_lt_10c,North,ALL,21.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,scheduled_hours_per_day,North,ALL,5.6450000000000005,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-02,avg_temp_c,South,ALL,22.182499999999997,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,hot_days_gt_35c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,scheduled_hours_per_day,South,ALL,8.4025,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-02,avg_temp_c,West,ALL,8.945,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,cold_days_lt_10c,West,ALL,28.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-02,scheduled_hours_per_day,West,ALL,5.2825,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-03,avg_temp_c,Central,ALL,20.78,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,hot_days_gt_35c,Central,ALL,0.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,cold_days_lt_10c,Central,ALL,1.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,scheduled_hours_per_day,Central,ALL,0.41250000000000003,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-03,avg_temp_c,North,ALL,18.49,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,hot_days_gt_35c,North,ALL,0.125,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,cold_days_lt_10c,North,ALL,5.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,scheduled_hours_per_day,North,ALL,6.0775,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-03,avg_temp_c,South,ALL,25.2325,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,hot_days_gt_35c,South,ALL,1.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,scheduled_hours_per_day,South,ALL,8.5525,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-03,avg_temp_c,West,ALL,13.0025,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,cold_days_lt_10c,West,ALL,23.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-03,scheduled_hours_per_day,West,ALL,5.0375,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-04,avg_temp_c,Central,ALL,27.1725,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,hot_days_gt_35c,Central,ALL,16.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,scheduled_hours_per_day,Central,ALL,0.655,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-04,avg_temp_c,North,ALL,24.155,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,hot_days_gt_35c,North,ALL,7.375,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,cold_days_lt_10c,North,ALL,0.125,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,scheduled_hours_per_day,North,ALL,8.4,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-04,avg_temp_c,South,ALL,27.845,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,hot_days_gt_35c,South,ALL,3.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,scheduled_hours_per_day,South,ALL,9.61,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-04,avg_temp_c,West,ALL,19.3625,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,cold_days_lt_10c,West,ALL,5.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-04,scheduled_hours_per_day,West,ALL,6.545,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-05,avg_temp_c,Central,ALL,31.1075,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,hot_days_gt_35c,Central,ALL,23.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,scheduled_hours_per_day,Central,ALL,0.7825,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-05,avg_temp_c,North,ALL,28.715,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,hot_days_gt_35c,North,ALL,18.875,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,scheduled_hours_per_day,North,ALL,10.617500000000001,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-05,avg_temp_c,South,ALL,29.8175,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,hot_days_gt_35c,South,ALL,5.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,scheduled_hours_per_day,South,ALL,12.0,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-05,avg_temp_c,West,ALL,24.6775,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,hot_days_gt_35c,West,ALL,2.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,cold_days_lt_10c,West,ALL,0.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-05,scheduled_hours_per_day,West,ALL,9.635000000000002,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-06,avg_temp_c,Central,ALL,32.92,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,hot_days_gt_35c,Central,ALL,24.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,scheduled_hours_per_day,Central,ALL,0.8875,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-06,avg_temp_c,North,ALL,31.7625,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,hot_days_gt_35c,North,ALL,23.625,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,scheduled_hours_per_day,North,ALL,12.0925,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-06,avg_temp_c,South,ALL,30.285,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,hot_days_gt_35c,South,ALL,3.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,scheduled_hours_per_day,South,ALL,12.0,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-06,avg_temp_c,West,ALL,27.57,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,hot_days_gt_35c,West,ALL,10.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-06,scheduled_hours_per_day,West,ALL,10.705,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-07,avg_temp_c,Central,ALL,30.015,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,hot_days_gt_35c,Central,ALL,10.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,scheduled_hours_per_day,Central,ALL,0.7625,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-07,avg_temp_c,North,ALL,29.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,hot_days_gt_35c,North,ALL,9.875,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,scheduled_hours_per_day,North,ALL,11.2925,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-07,avg_temp_c,South,ALL,30.0425,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,hot_days_gt_35c,South,ALL,2.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,scheduled_hours_per_day,South,ALL,12.0,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-07,avg_temp_c,West,ALL,27.8975,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,hot_days_gt_35c,West,ALL,17.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-07,scheduled_hours_per_day,West,ALL,10.072500000000002,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-08,avg_temp_c,Central,ALL,29.3925,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,hot_days_gt_35c,Central,ALL,6.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,scheduled_hours_per_day,Central,ALL,0.76,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-08,avg_temp_c,North,ALL,28.15,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,hot_days_gt_35c,North,ALL,4.625,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,scheduled_hours_per_day,North,ALL,10.605,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-08,avg_temp_c,South,ALL,28.2075,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,hot_days_gt_35c,South,ALL,0.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,scheduled_hours_per_day,South,ALL,11.64,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-08,avg_temp_c,West,ALL,26.2925,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,hot_days_gt_35c,West,ALL,8.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-08,scheduled_hours_per_day,West,ALL,9.955,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-09,avg_temp_c,Central,ALL,29.0775,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,hot_days_gt_35c,Central,ALL,10.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,scheduled_hours_per_day,Central,ALL,0.7225,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-09,avg_temp_c,North,ALL,27.675,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,hot_days_gt_35c,North,ALL,6.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,scheduled_hours_per_day,North,ALL,8.715,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-09,avg_temp_c,South,ALL,28.145,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,hot_days_gt_35c,South,ALL,1.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,scheduled_hours_per_day,South,ALL,11.5025,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-09,avg_temp_c,West,ALL,24.19,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,hot_days_gt_35c,West,ALL,0.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-09,scheduled_hours_per_day,West,ALL,8.505,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-10,avg_temp_c,Central,ALL,24.5125,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,hot_days_gt_35c,Central,ALL,1.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,scheduled_hours_per_day,Central,ALL,0.545,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-10,avg_temp_c,North,ALL,22.7375,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,hot_days_gt_35c,North,ALL,0.875,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,scheduled_hours_per_day,North,ALL,7.085,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-10,avg_temp_c,South,ALL,28.697499999999998,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,hot_days_gt_35c,South,ALL,7.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,scheduled_hours_per_day,South,ALL,9.295,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-10,avg_temp_c,West,ALL,19.134999999999998,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,cold_days_lt_10c,West,ALL,2.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-10,scheduled_hours_per_day,West,ALL,6.7575,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-11,avg_temp_c,Central,ALL,18.595,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,hot_days_gt_35c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,cold_days_lt_10c,Central,ALL,4.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,scheduled_hours_per_day,Central,ALL,0.46749999999999997,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-11,avg_temp_c,North,ALL,16.345,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,hot_days_gt_35c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,cold_days_lt_10c,North,ALL,11.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,scheduled_hours_per_day,North,ALL,7.0525,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-11,avg_temp_c,South,ALL,25.4625,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,hot_days_gt_35c,South,ALL,0.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,scheduled_hours_per_day,South,ALL,8.415000000000001,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-11,avg_temp_c,West,ALL,12.7275,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,cold_days_lt_10c,West,ALL,24.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+baseline_test_2026,2025-12,2026-11,scheduled_hours_per_day,West,ALL,5.8275,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+baseline_test_2026,2025-12,2026-01,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-01,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-01,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-01,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-01,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-01,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-02,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-02,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-02,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-02,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-02,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-02,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-03,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-03,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-03,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-03,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-03,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-03,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-04,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-04,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-04,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-04,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-04,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-04,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-05,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-05,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-05,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-05,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-05,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-05,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-06,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-06,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-06,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-06,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-06,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-06,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-07,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-07,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-07,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-07,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-07,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-07,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-08,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-08,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-08,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-08,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-08,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-08,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-09,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-09,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-09,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-09,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-09,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-09,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-10,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-10,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-10,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-10,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-10,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-10,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-11,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-11,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-11,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-11,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-11,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+baseline_test_2026,2025-12,2026-11,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+baseline_test_2026,2025-12,2026-01,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-01,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-01,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-01,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-02,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-02,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-02,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-02,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-03,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-03,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-03,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-03,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-04,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-04,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-04,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-04,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-05,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-05,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-05,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-05,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-06,customs_duty_pct,ALL,Automotive,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-06,customs_duty_pct,ALL,Motorcycle,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-06,customs_duty_pct,ALL,Truck / Tractor,35.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-06,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-07,customs_duty_pct,ALL,Automotive,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-07,customs_duty_pct,ALL,Motorcycle,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-07,customs_duty_pct,ALL,Truck / Tractor,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-07,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-08,customs_duty_pct,ALL,Automotive,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-08,customs_duty_pct,ALL,Motorcycle,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-08,customs_duty_pct,ALL,Truck / Tractor,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-08,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-09,customs_duty_pct,ALL,Automotive,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-09,customs_duty_pct,ALL,Motorcycle,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-09,customs_duty_pct,ALL,Truck / Tractor,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-09,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-10,customs_duty_pct,ALL,Automotive,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-10,customs_duty_pct,ALL,Motorcycle,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-10,customs_duty_pct,ALL,Truck / Tractor,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-10,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-11,customs_duty_pct,ALL,Automotive,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-11,customs_duty_pct,ALL,Motorcycle,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-11,customs_duty_pct,ALL,Truck / Tractor,25.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-11,customs_duty_pct,ALL,UPS / Solar,20.0,"Scheduled FBR customs duty policy rate; scenario only, excluded from primary model features.",True
+baseline_test_2026,2025-12,2026-01,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_test_2026,2025-12,2026-02,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_test_2026,2025-12,2026-03,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_test_2026,2025-12,2026-04,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_test_2026,2025-12,2026-05,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_test_2026,2025-12,2026-06,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_test_2026,2025-12,2026-07,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_test_2026,2025-12,2026-08,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_test_2026,2025-12,2026-09,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_test_2026,2025-12,2026-10,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+baseline_test_2026,2025-12,2026-11,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+policy_duty_frozen_test_2026,2025-12,2026-01,avg_temp_c,Central,ALL,10.715,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,hot_days_gt_35c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,cold_days_lt_10c,Central,ALL,29.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,scheduled_hours_per_day,Central,ALL,0.44749999999999995,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-01,avg_temp_c,North,ALL,10.0075,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,hot_days_gt_35c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,cold_days_lt_10c,North,ALL,30.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,scheduled_hours_per_day,North,ALL,6.71,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-01,avg_temp_c,South,ALL,18.7975,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,hot_days_gt_35c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,cold_days_lt_10c,South,ALL,1.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,scheduled_hours_per_day,South,ALL,8.1875,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-01,avg_temp_c,West,ALL,5.3875,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,cold_days_lt_10c,West,ALL,31.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,scheduled_hours_per_day,West,ALL,6.2299999999999995,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-02,avg_temp_c,Central,ALL,15.2575,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,hot_days_gt_35c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,cold_days_lt_10c,Central,ALL,18.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,scheduled_hours_per_day,Central,ALL,0.48,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-02,avg_temp_c,North,ALL,13.2175,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,hot_days_gt_35c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,cold_days_lt_10c,North,ALL,21.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,scheduled_hours_per_day,North,ALL,5.6450000000000005,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-02,avg_temp_c,South,ALL,22.182499999999997,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,hot_days_gt_35c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,scheduled_hours_per_day,South,ALL,8.4025,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-02,avg_temp_c,West,ALL,8.945,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,cold_days_lt_10c,West,ALL,28.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,scheduled_hours_per_day,West,ALL,5.2825,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-03,avg_temp_c,Central,ALL,20.78,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,hot_days_gt_35c,Central,ALL,0.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,cold_days_lt_10c,Central,ALL,1.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,scheduled_hours_per_day,Central,ALL,0.41250000000000003,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-03,avg_temp_c,North,ALL,18.49,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,hot_days_gt_35c,North,ALL,0.125,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,cold_days_lt_10c,North,ALL,5.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,scheduled_hours_per_day,North,ALL,6.0775,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-03,avg_temp_c,South,ALL,25.2325,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,hot_days_gt_35c,South,ALL,1.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,scheduled_hours_per_day,South,ALL,8.5525,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-03,avg_temp_c,West,ALL,13.0025,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,cold_days_lt_10c,West,ALL,23.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,scheduled_hours_per_day,West,ALL,5.0375,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-04,avg_temp_c,Central,ALL,27.1725,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,hot_days_gt_35c,Central,ALL,16.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,scheduled_hours_per_day,Central,ALL,0.655,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-04,avg_temp_c,North,ALL,24.155,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,hot_days_gt_35c,North,ALL,7.375,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,cold_days_lt_10c,North,ALL,0.125,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,scheduled_hours_per_day,North,ALL,8.4,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-04,avg_temp_c,South,ALL,27.845,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,hot_days_gt_35c,South,ALL,3.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,scheduled_hours_per_day,South,ALL,9.61,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-04,avg_temp_c,West,ALL,19.3625,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,cold_days_lt_10c,West,ALL,5.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,scheduled_hours_per_day,West,ALL,6.545,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-05,avg_temp_c,Central,ALL,31.1075,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,hot_days_gt_35c,Central,ALL,23.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,scheduled_hours_per_day,Central,ALL,0.7825,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-05,avg_temp_c,North,ALL,28.715,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,hot_days_gt_35c,North,ALL,18.875,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,scheduled_hours_per_day,North,ALL,10.617500000000001,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-05,avg_temp_c,South,ALL,29.8175,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,hot_days_gt_35c,South,ALL,5.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,scheduled_hours_per_day,South,ALL,12.0,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-05,avg_temp_c,West,ALL,24.6775,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,hot_days_gt_35c,West,ALL,2.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,cold_days_lt_10c,West,ALL,0.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,scheduled_hours_per_day,West,ALL,9.635000000000002,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-06,avg_temp_c,Central,ALL,32.92,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,hot_days_gt_35c,Central,ALL,24.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,scheduled_hours_per_day,Central,ALL,0.8875,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-06,avg_temp_c,North,ALL,31.7625,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,hot_days_gt_35c,North,ALL,23.625,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,scheduled_hours_per_day,North,ALL,12.0925,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-06,avg_temp_c,South,ALL,30.285,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,hot_days_gt_35c,South,ALL,3.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,scheduled_hours_per_day,South,ALL,12.0,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-06,avg_temp_c,West,ALL,27.57,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,hot_days_gt_35c,West,ALL,10.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,scheduled_hours_per_day,West,ALL,10.705,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-07,avg_temp_c,Central,ALL,30.015,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,hot_days_gt_35c,Central,ALL,10.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,scheduled_hours_per_day,Central,ALL,0.7625,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-07,avg_temp_c,North,ALL,29.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,hot_days_gt_35c,North,ALL,9.875,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,scheduled_hours_per_day,North,ALL,11.2925,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-07,avg_temp_c,South,ALL,30.0425,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,hot_days_gt_35c,South,ALL,2.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,scheduled_hours_per_day,South,ALL,12.0,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-07,avg_temp_c,West,ALL,27.8975,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,hot_days_gt_35c,West,ALL,17.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,scheduled_hours_per_day,West,ALL,10.072500000000002,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-08,avg_temp_c,Central,ALL,29.3925,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,hot_days_gt_35c,Central,ALL,6.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,scheduled_hours_per_day,Central,ALL,0.76,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-08,avg_temp_c,North,ALL,28.15,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,hot_days_gt_35c,North,ALL,4.625,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,scheduled_hours_per_day,North,ALL,10.605,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-08,avg_temp_c,South,ALL,28.2075,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,hot_days_gt_35c,South,ALL,0.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,scheduled_hours_per_day,South,ALL,11.64,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-08,avg_temp_c,West,ALL,26.2925,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,hot_days_gt_35c,West,ALL,8.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,scheduled_hours_per_day,West,ALL,9.955,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-09,avg_temp_c,Central,ALL,29.0775,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,hot_days_gt_35c,Central,ALL,10.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,scheduled_hours_per_day,Central,ALL,0.7225,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-09,avg_temp_c,North,ALL,27.675,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,hot_days_gt_35c,North,ALL,6.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,scheduled_hours_per_day,North,ALL,8.715,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-09,avg_temp_c,South,ALL,28.145,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,hot_days_gt_35c,South,ALL,1.75,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,scheduled_hours_per_day,South,ALL,11.5025,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-09,avg_temp_c,West,ALL,24.19,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,hot_days_gt_35c,West,ALL,0.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,cold_days_lt_10c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,scheduled_hours_per_day,West,ALL,8.505,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-10,avg_temp_c,Central,ALL,24.5125,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,hot_days_gt_35c,Central,ALL,1.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,cold_days_lt_10c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,scheduled_hours_per_day,Central,ALL,0.545,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-10,avg_temp_c,North,ALL,22.7375,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,hot_days_gt_35c,North,ALL,0.875,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,cold_days_lt_10c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,scheduled_hours_per_day,North,ALL,7.085,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-10,avg_temp_c,South,ALL,28.697499999999998,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,hot_days_gt_35c,South,ALL,7.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,scheduled_hours_per_day,South,ALL,9.295,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-10,avg_temp_c,West,ALL,19.134999999999998,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,cold_days_lt_10c,West,ALL,2.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,scheduled_hours_per_day,West,ALL,6.7575,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-11,avg_temp_c,Central,ALL,18.595,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,hot_days_gt_35c,Central,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,cold_days_lt_10c,Central,ALL,4.25,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,scheduled_hours_per_day,Central,ALL,0.46749999999999997,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-11,avg_temp_c,North,ALL,16.345,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,hot_days_gt_35c,North,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,cold_days_lt_10c,North,ALL,11.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,scheduled_hours_per_day,North,ALL,7.0525,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-11,avg_temp_c,South,ALL,25.4625,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,hot_days_gt_35c,South,ALL,0.5,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,cold_days_lt_10c,South,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,scheduled_hours_per_day,South,ALL,8.415000000000001,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-11,avg_temp_c,West,ALL,12.7275,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,hot_days_gt_35c,West,ALL,0.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,cold_days_lt_10c,West,ALL,24.0,"As-of-origin climatology by region and calendar month (data <= origin); scenario input, not realized weather.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,scheduled_hours_per_day,West,ALL,5.8275,As-of-origin scheduled-outage climatology by region and calendar month (data <= origin); Export remains structurally missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-01,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-01,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-01,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-01,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-01,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-01,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-02,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-02,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-02,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-02,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-02,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-02,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-03,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-03,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-03,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-03,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-03,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-03,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-04,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-04,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-04,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-04,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-04,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-04,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-05,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-05,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-05,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-05,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-05,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-05,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-06,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-06,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-06,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-06,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-06,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-06,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-07,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-07,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-07,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-07,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-07,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-07,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-08,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-08,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-08,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-08,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-08,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-08,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-09,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-09,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-09,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-09,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-09,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-09,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-10,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-10,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-10,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-10,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-10,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-10,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-11,pama_prod_lag_2,ALL,Automotive,18948.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-11,pama_prod_rolling_3m_lag_2,ALL,Automotive,17596.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-11,pama_prod_lag_2,ALL,Motorcycle,166697.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-11,pama_prod_rolling_3m_lag_2,ALL,Motorcycle,158077.3,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-11,pama_prod_lag_2,ALL,Truck / Tractor,2590.0,Operational persistence of latest lag-2 PAMA production known at origin (source through origin-2); UPS / Solar and Export remain missing.,True
+policy_duty_frozen_test_2026,2025-12,2026-11,pama_prod_rolling_3m_lag_2,ALL,Truck / Tractor,2424.7,Operational persistence of latest lag-2 3-month PAMA production average known at origin.,True
+policy_duty_frozen_test_2026,2025-12,2026-01,customs_duty_pct,ALL,Automotive,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,customs_duty_pct,ALL,Motorcycle,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,customs_duty_pct,ALL,Truck / Tractor,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,customs_duty_pct,ALL,UPS / Solar,20.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,customs_duty_pct,ALL,Automotive,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,customs_duty_pct,ALL,Motorcycle,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,customs_duty_pct,ALL,Truck / Tractor,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-02,customs_duty_pct,ALL,UPS / Solar,20.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,customs_duty_pct,ALL,Automotive,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,customs_duty_pct,ALL,Motorcycle,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,customs_duty_pct,ALL,Truck / Tractor,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-03,customs_duty_pct,ALL,UPS / Solar,20.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,customs_duty_pct,ALL,Automotive,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,customs_duty_pct,ALL,Motorcycle,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,customs_duty_pct,ALL,Truck / Tractor,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-04,customs_duty_pct,ALL,UPS / Solar,20.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,customs_duty_pct,ALL,Automotive,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,customs_duty_pct,ALL,Motorcycle,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,customs_duty_pct,ALL,Truck / Tractor,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-05,customs_duty_pct,ALL,UPS / Solar,20.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,customs_duty_pct,ALL,Automotive,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,customs_duty_pct,ALL,Motorcycle,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,customs_duty_pct,ALL,Truck / Tractor,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-06,customs_duty_pct,ALL,UPS / Solar,20.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,customs_duty_pct,ALL,Automotive,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,customs_duty_pct,ALL,Motorcycle,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,customs_duty_pct,ALL,Truck / Tractor,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-07,customs_duty_pct,ALL,UPS / Solar,20.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,customs_duty_pct,ALL,Automotive,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,customs_duty_pct,ALL,Motorcycle,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,customs_duty_pct,ALL,Truck / Tractor,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-08,customs_duty_pct,ALL,UPS / Solar,20.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,customs_duty_pct,ALL,Automotive,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,customs_duty_pct,ALL,Motorcycle,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,customs_duty_pct,ALL,Truck / Tractor,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-09,customs_duty_pct,ALL,UPS / Solar,20.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,customs_duty_pct,ALL,Automotive,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,customs_duty_pct,ALL,Motorcycle,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,customs_duty_pct,ALL,Truck / Tractor,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-10,customs_duty_pct,ALL,UPS / Solar,20.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,customs_duty_pct,ALL,Automotive,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,customs_duty_pct,ALL,Motorcycle,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,customs_duty_pct,ALL,Truck / Tractor,35.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-11,customs_duty_pct,ALL,UPS / Solar,20.0,"Customs duty frozen at origin-month rate; scenario only, excluded from primary model features.",True
+policy_duty_frozen_test_2026,2025-12,2026-01,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+policy_duty_frozen_test_2026,2025-12,2026-02,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+policy_duty_frozen_test_2026,2025-12,2026-03,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+policy_duty_frozen_test_2026,2025-12,2026-04,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+policy_duty_frozen_test_2026,2025-12,2026-05,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+policy_duty_frozen_test_2026,2025-12,2026-06,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+policy_duty_frozen_test_2026,2025-12,2026-07,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+policy_duty_frozen_test_2026,2025-12,2026-08,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+policy_duty_frozen_test_2026,2025-12,2026-09,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+policy_duty_frozen_test_2026,2025-12,2026-10,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True
+policy_duty_frozen_test_2026,2025-12,2026-11,fca_rs_per_kwh,ALL,ALL,-0.8816,Persistence of latest billed-month FCA at/before origin; excluded from primary models and billed-month keyed.,True

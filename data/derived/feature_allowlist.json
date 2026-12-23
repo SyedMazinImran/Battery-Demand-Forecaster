@@ -1,0 +1,96 @@
+{
+  "target": "units_sold",
+  "time_column": "year_month",
+  "target_definition": "Recorded monthly demand (units_sold), Regular orders only; 9 Tender / contract rows (~35,076 units, ~0.4%) are excluded and no stockout/returns adjustment is applied.",
+  "id_columns": [
+    "region",
+    "channel",
+    "segment"
+  ],
+  "core_operational": [
+    "region",
+    "channel",
+    "segment",
+    "month_sin",
+    "month_cos",
+    "units_lag_1",
+    "units_lag_12",
+    "avg_temp_c",
+    "hot_days_gt_35c",
+    "cold_days_lt_10c",
+    "scheduled_hours_per_day",
+    "pama_prod_lag_2",
+    "pama_prod_rolling_3m_lag_2"
+  ],
+  "oracle_comparison": [
+    "region",
+    "channel",
+    "segment",
+    "month_sin",
+    "month_cos",
+    "units_lag_1",
+    "units_lag_12",
+    "avg_temp_c",
+    "hot_days_gt_35c",
+    "cold_days_lt_10c",
+    "scheduled_hours_per_day",
+    "pama_prod_lag_1",
+    "pama_prod_rolling_3m_lag_1"
+  ],
+  "optional_ablation": [
+    "is_rabi_harvest",
+    "is_kharif_harvest",
+    "actual_outage_hours_per_day",
+    "pama_sales_lag_12"
+  ],
+  "direct_horizon_operational": [
+    "region",
+    "channel",
+    "segment",
+    "horizon",
+    "month_sin",
+    "month_cos",
+    "units_origin",
+    "units_trailing_3m_mean",
+    "units_trailing_6m_mean",
+    "units_lag_12",
+    "avg_temp_c",
+    "hot_days_gt_35c",
+    "cold_days_lt_10c",
+    "scheduled_hours_per_day",
+    "pama_prod_lag_2",
+    "pama_prod_rolling_3m_lag_2"
+  ],
+  "direct_horizon_optional_ablation": [
+    "is_rabi_harvest",
+    "is_kharif_harvest"
+  ],
+  "baseline_helpers": [
+    "units_prev_3m_mean"
+  ],
+  "scenario_only": {
+    "customs_duty_pct": "Not learnable: 25% first appears inside the 2026 test period; scenario/ablation only.",
+    "fca_rs_per_kwh": "Incomplete, global, billed-month keyed; excluded from primary models."
+  },
+  "always_forbidden": {
+    "units_sold": "target variable",
+    "sales_value_pkr": "contemporaneous target leakage",
+    "year_month": "raw time label; use only for splitting and calendar derivation",
+    "customs_duty_pct": "unseen 25% level appears only in test period; scenario/ablation only",
+    "fca_rs_per_kwh": "incomplete, global, billed-month keyed; excluded from primary models",
+    "max_temp_c": "redundant with avg_temp_c (~0.98 correlation)",
+    "min_temp_c": "redundant with avg_temp_c (~0.98 correlation)",
+    "season": "redundant with month_sin/month_cos",
+    "is_summer": "redundant with month_sin/month_cos",
+    "is_winter": "redundant with month_sin/month_cos",
+    "pama_sales_lag_1": "redundant with pama_prod_lag_1 (~0.999 correlation)",
+    "pama_tractors_lag_1": "redundant with Truck/Tractor pama_prod_lag_1 (~0.98 correlation)",
+    "lithium_ion_duty_pct": "removed from rebuilt dataset; was constant"
+  },
+  "notes": [
+    "Operational primary mode uses lag-2 PAMA, scheduled outages, and as-of-origin weather/outage climatology.",
+    "Oracle comparison mode replaces lag-2 PAMA with realized lag-1 PAMA and uses observed future features.",
+    "Direct-horizon tables contain only features known at the origin under the baseline scenario.",
+    "Structural NaNs must be preserved; do not zero-impute PAMA, outage, or FCA across channels/segments."
+  ]
+}

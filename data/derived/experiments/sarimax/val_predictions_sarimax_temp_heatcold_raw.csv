@@ -1,0 +1,385 @@
+split,origin_month,year_month,horizon,region,channel,segment,units_sold,method,prediction,subperiod
+val,2024-12,2025-01,1,Central,Dealer,Automotive,14056.0,sarimax_temp_heatcold_raw,14444.697656503682,2025_H1
+val,2024-12,2025-02,2,Central,Dealer,Automotive,13762.0,sarimax_temp_heatcold_raw,14726.658497718756,2025_H1
+val,2024-12,2025-03,3,Central,Dealer,Automotive,11693.0,sarimax_temp_heatcold_raw,12078.88042879682,2025_H1
+val,2024-12,2025-04,4,Central,Dealer,Automotive,12199.0,sarimax_temp_heatcold_raw,12675.365713094363,2025_H1
+val,2024-12,2025-05,5,Central,Dealer,Automotive,11677.0,sarimax_temp_heatcold_raw,12751.647046115531,2025_H1
+val,2024-12,2025-06,6,Central,Dealer,Automotive,13221.0,sarimax_temp_heatcold_raw,12138.707859636199,2025_H1
+val,2024-12,2025-07,7,Central,Dealer,Automotive,11843.0,sarimax_temp_heatcold_raw,11790.502052460588,2025_H2
+val,2024-12,2025-08,8,Central,Dealer,Automotive,11720.0,sarimax_temp_heatcold_raw,11499.479683734215,2025_H2
+val,2024-12,2025-09,9,Central,Dealer,Automotive,10750.0,sarimax_temp_heatcold_raw,11905.202314757851,2025_H2
+val,2024-12,2025-10,10,Central,Dealer,Automotive,11686.0,sarimax_temp_heatcold_raw,12241.120790288163,2025_H2
+val,2024-12,2025-11,11,Central,Dealer,Automotive,12500.0,sarimax_temp_heatcold_raw,11828.69044108065,2025_H2
+val,2024-12,2025-12,12,Central,Dealer,Automotive,12989.0,sarimax_temp_heatcold_raw,13937.539749706462,2025_H2
+val,2024-12,2025-01,1,Central,Dealer,Motorcycle,9312.0,sarimax_temp_heatcold_raw,9474.082878415065,2025_H1
+val,2024-12,2025-02,2,Central,Dealer,Motorcycle,10138.0,sarimax_temp_heatcold_raw,9321.840508258592,2025_H1
+val,2024-12,2025-03,3,Central,Dealer,Motorcycle,9074.0,sarimax_temp_heatcold_raw,8842.942727065121,2025_H1
+val,2024-12,2025-04,4,Central,Dealer,Motorcycle,9593.0,sarimax_temp_heatcold_raw,8745.195150675172,2025_H1
+val,2024-12,2025-05,5,Central,Dealer,Motorcycle,8826.0,sarimax_temp_heatcold_raw,8935.044704336247,2025_H1
+val,2024-12,2025-06,6,Central,Dealer,Motorcycle,10052.0,sarimax_temp_heatcold_raw,9052.052986684183,2025_H1
+val,2024-12,2025-07,7,Central,Dealer,Motorcycle,9345.0,sarimax_temp_heatcold_raw,8969.583089865273,2025_H2
+val,2024-12,2025-08,8,Central,Dealer,Motorcycle,9331.0,sarimax_temp_heatcold_raw,8977.158378842976,2025_H2
+val,2024-12,2025-09,9,Central,Dealer,Motorcycle,10420.0,sarimax_temp_heatcold_raw,8914.857311684022,2025_H2
+val,2024-12,2025-10,10,Central,Dealer,Motorcycle,9890.0,sarimax_temp_heatcold_raw,8852.05079939316,2025_H2
+val,2024-12,2025-11,11,Central,Dealer,Motorcycle,10076.0,sarimax_temp_heatcold_raw,8629.81227228994,2025_H2
+val,2024-12,2025-12,12,Central,Dealer,Motorcycle,10416.0,sarimax_temp_heatcold_raw,9436.17128874563,2025_H2
+val,2024-12,2025-01,1,Central,Dealer,Truck / Tractor,1474.0,sarimax_temp_heatcold_raw,1778.8061534129079,2025_H1
+val,2024-12,2025-02,2,Central,Dealer,Truck / Tractor,1768.0,sarimax_temp_heatcold_raw,1649.7764377645997,2025_H1
+val,2024-12,2025-03,3,Central,Dealer,Truck / Tractor,1447.0,sarimax_temp_heatcold_raw,1531.7195030147916,2025_H1
+val,2024-12,2025-04,4,Central,Dealer,Truck / Tractor,1465.0,sarimax_temp_heatcold_raw,1625.00946514579,2025_H1
+val,2024-12,2025-05,5,Central,Dealer,Truck / Tractor,1459.0,sarimax_temp_heatcold_raw,1683.3030940805552,2025_H1
+val,2024-12,2025-06,6,Central,Dealer,Truck / Tractor,1560.0,sarimax_temp_heatcold_raw,1788.9487797705592,2025_H1
+val,2024-12,2025-07,7,Central,Dealer,Truck / Tractor,1684.0,sarimax_temp_heatcold_raw,1855.3473725381405,2025_H2
+val,2024-12,2025-08,8,Central,Dealer,Truck / Tractor,1592.0,sarimax_temp_heatcold_raw,1913.709244123448,2025_H2
+val,2024-12,2025-09,9,Central,Dealer,Truck / Tractor,1510.0,sarimax_temp_heatcold_raw,1923.5538840565437,2025_H2
+val,2024-12,2025-10,10,Central,Dealer,Truck / Tractor,1570.0,sarimax_temp_heatcold_raw,2058.328582797699,2025_H2
+val,2024-12,2025-11,11,Central,Dealer,Truck / Tractor,1704.0,sarimax_temp_heatcold_raw,2051.2417754352646,2025_H2
+val,2024-12,2025-12,12,Central,Dealer,Truck / Tractor,1657.0,sarimax_temp_heatcold_raw,2168.477193702075,2025_H2
+val,2024-12,2025-01,1,Central,Dealer,UPS / Solar,9990.0,sarimax_temp_heatcold_raw,9607.284093503018,2025_H1
+val,2024-12,2025-02,2,Central,Dealer,UPS / Solar,9279.0,sarimax_temp_heatcold_raw,9845.718827796034,2025_H1
+val,2024-12,2025-03,3,Central,Dealer,UPS / Solar,10350.0,sarimax_temp_heatcold_raw,10235.965762040114,2025_H1
+val,2024-12,2025-04,4,Central,Dealer,UPS / Solar,9683.0,sarimax_temp_heatcold_raw,11878.045658269788,2025_H1
+val,2024-12,2025-05,5,Central,Dealer,UPS / Solar,11194.0,sarimax_temp_heatcold_raw,12373.741701051336,2025_H1
+val,2024-12,2025-06,6,Central,Dealer,UPS / Solar,11029.0,sarimax_temp_heatcold_raw,12178.563770858726,2025_H1
+val,2024-12,2025-07,7,Central,Dealer,UPS / Solar,11073.0,sarimax_temp_heatcold_raw,12649.95962207746,2025_H2
+val,2024-12,2025-08,8,Central,Dealer,UPS / Solar,10841.0,sarimax_temp_heatcold_raw,13219.163184731988,2025_H2
+val,2024-12,2025-09,9,Central,Dealer,UPS / Solar,9273.0,sarimax_temp_heatcold_raw,12182.527514453675,2025_H2
+val,2024-12,2025-10,10,Central,Dealer,UPS / Solar,9662.0,sarimax_temp_heatcold_raw,12219.875556326417,2025_H2
+val,2024-12,2025-11,11,Central,Dealer,UPS / Solar,8833.0,sarimax_temp_heatcold_raw,11487.365007394019,2025_H2
+val,2024-12,2025-12,12,Central,Dealer,UPS / Solar,8736.0,sarimax_temp_heatcold_raw,11754.967463704137,2025_H2
+val,2024-12,2025-01,1,Central,Export,Automotive,538.0,sarimax_temp_heatcold_raw,485.96825355477216,2025_H1
+val,2024-12,2025-02,2,Central,Export,Automotive,591.0,sarimax_temp_heatcold_raw,531.4786048066757,2025_H1
+val,2024-12,2025-03,3,Central,Export,Automotive,513.0,sarimax_temp_heatcold_raw,558.5472870600778,2025_H1
+val,2024-12,2025-04,4,Central,Export,Automotive,512.0,sarimax_temp_heatcold_raw,521.6982526733566,2025_H1
+val,2024-12,2025-05,5,Central,Export,Automotive,624.0,sarimax_temp_heatcold_raw,541.9602219103917,2025_H1
+val,2024-12,2025-06,6,Central,Export,Automotive,541.0,sarimax_temp_heatcold_raw,514.4168483354889,2025_H1
+val,2024-12,2025-07,7,Central,Export,Automotive,522.0,sarimax_temp_heatcold_raw,540.633187155335,2025_H2
+val,2024-12,2025-08,8,Central,Export,Automotive,543.0,sarimax_temp_heatcold_raw,580.6023894087617,2025_H2
+val,2024-12,2025-09,9,Central,Export,Automotive,600.0,sarimax_temp_heatcold_raw,546.0070194767951,2025_H2
+val,2024-12,2025-10,10,Central,Export,Automotive,542.0,sarimax_temp_heatcold_raw,560.3136024851824,2025_H2
+val,2024-12,2025-11,11,Central,Export,Automotive,589.0,sarimax_temp_heatcold_raw,543.925986473078,2025_H2
+val,2024-12,2025-12,12,Central,Export,Automotive,603.0,sarimax_temp_heatcold_raw,553.4335660045598,2025_H2
+val,2024-12,2025-01,1,Central,Institutional,UPS / Solar,850.0,sarimax_temp_heatcold_raw,895.2299362397277,2025_H1
+val,2024-12,2025-02,2,Central,Institutional,UPS / Solar,880.0,sarimax_temp_heatcold_raw,881.2389306027671,2025_H1
+val,2024-12,2025-03,3,Central,Institutional,UPS / Solar,935.0,sarimax_temp_heatcold_raw,949.5020625271828,2025_H1
+val,2024-12,2025-04,4,Central,Institutional,UPS / Solar,919.0,sarimax_temp_heatcold_raw,1046.983954276453,2025_H1
+val,2024-12,2025-05,5,Central,Institutional,UPS / Solar,941.0,sarimax_temp_heatcold_raw,1090.342260018896,2025_H1
+val,2024-12,2025-06,6,Central,Institutional,UPS / Solar,1033.0,sarimax_temp_heatcold_raw,1221.958833697115,2025_H1
+val,2024-12,2025-07,7,Central,Institutional,UPS / Solar,972.0,sarimax_temp_heatcold_raw,1158.857500074215,2025_H2
+val,2024-12,2025-08,8,Central,Institutional,UPS / Solar,999.0,sarimax_temp_heatcold_raw,1069.3382554843286,2025_H2
+val,2024-12,2025-09,9,Central,Institutional,UPS / Solar,877.0,sarimax_temp_heatcold_raw,1139.0002418991928,2025_H2
+val,2024-12,2025-10,10,Central,Institutional,UPS / Solar,821.0,sarimax_temp_heatcold_raw,1048.7283747275776,2025_H2
+val,2024-12,2025-11,11,Central,Institutional,UPS / Solar,883.0,sarimax_temp_heatcold_raw,1117.8238060580081,2025_H2
+val,2024-12,2025-12,12,Central,Institutional,UPS / Solar,846.0,sarimax_temp_heatcold_raw,1077.370194800506,2025_H2
+val,2024-12,2025-01,1,Central,OEM,Automotive,2677.0,sarimax_temp_heatcold_raw,2399.468145615935,2025_H1
+val,2024-12,2025-02,2,Central,OEM,Automotive,2703.0,sarimax_temp_heatcold_raw,2322.1549024290557,2025_H1
+val,2024-12,2025-03,3,Central,OEM,Automotive,2998.0,sarimax_temp_heatcold_raw,2530.2110746567773,2025_H1
+val,2024-12,2025-04,4,Central,OEM,Automotive,2856.0,sarimax_temp_heatcold_raw,2646.4900101209546,2025_H1
+val,2024-12,2025-05,5,Central,OEM,Automotive,3542.0,sarimax_temp_heatcold_raw,2790.1186756036304,2025_H1
+val,2024-12,2025-06,6,Central,OEM,Automotive,3401.0,sarimax_temp_heatcold_raw,2985.0941418615557,2025_H1
+val,2024-12,2025-07,7,Central,OEM,Automotive,2894.0,sarimax_temp_heatcold_raw,2723.660131380748,2025_H2
+val,2024-12,2025-08,8,Central,OEM,Automotive,3021.0,sarimax_temp_heatcold_raw,2896.5975888180224,2025_H2
+val,2024-12,2025-09,9,Central,OEM,Automotive,2801.0,sarimax_temp_heatcold_raw,3046.514392537251,2025_H2
+val,2024-12,2025-10,10,Central,OEM,Automotive,3071.0,sarimax_temp_heatcold_raw,3220.398131761775,2025_H2
+val,2024-12,2025-11,11,Central,OEM,Automotive,3141.0,sarimax_temp_heatcold_raw,3280.811865583537,2025_H2
+val,2024-12,2025-12,12,Central,OEM,Automotive,2957.0,sarimax_temp_heatcold_raw,3541.1744208576997,2025_H2
+val,2024-12,2025-01,1,Central,OEM,Motorcycle,4041.0,sarimax_temp_heatcold_raw,4873.99052982103,2025_H1
+val,2024-12,2025-02,2,Central,OEM,Motorcycle,4640.0,sarimax_temp_heatcold_raw,4988.4888619851445,2025_H1
+val,2024-12,2025-03,3,Central,OEM,Motorcycle,5006.0,sarimax_temp_heatcold_raw,5639.323016037317,2025_H1
+val,2024-12,2025-04,4,Central,OEM,Motorcycle,4790.0,sarimax_temp_heatcold_raw,5534.0674589752325,2025_H1
+val,2024-12,2025-05,5,Central,OEM,Motorcycle,4995.0,sarimax_temp_heatcold_raw,6018.249229319588,2025_H1
+val,2024-12,2025-06,6,Central,OEM,Motorcycle,4656.0,sarimax_temp_heatcold_raw,6199.476172179621,2025_H1
+val,2024-12,2025-07,7,Central,OEM,Motorcycle,4243.0,sarimax_temp_heatcold_raw,6214.6749915538385,2025_H2
+val,2024-12,2025-08,8,Central,OEM,Motorcycle,4655.0,sarimax_temp_heatcold_raw,6380.0119258626955,2025_H2
+val,2024-12,2025-09,9,Central,OEM,Motorcycle,5271.0,sarimax_temp_heatcold_raw,6797.5202352643755,2025_H2
+val,2024-12,2025-10,10,Central,OEM,Motorcycle,4785.0,sarimax_temp_heatcold_raw,7063.9783566135775,2025_H2
+val,2024-12,2025-11,11,Central,OEM,Motorcycle,5292.0,sarimax_temp_heatcold_raw,7587.696513821981,2025_H2
+val,2024-12,2025-12,12,Central,OEM,Motorcycle,5510.0,sarimax_temp_heatcold_raw,8081.5210935339,2025_H2
+val,2024-12,2025-01,1,North,Dealer,Automotive,14490.0,sarimax_temp_heatcold_raw,15281.648959017208,2025_H1
+val,2024-12,2025-02,2,North,Dealer,Automotive,14900.0,sarimax_temp_heatcold_raw,14801.694474185384,2025_H1
+val,2024-12,2025-03,3,North,Dealer,Automotive,12467.0,sarimax_temp_heatcold_raw,13761.10340928492,2025_H1
+val,2024-12,2025-04,4,North,Dealer,Automotive,12978.0,sarimax_temp_heatcold_raw,13588.401575772714,2025_H1
+val,2024-12,2025-05,5,North,Dealer,Automotive,12594.0,sarimax_temp_heatcold_raw,13485.31075169121,2025_H1
+val,2024-12,2025-06,6,North,Dealer,Automotive,14334.0,sarimax_temp_heatcold_raw,14204.310314049268,2025_H1
+val,2024-12,2025-07,7,North,Dealer,Automotive,13610.0,sarimax_temp_heatcold_raw,13907.053639078722,2025_H2
+val,2024-12,2025-08,8,North,Dealer,Automotive,12395.0,sarimax_temp_heatcold_raw,13217.170894645122,2025_H2
+val,2024-12,2025-09,9,North,Dealer,Automotive,11700.0,sarimax_temp_heatcold_raw,12995.35207069065,2025_H2
+val,2024-12,2025-10,10,North,Dealer,Automotive,12342.0,sarimax_temp_heatcold_raw,13118.882959852932,2025_H2
+val,2024-12,2025-11,11,North,Dealer,Automotive,12885.0,sarimax_temp_heatcold_raw,14406.413349856073,2025_H2
+val,2024-12,2025-12,12,North,Dealer,Automotive,14267.0,sarimax_temp_heatcold_raw,16074.75763081686,2025_H2
+val,2024-12,2025-01,1,North,Dealer,Motorcycle,10120.0,sarimax_temp_heatcold_raw,10217.144330507075,2025_H1
+val,2024-12,2025-02,2,North,Dealer,Motorcycle,10752.0,sarimax_temp_heatcold_raw,9819.292605816348,2025_H1
+val,2024-12,2025-03,3,North,Dealer,Motorcycle,9522.0,sarimax_temp_heatcold_raw,9606.167869169421,2025_H1
+val,2024-12,2025-04,4,North,Dealer,Motorcycle,10365.0,sarimax_temp_heatcold_raw,9387.202031464902,2025_H1
+val,2024-12,2025-05,5,North,Dealer,Motorcycle,9877.0,sarimax_temp_heatcold_raw,9262.532077272099,2025_H1
+val,2024-12,2025-06,6,North,Dealer,Motorcycle,10553.0,sarimax_temp_heatcold_raw,9391.574361007712,2025_H1
+val,2024-12,2025-07,7,North,Dealer,Motorcycle,10279.0,sarimax_temp_heatcold_raw,9750.684179944823,2025_H2
+val,2024-12,2025-08,8,North,Dealer,Motorcycle,10264.0,sarimax_temp_heatcold_raw,9784.33715509715,2025_H2
+val,2024-12,2025-09,9,North,Dealer,Motorcycle,11803.0,sarimax_temp_heatcold_raw,9869.259949289972,2025_H2
+val,2024-12,2025-10,10,North,Dealer,Motorcycle,10335.0,sarimax_temp_heatcold_raw,9570.2547657469,2025_H2
+val,2024-12,2025-11,11,North,Dealer,Motorcycle,10888.0,sarimax_temp_heatcold_raw,9333.015350146363,2025_H2
+val,2024-12,2025-12,12,North,Dealer,Motorcycle,10852.0,sarimax_temp_heatcold_raw,10105.525398339269,2025_H2
+val,2024-12,2025-01,1,North,Dealer,Truck / Tractor,1638.0,sarimax_temp_heatcold_raw,1956.16521760025,2025_H1
+val,2024-12,2025-02,2,North,Dealer,Truck / Tractor,1775.0,sarimax_temp_heatcold_raw,1832.6855955413598,2025_H1
+val,2024-12,2025-03,3,North,Dealer,Truck / Tractor,1614.0,sarimax_temp_heatcold_raw,1821.717966902318,2025_H1
+val,2024-12,2025-04,4,North,Dealer,Truck / Tractor,1561.0,sarimax_temp_heatcold_raw,1919.5802729552106,2025_H1
+val,2024-12,2025-05,5,North,Dealer,Truck / Tractor,1717.0,sarimax_temp_heatcold_raw,1841.6230372485982,2025_H1
+val,2024-12,2025-06,6,North,Dealer,Truck / Tractor,1722.0,sarimax_temp_heatcold_raw,1896.765682749913,2025_H1
+val,2024-12,2025-07,7,North,Dealer,Truck / Tractor,1656.0,sarimax_temp_heatcold_raw,1884.6073281983324,2025_H2
+val,2024-12,2025-08,8,North,Dealer,Truck / Tractor,1788.0,sarimax_temp_heatcold_raw,1840.4452196057327,2025_H2
+val,2024-12,2025-09,9,North,Dealer,Truck / Tractor,1627.0,sarimax_temp_heatcold_raw,1890.1746717437488,2025_H2
+val,2024-12,2025-10,10,North,Dealer,Truck / Tractor,1618.0,sarimax_temp_heatcold_raw,2025.7260303551514,2025_H2
+val,2024-12,2025-11,11,North,Dealer,Truck / Tractor,1810.0,sarimax_temp_heatcold_raw,1923.6547859512402,2025_H2
+val,2024-12,2025-12,12,North,Dealer,Truck / Tractor,1712.0,sarimax_temp_heatcold_raw,2066.8740705215014,2025_H2
+val,2024-12,2025-01,1,North,Dealer,UPS / Solar,10032.0,sarimax_temp_heatcold_raw,8931.748319865728,2025_H1
+val,2024-12,2025-02,2,North,Dealer,UPS / Solar,9914.0,sarimax_temp_heatcold_raw,9468.424565478497,2025_H1
+val,2024-12,2025-03,3,North,Dealer,UPS / Solar,11164.0,sarimax_temp_heatcold_raw,10609.562095097306,2025_H1
+val,2024-12,2025-04,4,North,Dealer,UPS / Solar,10684.0,sarimax_temp_heatcold_raw,11515.391711446959,2025_H1
+val,2024-12,2025-05,5,North,Dealer,UPS / Solar,12598.0,sarimax_temp_heatcold_raw,11314.836332842131,2025_H1
+val,2024-12,2025-06,6,North,Dealer,UPS / Solar,11195.0,sarimax_temp_heatcold_raw,11666.702839439846,2025_H1
+val,2024-12,2025-07,7,North,Dealer,UPS / Solar,11646.0,sarimax_temp_heatcold_raw,12046.069466156463,2025_H2
+val,2024-12,2025-08,8,North,Dealer,UPS / Solar,11848.0,sarimax_temp_heatcold_raw,12564.244826187534,2025_H2
+val,2024-12,2025-09,9,North,Dealer,UPS / Solar,9920.0,sarimax_temp_heatcold_raw,12013.089764972505,2025_H2
+val,2024-12,2025-10,10,North,Dealer,UPS / Solar,10721.0,sarimax_temp_heatcold_raw,11199.022138442464,2025_H2
+val,2024-12,2025-11,11,North,Dealer,UPS / Solar,9195.0,sarimax_temp_heatcold_raw,10263.37371340342,2025_H2
+val,2024-12,2025-12,12,North,Dealer,UPS / Solar,9039.0,sarimax_temp_heatcold_raw,9689.299489531579,2025_H2
+val,2024-12,2025-01,1,North,Export,Automotive,548.0,sarimax_temp_heatcold_raw,550.4363732823005,2025_H1
+val,2024-12,2025-02,2,North,Export,Automotive,619.0,sarimax_temp_heatcold_raw,592.097382254586,2025_H1
+val,2024-12,2025-03,3,North,Export,Automotive,573.0,sarimax_temp_heatcold_raw,585.6390237963628,2025_H1
+val,2024-12,2025-04,4,North,Export,Automotive,556.0,sarimax_temp_heatcold_raw,556.7161659431091,2025_H1
+val,2024-12,2025-05,5,North,Export,Automotive,655.0,sarimax_temp_heatcold_raw,598.3829707258589,2025_H1
+val,2024-12,2025-06,6,North,Export,Automotive,576.0,sarimax_temp_heatcold_raw,608.3951884353285,2025_H1
+val,2024-12,2025-07,7,North,Export,Automotive,568.0,sarimax_temp_heatcold_raw,616.4032432255478,2025_H2
+val,2024-12,2025-08,8,North,Export,Automotive,584.0,sarimax_temp_heatcold_raw,626.4117574396321,2025_H2
+val,2024-12,2025-09,9,North,Export,Automotive,628.0,sarimax_temp_heatcold_raw,610.7575332501204,2025_H2
+val,2024-12,2025-10,10,North,Export,Automotive,589.0,sarimax_temp_heatcold_raw,642.4286833975256,2025_H2
+val,2024-12,2025-11,11,North,Export,Automotive,583.0,sarimax_temp_heatcold_raw,628.1049671946244,2025_H2
+val,2024-12,2025-12,12,North,Export,Automotive,609.0,sarimax_temp_heatcold_raw,606.1140760199128,2025_H2
+val,2024-12,2025-01,1,North,Institutional,UPS / Solar,892.0,sarimax_temp_heatcold_raw,931.1549206318111,2025_H1
+val,2024-12,2025-02,2,North,Institutional,UPS / Solar,952.0,sarimax_temp_heatcold_raw,958.7594374741071,2025_H1
+val,2024-12,2025-03,3,North,Institutional,UPS / Solar,930.0,sarimax_temp_heatcold_raw,1047.7293460020678,2025_H1
+val,2024-12,2025-04,4,North,Institutional,UPS / Solar,976.0,sarimax_temp_heatcold_raw,1086.81563263699,2025_H1
+val,2024-12,2025-05,5,North,Institutional,UPS / Solar,942.0,sarimax_temp_heatcold_raw,1127.3208176144058,2025_H1
+val,2024-12,2025-06,6,North,Institutional,UPS / Solar,1141.0,sarimax_temp_heatcold_raw,1204.8659637462542,2025_H1
+val,2024-12,2025-07,7,North,Institutional,UPS / Solar,1093.0,sarimax_temp_heatcold_raw,1118.7601499281718,2025_H2
+val,2024-12,2025-08,8,North,Institutional,UPS / Solar,1081.0,sarimax_temp_heatcold_raw,1093.7939699720037,2025_H2
+val,2024-12,2025-09,9,North,Institutional,UPS / Solar,938.0,sarimax_temp_heatcold_raw,1081.7678204455567,2025_H2
+val,2024-12,2025-10,10,North,Institutional,UPS / Solar,856.0,sarimax_temp_heatcold_raw,1051.93179691141,2025_H2
+val,2024-12,2025-11,11,North,Institutional,UPS / Solar,956.0,sarimax_temp_heatcold_raw,1099.8052117625061,2025_H2
+val,2024-12,2025-12,12,North,Institutional,UPS / Solar,926.0,sarimax_temp_heatcold_raw,1033.3812998950127,2025_H2
+val,2024-12,2025-01,1,North,OEM,Automotive,2926.0,sarimax_temp_heatcold_raw,2332.401062057159,2025_H1
+val,2024-12,2025-02,2,North,OEM,Automotive,2850.0,sarimax_temp_heatcold_raw,2146.4914716708954,2025_H1
+val,2024-12,2025-03,3,North,OEM,Automotive,3203.0,sarimax_temp_heatcold_raw,2422.283857222579,2025_H1
+val,2024-12,2025-04,4,North,OEM,Automotive,3193.0,sarimax_temp_heatcold_raw,2374.2839819978085,2025_H1
+val,2024-12,2025-05,5,North,OEM,Automotive,3271.0,sarimax_temp_heatcold_raw,2482.043223296477,2025_H1
+val,2024-12,2025-06,6,North,OEM,Automotive,3719.0,sarimax_temp_heatcold_raw,2563.68610623936,2025_H1
+val,2024-12,2025-07,7,North,OEM,Automotive,2629.0,sarimax_temp_heatcold_raw,2282.8408054243514,2025_H2
+val,2024-12,2025-08,8,North,OEM,Automotive,3210.0,sarimax_temp_heatcold_raw,2413.886062780259,2025_H2
+val,2024-12,2025-09,9,North,OEM,Automotive,3175.0,sarimax_temp_heatcold_raw,2523.1434976710375,2025_H2
+val,2024-12,2025-10,10,North,OEM,Automotive,3271.0,sarimax_temp_heatcold_raw,2672.940264831629,2025_H2
+val,2024-12,2025-11,11,North,OEM,Automotive,3556.0,sarimax_temp_heatcold_raw,2611.275305831193,2025_H2
+val,2024-12,2025-12,12,North,OEM,Automotive,3254.0,sarimax_temp_heatcold_raw,2858.654894573857,2025_H2
+val,2024-12,2025-01,1,North,OEM,Motorcycle,4303.0,sarimax_temp_heatcold_raw,3949.7578757760903,2025_H1
+val,2024-12,2025-02,2,North,OEM,Motorcycle,4957.0,sarimax_temp_heatcold_raw,5186.74835045283,2025_H1
+val,2024-12,2025-03,3,North,OEM,Motorcycle,5285.0,sarimax_temp_heatcold_raw,4263.651564317293,2025_H1
+val,2024-12,2025-04,4,North,OEM,Motorcycle,5149.0,sarimax_temp_heatcold_raw,5900.399031792162,2025_H1
+val,2024-12,2025-05,5,North,OEM,Motorcycle,5438.0,sarimax_temp_heatcold_raw,4210.09188672652,2025_H1
+val,2024-12,2025-06,6,North,OEM,Motorcycle,4902.0,sarimax_temp_heatcold_raw,6509.937349680892,2025_H1
+val,2024-12,2025-07,7,North,OEM,Motorcycle,4839.0,sarimax_temp_heatcold_raw,3801.88819723193,2025_H2
+val,2024-12,2025-08,8,North,OEM,Motorcycle,5078.0,sarimax_temp_heatcold_raw,6972.428493362925,2025_H2
+val,2024-12,2025-09,9,North,OEM,Motorcycle,5626.0,sarimax_temp_heatcold_raw,3866.265718637444,2025_H2
+val,2024-12,2025-10,10,North,OEM,Motorcycle,5499.0,sarimax_temp_heatcold_raw,7834.788498106058,2025_H2
+val,2024-12,2025-11,11,North,OEM,Motorcycle,5529.0,sarimax_temp_heatcold_raw,3845.8203537663653,2025_H2
+val,2024-12,2025-12,12,North,OEM,Motorcycle,5874.0,sarimax_temp_heatcold_raw,9406.299857663811,2025_H2
+val,2024-12,2025-01,1,South,Dealer,Automotive,10935.0,sarimax_temp_heatcold_raw,9532.08317196564,2025_H1
+val,2024-12,2025-02,2,South,Dealer,Automotive,10912.0,sarimax_temp_heatcold_raw,10409.015585431946,2025_H1
+val,2024-12,2025-03,3,South,Dealer,Automotive,9049.0,sarimax_temp_heatcold_raw,8764.68413333927,2025_H1
+val,2024-12,2025-04,4,South,Dealer,Automotive,9365.0,sarimax_temp_heatcold_raw,9974.743400707408,2025_H1
+val,2024-12,2025-05,5,South,Dealer,Automotive,9449.0,sarimax_temp_heatcold_raw,9463.525427181874,2025_H1
+val,2024-12,2025-06,6,South,Dealer,Automotive,11402.0,sarimax_temp_heatcold_raw,9847.437729944957,2025_H1
+val,2024-12,2025-07,7,South,Dealer,Automotive,9343.0,sarimax_temp_heatcold_raw,9230.612351929365,2025_H2
+val,2024-12,2025-08,8,South,Dealer,Automotive,9127.0,sarimax_temp_heatcold_raw,9984.733411403628,2025_H2
+val,2024-12,2025-09,9,South,Dealer,Automotive,9173.0,sarimax_temp_heatcold_raw,8910.005102870911,2025_H2
+val,2024-12,2025-10,10,South,Dealer,Automotive,9253.0,sarimax_temp_heatcold_raw,9313.33468033068,2025_H2
+val,2024-12,2025-11,11,South,Dealer,Automotive,9995.0,sarimax_temp_heatcold_raw,10057.017214908916,2025_H2
+val,2024-12,2025-12,12,South,Dealer,Automotive,10415.0,sarimax_temp_heatcold_raw,12032.435677009913,2025_H2
+val,2024-12,2025-01,1,South,Dealer,Motorcycle,8323.0,sarimax_temp_heatcold_raw,7827.363353973199,2025_H1
+val,2024-12,2025-02,2,South,Dealer,Motorcycle,8084.0,sarimax_temp_heatcold_raw,7670.131834180188,2025_H1
+val,2024-12,2025-03,3,South,Dealer,Motorcycle,7190.0,sarimax_temp_heatcold_raw,7454.857288172145,2025_H1
+val,2024-12,2025-04,4,South,Dealer,Motorcycle,7917.0,sarimax_temp_heatcold_raw,7184.5012878821,2025_H1
+val,2024-12,2025-05,5,South,Dealer,Motorcycle,7523.0,sarimax_temp_heatcold_raw,6915.451218927594,2025_H1
+val,2024-12,2025-06,6,South,Dealer,Motorcycle,8633.0,sarimax_temp_heatcold_raw,7330.453930053741,2025_H1
+val,2024-12,2025-07,7,South,Dealer,Motorcycle,7821.0,sarimax_temp_heatcold_raw,6984.514033873474,2025_H2
+val,2024-12,2025-08,8,South,Dealer,Motorcycle,7705.0,sarimax_temp_heatcold_raw,6683.231789686303,2025_H2
+val,2024-12,2025-09,9,South,Dealer,Motorcycle,8180.0,sarimax_temp_heatcold_raw,7188.347025904028,2025_H2
+val,2024-12,2025-10,10,South,Dealer,Motorcycle,7682.0,sarimax_temp_heatcold_raw,8177.036590971144,2025_H2
+val,2024-12,2025-11,11,South,Dealer,Motorcycle,7930.0,sarimax_temp_heatcold_raw,6571.098486944413,2025_H2
+val,2024-12,2025-12,12,South,Dealer,Motorcycle,8273.0,sarimax_temp_heatcold_raw,7260.318641602796,2025_H2
+val,2024-12,2025-01,1,South,Dealer,Truck / Tractor,1219.0,sarimax_temp_heatcold_raw,1203.502243365177,2025_H1
+val,2024-12,2025-02,2,South,Dealer,Truck / Tractor,1427.0,sarimax_temp_heatcold_raw,1164.2791575292329,2025_H1
+val,2024-12,2025-03,3,South,Dealer,Truck / Tractor,1269.0,sarimax_temp_heatcold_raw,1068.2516508948213,2025_H1
+val,2024-12,2025-04,4,South,Dealer,Truck / Tractor,1186.0,sarimax_temp_heatcold_raw,1182.1904460273354,2025_H1
+val,2024-12,2025-05,5,South,Dealer,Truck / Tractor,1244.0,sarimax_temp_heatcold_raw,1192.3497324084362,2025_H1
+val,2024-12,2025-06,6,South,Dealer,Truck / Tractor,1258.0,sarimax_temp_heatcold_raw,1307.1626888219093,2025_H1
+val,2024-12,2025-07,7,South,Dealer,Truck / Tractor,1358.0,sarimax_temp_heatcold_raw,1302.1840346215715,2025_H2
+val,2024-12,2025-08,8,South,Dealer,Truck / Tractor,1252.0,sarimax_temp_heatcold_raw,1247.7284767770172,2025_H2
+val,2024-12,2025-09,9,South,Dealer,Truck / Tractor,1256.0,sarimax_temp_heatcold_raw,1395.6761598489372,2025_H2
+val,2024-12,2025-10,10,South,Dealer,Truck / Tractor,1225.0,sarimax_temp_heatcold_raw,1355.8250034726661,2025_H2
+val,2024-12,2025-11,11,South,Dealer,Truck / Tractor,1357.0,sarimax_temp_heatcold_raw,1373.1539785760083,2025_H2
+val,2024-12,2025-12,12,South,Dealer,Truck / Tractor,1254.0,sarimax_temp_heatcold_raw,1462.398788495654,2025_H2
+val,2024-12,2025-01,1,South,Dealer,UPS / Solar,7208.0,sarimax_temp_heatcold_raw,7315.930436824463,2025_H1
+val,2024-12,2025-02,2,South,Dealer,UPS / Solar,7601.0,sarimax_temp_heatcold_raw,7483.056860536379,2025_H1
+val,2024-12,2025-03,3,South,Dealer,UPS / Solar,8585.0,sarimax_temp_heatcold_raw,8419.459289918073,2025_H1
+val,2024-12,2025-04,4,South,Dealer,UPS / Solar,7946.0,sarimax_temp_heatcold_raw,9409.424357385657,2025_H1
+val,2024-12,2025-05,5,South,Dealer,UPS / Solar,8604.0,sarimax_temp_heatcold_raw,9670.467226878935,2025_H1
+val,2024-12,2025-06,6,South,Dealer,UPS / Solar,8542.0,sarimax_temp_heatcold_raw,10131.38691113478,2025_H1
+val,2024-12,2025-07,7,South,Dealer,UPS / Solar,8792.0,sarimax_temp_heatcold_raw,10300.554130136763,2025_H2
+val,2024-12,2025-08,8,South,Dealer,UPS / Solar,8664.0,sarimax_temp_heatcold_raw,10898.53384874668,2025_H2
+val,2024-12,2025-09,9,South,Dealer,UPS / Solar,7523.0,sarimax_temp_heatcold_raw,9737.657032125324,2025_H2
+val,2024-12,2025-10,10,South,Dealer,UPS / Solar,7615.0,sarimax_temp_heatcold_raw,10479.274636837548,2025_H2
+val,2024-12,2025-11,11,South,Dealer,UPS / Solar,6912.0,sarimax_temp_heatcold_raw,8792.917515300858,2025_H2
+val,2024-12,2025-12,12,South,Dealer,UPS / Solar,7331.0,sarimax_temp_heatcold_raw,9750.298907547633,2025_H2
+val,2024-12,2025-01,1,South,Export,Automotive,405.0,sarimax_temp_heatcold_raw,351.33117101595326,2025_H1
+val,2024-12,2025-02,2,South,Export,Automotive,474.0,sarimax_temp_heatcold_raw,484.168443355923,2025_H1
+val,2024-12,2025-03,3,South,Export,Automotive,406.0,sarimax_temp_heatcold_raw,468.2893333168357,2025_H1
+val,2024-12,2025-04,4,South,Export,Automotive,418.0,sarimax_temp_heatcold_raw,492.65258820276017,2025_H1
+val,2024-12,2025-05,5,South,Export,Automotive,474.0,sarimax_temp_heatcold_raw,506.6373749204685,2025_H1
+val,2024-12,2025-06,6,South,Export,Automotive,447.0,sarimax_temp_heatcold_raw,474.5932147628066,2025_H1
+val,2024-12,2025-07,7,South,Export,Automotive,434.0,sarimax_temp_heatcold_raw,475.6621676520436,2025_H2
+val,2024-12,2025-08,8,South,Export,Automotive,428.0,sarimax_temp_heatcold_raw,531.5012809727536,2025_H2
+val,2024-12,2025-09,9,South,Export,Automotive,439.0,sarimax_temp_heatcold_raw,518.0609298390295,2025_H2
+val,2024-12,2025-10,10,South,Export,Automotive,433.0,sarimax_temp_heatcold_raw,518.0698219829098,2025_H2
+val,2024-12,2025-11,11,South,Export,Automotive,466.0,sarimax_temp_heatcold_raw,532.1300829868987,2025_H2
+val,2024-12,2025-12,12,South,Export,Automotive,464.0,sarimax_temp_heatcold_raw,543.0085528708626,2025_H2
+val,2024-12,2025-01,1,South,Institutional,UPS / Solar,667.0,sarimax_temp_heatcold_raw,635.1513625702986,2025_H1
+val,2024-12,2025-02,2,South,Institutional,UPS / Solar,729.0,sarimax_temp_heatcold_raw,686.4518480498241,2025_H1
+val,2024-12,2025-03,3,South,Institutional,UPS / Solar,745.0,sarimax_temp_heatcold_raw,734.0762220721742,2025_H1
+val,2024-12,2025-04,4,South,Institutional,UPS / Solar,712.0,sarimax_temp_heatcold_raw,753.8744132517332,2025_H1
+val,2024-12,2025-05,5,South,Institutional,UPS / Solar,718.0,sarimax_temp_heatcold_raw,783.6097189264372,2025_H1
+val,2024-12,2025-06,6,South,Institutional,UPS / Solar,836.0,sarimax_temp_heatcold_raw,824.6203853268379,2025_H1
+val,2024-12,2025-07,7,South,Institutional,UPS / Solar,804.0,sarimax_temp_heatcold_raw,796.3823127532303,2025_H2
+val,2024-12,2025-08,8,South,Institutional,UPS / Solar,755.0,sarimax_temp_heatcold_raw,771.0895425248256,2025_H2
+val,2024-12,2025-09,9,South,Institutional,UPS / Solar,758.0,sarimax_temp_heatcold_raw,779.1759862518835,2025_H2
+val,2024-12,2025-10,10,South,Institutional,UPS / Solar,631.0,sarimax_temp_heatcold_raw,769.0071338160458,2025_H2
+val,2024-12,2025-11,11,South,Institutional,UPS / Solar,691.0,sarimax_temp_heatcold_raw,754.4272247060552,2025_H2
+val,2024-12,2025-12,12,South,Institutional,UPS / Solar,689.0,sarimax_temp_heatcold_raw,707.6333884178684,2025_H2
+val,2024-12,2025-01,1,South,OEM,Automotive,2131.0,sarimax_temp_heatcold_raw,1912.0308252817858,2025_H1
+val,2024-12,2025-02,2,South,OEM,Automotive,2263.0,sarimax_temp_heatcold_raw,1762.90154033086,2025_H1
+val,2024-12,2025-03,3,South,OEM,Automotive,2235.0,sarimax_temp_heatcold_raw,1977.920684299031,2025_H1
+val,2024-12,2025-04,4,South,OEM,Automotive,2416.0,sarimax_temp_heatcold_raw,1891.8853200980875,2025_H1
+val,2024-12,2025-05,5,South,OEM,Automotive,2533.0,sarimax_temp_heatcold_raw,2042.1768903570714,2025_H1
+val,2024-12,2025-06,6,South,OEM,Automotive,2616.0,sarimax_temp_heatcold_raw,2109.53171966964,2025_H1
+val,2024-12,2025-07,7,South,OEM,Automotive,2172.0,sarimax_temp_heatcold_raw,2024.8651563484875,2025_H2
+val,2024-12,2025-08,8,South,OEM,Automotive,2414.0,sarimax_temp_heatcold_raw,1997.1251395510476,2025_H2
+val,2024-12,2025-09,9,South,OEM,Automotive,2275.0,sarimax_temp_heatcold_raw,2033.5528998097159,2025_H2
+val,2024-12,2025-10,10,South,OEM,Automotive,2612.0,sarimax_temp_heatcold_raw,2267.8805300545932,2025_H2
+val,2024-12,2025-11,11,South,OEM,Automotive,2546.0,sarimax_temp_heatcold_raw,2214.5825235320267,2025_H2
+val,2024-12,2025-12,12,South,OEM,Automotive,2470.0,sarimax_temp_heatcold_raw,2370.00128538615,2025_H2
+val,2024-12,2025-01,1,South,OEM,Motorcycle,3216.0,sarimax_temp_heatcold_raw,2951.0,2025_H1
+val,2024-12,2025-02,2,South,OEM,Motorcycle,3733.0,sarimax_temp_heatcold_raw,2739.0,2025_H1
+val,2024-12,2025-03,3,South,OEM,Motorcycle,4154.0,sarimax_temp_heatcold_raw,3360.0,2025_H1
+val,2024-12,2025-04,4,South,OEM,Motorcycle,3922.0,sarimax_temp_heatcold_raw,2924.0,2025_H1
+val,2024-12,2025-05,5,South,OEM,Motorcycle,3843.0,sarimax_temp_heatcold_raw,3144.0,2025_H1
+val,2024-12,2025-06,6,South,OEM,Motorcycle,3825.0,sarimax_temp_heatcold_raw,2925.0,2025_H1
+val,2024-12,2025-07,7,South,OEM,Motorcycle,3673.0,sarimax_temp_heatcold_raw,3000.0,2025_H2
+val,2024-12,2025-08,8,South,OEM,Motorcycle,3700.0,sarimax_temp_heatcold_raw,2868.0,2025_H2
+val,2024-12,2025-09,9,South,OEM,Motorcycle,4024.0,sarimax_temp_heatcold_raw,3012.0,2025_H2
+val,2024-12,2025-10,10,South,OEM,Motorcycle,4223.0,sarimax_temp_heatcold_raw,3391.0,2025_H2
+val,2024-12,2025-11,11,South,OEM,Motorcycle,4147.0,sarimax_temp_heatcold_raw,3324.0,2025_H2
+val,2024-12,2025-12,12,South,OEM,Motorcycle,4233.0,sarimax_temp_heatcold_raw,3853.0,2025_H2
+val,2024-12,2025-01,1,West,Dealer,Automotive,6408.0,sarimax_temp_heatcold_raw,6409.583917389768,2025_H1
+val,2024-12,2025-02,2,West,Dealer,Automotive,6187.0,sarimax_temp_heatcold_raw,6172.4303440079975,2025_H1
+val,2024-12,2025-03,3,West,Dealer,Automotive,5388.0,sarimax_temp_heatcold_raw,5217.24974522406,2025_H1
+val,2024-12,2025-04,4,West,Dealer,Automotive,5795.0,sarimax_temp_heatcold_raw,5392.347279479405,2025_H1
+val,2024-12,2025-05,5,West,Dealer,Automotive,5681.0,sarimax_temp_heatcold_raw,5604.492866667648,2025_H1
+val,2024-12,2025-06,6,West,Dealer,Automotive,6296.0,sarimax_temp_heatcold_raw,5675.706097657619,2025_H1
+val,2024-12,2025-07,7,West,Dealer,Automotive,5851.0,sarimax_temp_heatcold_raw,5707.782869312495,2025_H2
+val,2024-12,2025-08,8,West,Dealer,Automotive,5221.0,sarimax_temp_heatcold_raw,5362.923026819182,2025_H2
+val,2024-12,2025-09,9,West,Dealer,Automotive,5260.0,sarimax_temp_heatcold_raw,5217.595082509692,2025_H2
+val,2024-12,2025-10,10,West,Dealer,Automotive,5416.0,sarimax_temp_heatcold_raw,5579.36485380534,2025_H2
+val,2024-12,2025-11,11,West,Dealer,Automotive,6133.0,sarimax_temp_heatcold_raw,5943.908641346239,2025_H2
+val,2024-12,2025-12,12,West,Dealer,Automotive,5819.0,sarimax_temp_heatcold_raw,6486.044035800298,2025_H2
+val,2024-12,2025-01,1,West,Dealer,Motorcycle,4548.0,sarimax_temp_heatcold_raw,4582.520270760493,2025_H1
+val,2024-12,2025-02,2,West,Dealer,Motorcycle,4986.0,sarimax_temp_heatcold_raw,4470.445049595464,2025_H1
+val,2024-12,2025-03,3,West,Dealer,Motorcycle,4464.0,sarimax_temp_heatcold_raw,4596.804394068327,2025_H1
+val,2024-12,2025-04,4,West,Dealer,Motorcycle,4866.0,sarimax_temp_heatcold_raw,4358.852655050349,2025_H1
+val,2024-12,2025-05,5,West,Dealer,Motorcycle,4118.0,sarimax_temp_heatcold_raw,4713.800201852453,2025_H1
+val,2024-12,2025-06,6,West,Dealer,Motorcycle,4951.0,sarimax_temp_heatcold_raw,4705.732643489609,2025_H1
+val,2024-12,2025-07,7,West,Dealer,Motorcycle,4612.0,sarimax_temp_heatcold_raw,4708.3286519560415,2025_H2
+val,2024-12,2025-08,8,West,Dealer,Motorcycle,4498.0,sarimax_temp_heatcold_raw,4359.589188409858,2025_H2
+val,2024-12,2025-09,9,West,Dealer,Motorcycle,4873.0,sarimax_temp_heatcold_raw,4368.285247463237,2025_H2
+val,2024-12,2025-10,10,West,Dealer,Motorcycle,4708.0,sarimax_temp_heatcold_raw,4761.312729868202,2025_H2
+val,2024-12,2025-11,11,West,Dealer,Motorcycle,4595.0,sarimax_temp_heatcold_raw,4294.878605009703,2025_H2
+val,2024-12,2025-12,12,West,Dealer,Motorcycle,4633.0,sarimax_temp_heatcold_raw,4758.520254171665,2025_H2
+val,2024-12,2025-01,1,West,Dealer,Truck / Tractor,741.0,sarimax_temp_heatcold_raw,825.4766104675715,2025_H1
+val,2024-12,2025-02,2,West,Dealer,Truck / Tractor,786.0,sarimax_temp_heatcold_raw,785.244156846374,2025_H1
+val,2024-12,2025-03,3,West,Dealer,Truck / Tractor,659.0,sarimax_temp_heatcold_raw,737.1306972729241,2025_H1
+val,2024-12,2025-04,4,West,Dealer,Truck / Tractor,694.0,sarimax_temp_heatcold_raw,790.0718941802631,2025_H1
+val,2024-12,2025-05,5,West,Dealer,Truck / Tractor,710.0,sarimax_temp_heatcold_raw,763.944939411305,2025_H1
+val,2024-12,2025-06,6,West,Dealer,Truck / Tractor,766.0,sarimax_temp_heatcold_raw,789.8080487612667,2025_H1
+val,2024-12,2025-07,7,West,Dealer,Truck / Tractor,708.0,sarimax_temp_heatcold_raw,766.304993749857,2025_H2
+val,2024-12,2025-08,8,West,Dealer,Truck / Tractor,721.0,sarimax_temp_heatcold_raw,784.260477160848,2025_H2
+val,2024-12,2025-09,9,West,Dealer,Truck / Tractor,708.0,sarimax_temp_heatcold_raw,770.5139554901039,2025_H2
+val,2024-12,2025-10,10,West,Dealer,Truck / Tractor,730.0,sarimax_temp_heatcold_raw,824.7441536608246,2025_H2
+val,2024-12,2025-11,11,West,Dealer,Truck / Tractor,785.0,sarimax_temp_heatcold_raw,780.3316024566155,2025_H2
+val,2024-12,2025-12,12,West,Dealer,Truck / Tractor,787.0,sarimax_temp_heatcold_raw,845.2012789848213,2025_H2
+val,2024-12,2025-01,1,West,Dealer,UPS / Solar,4369.0,sarimax_temp_heatcold_raw,4320.589851976096,2025_H1
+val,2024-12,2025-02,2,West,Dealer,UPS / Solar,4056.0,sarimax_temp_heatcold_raw,4314.645824023294,2025_H1
+val,2024-12,2025-03,3,West,Dealer,UPS / Solar,4793.0,sarimax_temp_heatcold_raw,4698.329225793702,2025_H1
+val,2024-12,2025-04,4,West,Dealer,UPS / Solar,4779.0,sarimax_temp_heatcold_raw,5265.816812765942,2025_H1
+val,2024-12,2025-05,5,West,Dealer,UPS / Solar,5138.0,sarimax_temp_heatcold_raw,5509.968609519231,2025_H1
+val,2024-12,2025-06,6,West,Dealer,UPS / Solar,4788.0,sarimax_temp_heatcold_raw,5529.07873871729,2025_H1
+val,2024-12,2025-07,7,West,Dealer,UPS / Solar,5210.0,sarimax_temp_heatcold_raw,5732.7273906479495,2025_H2
+val,2024-12,2025-08,8,West,Dealer,UPS / Solar,5057.0,sarimax_temp_heatcold_raw,5832.4356450936475,2025_H2
+val,2024-12,2025-09,9,West,Dealer,UPS / Solar,4187.0,sarimax_temp_heatcold_raw,5404.993315733933,2025_H2
+val,2024-12,2025-10,10,West,Dealer,UPS / Solar,4637.0,sarimax_temp_heatcold_raw,5437.680825537843,2025_H2
+val,2024-12,2025-11,11,West,Dealer,UPS / Solar,4179.0,sarimax_temp_heatcold_raw,5058.47792022416,2025_H2
+val,2024-12,2025-12,12,West,Dealer,UPS / Solar,3841.0,sarimax_temp_heatcold_raw,5125.586111844293,2025_H2
+val,2024-12,2025-01,1,West,Export,Automotive,254.0,sarimax_temp_heatcold_raw,241.85362775903474,2025_H1
+val,2024-12,2025-02,2,West,Export,Automotive,283.0,sarimax_temp_heatcold_raw,261.1616332961738,2025_H1
+val,2024-12,2025-03,3,West,Export,Automotive,243.0,sarimax_temp_heatcold_raw,268.7466541324144,2025_H1
+val,2024-12,2025-04,4,West,Export,Automotive,262.0,sarimax_temp_heatcold_raw,250.52957487834433,2025_H1
+val,2024-12,2025-05,5,West,Export,Automotive,280.0,sarimax_temp_heatcold_raw,269.4418509140321,2025_H1
+val,2024-12,2025-06,6,West,Export,Automotive,258.0,sarimax_temp_heatcold_raw,271.8209021753772,2025_H1
+val,2024-12,2025-07,7,West,Export,Automotive,245.0,sarimax_temp_heatcold_raw,272.57995035478405,2025_H2
+val,2024-12,2025-08,8,West,Export,Automotive,252.0,sarimax_temp_heatcold_raw,289.78149245057034,2025_H2
+val,2024-12,2025-09,9,West,Export,Automotive,266.0,sarimax_temp_heatcold_raw,283.84873141069704,2025_H2
+val,2024-12,2025-10,10,West,Export,Automotive,262.0,sarimax_temp_heatcold_raw,290.86436084607345,2025_H2
+val,2024-12,2025-11,11,West,Export,Automotive,260.0,sarimax_temp_heatcold_raw,283.7104632588549,2025_H2
+val,2024-12,2025-12,12,West,Export,Automotive,266.0,sarimax_temp_heatcold_raw,283.65867615392364,2025_H2
+val,2024-12,2025-01,1,West,Institutional,UPS / Solar,374.0,sarimax_temp_heatcold_raw,452.4478966016257,2025_H1
+val,2024-12,2025-02,2,West,Institutional,UPS / Solar,428.0,sarimax_temp_heatcold_raw,460.0903973646306,2025_H1
+val,2024-12,2025-03,3,West,Institutional,UPS / Solar,407.0,sarimax_temp_heatcold_raw,484.5664971260224,2025_H1
+val,2024-12,2025-04,4,West,Institutional,UPS / Solar,436.0,sarimax_temp_heatcold_raw,515.9321976237405,2025_H1
+val,2024-12,2025-05,5,West,Institutional,UPS / Solar,426.0,sarimax_temp_heatcold_raw,545.1303475177942,2025_H1
+val,2024-12,2025-06,6,West,Institutional,UPS / Solar,475.0,sarimax_temp_heatcold_raw,614.3263733598477,2025_H1
+val,2024-12,2025-07,7,West,Institutional,UPS / Solar,479.0,sarimax_temp_heatcold_raw,582.8071372770883,2025_H2
+val,2024-12,2025-08,8,West,Institutional,UPS / Solar,446.0,sarimax_temp_heatcold_raw,549.9179003955509,2025_H2
+val,2024-12,2025-09,9,West,Institutional,UPS / Solar,409.0,sarimax_temp_heatcold_raw,574.195617944108,2025_H2
+val,2024-12,2025-10,10,West,Institutional,UPS / Solar,372.0,sarimax_temp_heatcold_raw,542.524886401597,2025_H2
+val,2024-12,2025-11,11,West,Institutional,UPS / Solar,424.0,sarimax_temp_heatcold_raw,583.9999201152958,2025_H2
+val,2024-12,2025-12,12,West,Institutional,UPS / Solar,420.0,sarimax_temp_heatcold_raw,563.9713399218675,2025_H2
+val,2024-12,2025-01,1,West,OEM,Automotive,1306.0,sarimax_temp_heatcold_raw,1245.5304757299548,2025_H1
+val,2024-12,2025-02,2,West,OEM,Automotive,1322.0,sarimax_temp_heatcold_raw,1171.6716789864506,2025_H1
+val,2024-12,2025-03,3,West,OEM,Automotive,1362.0,sarimax_temp_heatcold_raw,1277.5456147069503,2025_H1
+val,2024-12,2025-04,4,West,OEM,Automotive,1454.0,sarimax_temp_heatcold_raw,1328.338231837261,2025_H1
+val,2024-12,2025-05,5,West,OEM,Automotive,1573.0,sarimax_temp_heatcold_raw,1436.2370950464394,2025_H1
+val,2024-12,2025-06,6,West,OEM,Automotive,1610.0,sarimax_temp_heatcold_raw,1507.6371569153946,2025_H1
+val,2024-12,2025-07,7,West,OEM,Automotive,1310.0,sarimax_temp_heatcold_raw,1348.7635361745865,2025_H2
+val,2024-12,2025-08,8,West,OEM,Automotive,1343.0,sarimax_temp_heatcold_raw,1448.8049426864227,2025_H2
+val,2024-12,2025-09,9,West,OEM,Automotive,1400.0,sarimax_temp_heatcold_raw,1532.1131420859572,2025_H2
+val,2024-12,2025-10,10,West,OEM,Automotive,1495.0,sarimax_temp_heatcold_raw,1542.0233907631102,2025_H2
+val,2024-12,2025-11,11,West,OEM,Automotive,1542.0,sarimax_temp_heatcold_raw,1686.8790322785321,2025_H2
+val,2024-12,2025-12,12,West,OEM,Automotive,1508.0,sarimax_temp_heatcold_raw,1738.5417224769167,2025_H2
+val,2024-12,2025-01,1,West,OEM,Motorcycle,1772.0,sarimax_temp_heatcold_raw,2318.3043385670485,2025_H1
+val,2024-12,2025-02,2,West,OEM,Motorcycle,2179.0,sarimax_temp_heatcold_raw,2448.542827845823,2025_H1
+val,2024-12,2025-03,3,West,OEM,Motorcycle,2413.0,sarimax_temp_heatcold_raw,2711.821069884306,2025_H1
+val,2024-12,2025-04,4,West,OEM,Motorcycle,2374.0,sarimax_temp_heatcold_raw,2771.894506788983,2025_H1
+val,2024-12,2025-05,5,West,OEM,Motorcycle,2327.0,sarimax_temp_heatcold_raw,3030.8833420758992,2025_H1
+val,2024-12,2025-06,6,West,OEM,Motorcycle,2237.0,sarimax_temp_heatcold_raw,3093.895420920558,2025_H1
+val,2024-12,2025-07,7,West,OEM,Motorcycle,2023.0,sarimax_temp_heatcold_raw,3075.2904033536224,2025_H2
+val,2024-12,2025-08,8,West,OEM,Motorcycle,2182.0,sarimax_temp_heatcold_raw,3231.523148095775,2025_H2
+val,2024-12,2025-09,9,West,OEM,Motorcycle,2362.0,sarimax_temp_heatcold_raw,3402.4915850151965,2025_H2
+val,2024-12,2025-10,10,West,OEM,Motorcycle,2339.0,sarimax_temp_heatcold_raw,3563.7354429246598,2025_H2
+val,2024-12,2025-11,11,West,OEM,Motorcycle,2471.0,sarimax_temp_heatcold_raw,3854.7905767897864,2025_H2
+val,2024-12,2025-12,12,West,OEM,Motorcycle,2586.0,sarimax_temp_heatcold_raw,3972.5222658872863,2025_H2

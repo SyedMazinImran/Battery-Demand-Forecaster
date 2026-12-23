@@ -1,0 +1,38 @@
+{
+  "generated_at_utc": "2026-12-23T06:05:06.567120+00:00",
+  "source_csv": "battery_data_collectors/data/synthetic/modeling_dataset_2022_2026.csv",
+  "source_sha256": "460578e56f370b3aa05e43c27bebbb1130510369fae2100918ebe2e558696df5",
+  "protocol": {
+    "validation": {
+      "origin": "2024-12",
+      "target_start": "2025-01",
+      "target_end": "2025-12",
+      "horizon_months": 12
+    },
+    "test": {
+      "origin": "2025-12",
+      "target_start": "2026-01",
+      "target_end": "2026-11",
+      "horizon_months": 11
+    }
+  },
+  "method_definitions": {
+    "previous_month": "Fixed-origin persistence: last observed units_sold at origin month, held constant for all horizons (not a one-step actual lag_1 evaluation).",
+    "seasonal_naive": "Same month last year: actual units_sold at target month minus 12; always at or before origin for horizons <= 12.",
+    "trailing_3m_mean": "Mean units_sold over the three months ending at the origin month, held constant for all horizons.",
+    "series_mean": "Mean units_sold over all history up to and including the origin month."
+  },
+  "notes": [
+    "All baselines are fixed-origin multi-step forecasts, matching the model evaluation protocol.",
+    "The earlier ~7% previous-month WAPE was a rolling one-step diagnostic; fixed-origin multi-step errors can be higher and are the proper benchmark here.",
+    "Test results are split into pre-duty-change (2026-01..2026-06) and post-duty-change (2026-07..2026-11) periods.",
+    "No test-period information is used to fit or select baselines."
+  ],
+  "outputs": [
+    "baseline_predictions.csv",
+    "baseline_metrics_overall.csv",
+    "baseline_metrics_by_subperiod.csv",
+    "baseline_metrics_by_series.csv",
+    "baseline_metrics_by_horizon.csv"
+  ]
+}

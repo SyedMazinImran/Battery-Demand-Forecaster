@@ -190,6 +190,55 @@ def build_fbr_segment_duties(ext_dir: Path) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def build_pama_segment_features(ext_dir: Path) -> pd.DataFrame:
+    """Map real PAMA vehicle production & sales to battery sales segments."""
+    pama_path = ext_dir / "pama_monthly_production_sales.csv"
+    if not pama_path.exists():
+        raise FileNotFoundError(f"Missing {pama_path}. Run scripts/collect_pama_real.py first.")
+
+    pama = pd.read_csv(pama_path)
+    cat_to_seg = {
+        "passenger_cars": "Automotive",
+        "jeeps_pickups": "Automotive",
+        "two_three_wheelers": "Motorcycle",
+        "trucks": "Truck / Tractor",
+        "buses": "Truck / Tractor",
+        "farm_tractors": "Truck / Tractor",
+    }
+    pama["segment"] = pama["category"].map(cat_to_seg)
+    seg_df = (
+        pama.dropna(subset=["segment"])
+        .groupby(["year_month", "segment"], as_index=False)[["production_units", "sales_units"]]
+        .sum()
+        .rename(columns={"production_units": "pama_prod_units", "sales_units": "pama_sales_units"})
+        .sort_values(["segment", "year_month"])
+    )
+
+    grp = seg_df.groupby("segment")
+    seg_df["pama_prod_lag_1"] = grp["pama_prod_units"].shift(1)
+    seg_df["pama_sales_lag_1"] = grp["pama_sales_units"].shift(1)
+    seg_df["pama_prod_rolling_3m_lag_1"] = grp["pama_prod_units"].transform(
+        lambda s: s.shift(1).rolling(3, min_periods=1).mean().round(1)
+    )
+    seg_df["pama_sales_lag_12"] = grp["pama_sales_units"].shift(12)
+
+    tractors = (
+        pama[pama["category"] == "farm_tractors"][["year_month", "production_units"]]
+        .sort_values("year_month")
+    )
+    tractors["pama_tractors_lag_1"] = tractors["production_units"].shift(1)
+    tractors["segment"] = "Truck / Tractor"
+    seg_df = seg_df.merge(
+        tractors[["year_month", "segment", "pama_tractors_lag_1"]],
+        on=["year_month", "segment"],
+        how="left",
+    )
+    return seg_df[[
+        "year_month", "segment", "pama_prod_lag_1", "pama_sales_lag_1",
+        "pama_prod_rolling_3m_lag_1", "pama_sales_lag_12", "pama_tractors_lag_1",
+    ]]
+
+
 def build_modeling_table(
     sales_path: Path,
     ext_dir: Path,
@@ -216,20 +265,27 @@ def build_modeling_table(
         .mean()
         .rename(columns={"billed_in_iso": "year_month"})
     )
+    pama_seg = build_pama_segment_features(ext_dir)
 
     df = (
         sales[["year_month", "region", "channel", "segment", "units_sold", "sales_value_pkr"]]
         .merge(weather_reg.drop(columns=["is_synthetic"]), on=["year_month", "region"], how="left")
         .merge(ls_reg[["year_month", "region", "scheduled_hours_per_day", "actual_outage_hours_per_day"]],
                on=["year_month", "region"], how="left")
-        .merge(fbr_seg[["year_month", "segment", "customs_duty_pct", "lithium_ion_duty_pct"]],
+        .merge(fbr_seg[["year_month", "segment", "customs_duty_pct"]],
                on=["year_month", "segment"], how="left")
         .merge(fca_m, on="year_month", how="left")
+        .merge(pama_seg, on=["year_month", "segment"], how="left")
     )
 
-    # Export channel is driven by foreign demand, not domestic grid outages or NEPRA FCA
+    # Export channel is driven by foreign demand, not domestic grid outages, FCA, or domestic PAMA
     is_export = df["channel"] == "Export"
-    df.loc[is_export, ["scheduled_hours_per_day", "actual_outage_hours_per_day", "fca_rs_per_kwh"]] = np.nan
+    domestic_cols = [
+        "scheduled_hours_per_day", "actual_outage_hours_per_day", "fca_rs_per_kwh",
+        "pama_prod_lag_1", "pama_sales_lag_1", "pama_prod_rolling_3m_lag_1",
+        "pama_sales_lag_12", "pama_tractors_lag_1",
+    ]
+    df.loc[is_export, domestic_cols] = np.nan
 
     # Pakistan agricultural harvest calendar flags (Rabi wheat: Apr-May, Kharif: Oct-Nov)
     month_num = df["year_month"].str[-2:].astype(int)
@@ -247,8 +303,8 @@ def main() -> None:
     root = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--ext-dir", type=Path, default=root / "battery_data_collectors" / "data" / "external")
-    parser.add_argument("--sales-xlsx", type=Path, default=root / "data" / "synthetic" / "Dummy_sales_data.xlsx")
-    parser.add_argument("--out-dir", type=Path, default=root / "data" / "synthetic")
+    parser.add_argument("--sales-xlsx", type=Path, default=root / "battery_data_collectors" / "data" / "synthetic" / "Dummy_sales_data.xlsx")
+    parser.add_argument("--out-dir", type=Path, default=root / "battery_data_collectors" / "data" / "synthetic")
     parser.add_argument("--seed", type=int, default=SEED)
     args = parser.parse_args()
 

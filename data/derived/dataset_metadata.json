@@ -1,0 +1,100 @@
+{
+  "generated_at_utc": "2026-12-23T06:05:02.392061+00:00",
+  "source_csv": "battery_data_collectors/data/synthetic/modeling_dataset_2022_2026.csv",
+  "source_sha256": "460578e56f370b3aa05e43c27bebbb1130510369fae2100918ebe2e558696df5",
+  "source_size_bytes": 303133,
+  "validation_report": {
+    "rows": 1888,
+    "columns": 30,
+    "series": 32,
+    "months": 59,
+    "period_start": "2022-01",
+    "period_end": "2026-11",
+    "rows_per_month": 32,
+    "missing_counts": {
+      "scheduled_hours_per_day": 236,
+      "actual_outage_hours_per_day": 236,
+      "fca_rs_per_kwh": 936,
+      "pama_prod_lag_1": 708,
+      "pama_sales_lag_1": 708,
+      "pama_prod_rolling_3m_lag_1": 708,
+      "pama_sales_lag_12": 828,
+      "pama_tractors_lag_1": 1652,
+      "units_lag_1": 32,
+      "units_lag_12": 384
+    },
+    "split_rows": {
+      "test": 352,
+      "train": 1152,
+      "val": 384
+    },
+    "pama_source_verified": true,
+    "checks_passed": true
+  },
+  "target_definition": "Recorded monthly demand (units_sold), Regular orders only; 9 Tender / contract rows (~35,076 units, ~0.4%) are excluded and no stockout/returns adjustment is applied.",
+  "decisions": {
+    "tender_contract_rows": "Excluded; current Regular-only definition retained.",
+    "primary_evaluation_mode": "Operational (lag-2 PAMA, scheduled outages, as-of-origin weather/outage climatology).",
+    "oracle_comparison_mode": "Oracle uses realized target-month weather/outage and lag-1 PAMA for comparison only.",
+    "split": "Chronological 2022-01..2024-12 train / 2025-01..2025-12 validation / 2026-01..2026-11 test.",
+    "test_evaluation": "Single evaluation at origin 2025-12 after validation selection; report Jan-Jun and Jul-Nov separately."
+  },
+  "derived_columns": {
+    "pama_prod_lag_2": "PAMA production shifted 2 months within segment (source t-2), masked to Export/UPS-Solar NaN.",
+    "pama_sales_lag_2": "PAMA sales shifted 2 months within segment (source t-2), masked to Export/UPS-Solar NaN.",
+    "pama_prod_rolling_3m_lag_2": "Mean of PAMA production for source months t-2..t-4, masked to Export/UPS-Solar NaN.",
+    "units_prev_3m_mean": "Per-series mean of prior 3 months (t-3..t-1), for baseline helper only.",
+    "units_origin": "Per-series units_sold at forecast origin month (direct-horizon table).",
+    "units_trailing_3m_mean": "Per-series mean of origin T-2..T (direct-horizon table).",
+    "units_trailing_6m_mean": "Per-series mean of origin T-5..T (direct-horizon table)."
+  },
+  "scenarios": {
+    "baseline_val_2025": {
+      "split": "validation",
+      "origin": "2024-12",
+      "target_start": "2025-01",
+      "target_end": "2025-12",
+      "duty_mode": "scheduled"
+    },
+    "baseline_test_2026": {
+      "split": "test",
+      "origin": "2025-12",
+      "target_start": "2026-01",
+      "target_end": "2026-11",
+      "duty_mode": "scheduled"
+    },
+    "policy_duty_frozen_test_2026": {
+      "split": "test",
+      "origin": "2025-12",
+      "target_start": "2026-01",
+      "target_end": "2026-11",
+      "duty_mode": "frozen"
+    }
+  },
+  "artifact_notes": {
+    "train_features.csv": "As-observed month-grain train view with realized historical feature values; fit/diagnostics and oracle comparison.",
+    "val_features.csv": "As-observed month-grain validation view with realized values; oracle comparison and diagnostics.",
+    "test_features.csv": "As-observed month-grain test view with realized values; single final oracle comparison only.",
+    "scenario_exog.csv": "Operational as-of-origin scenario values for validation/test forecast origins; scenario assumptions and is_forecast=True.",
+    "direct_horizon_train.csv": "Operational direct multi-horizon training examples (targets inside train, origins 2022-12..2024-11, features known at origin).",
+    "direct_horizon_val.csv": "Operational direct multi-horizon validation examples at origin 2024-12 (horizons 1..12).",
+    "direct_horizon_test.csv": "Operational direct multi-horizon test examples at origin 2025-12 (horizons 1..11)."
+  },
+  "base_dependencies": {
+    "pyarrow": "not-installed; derived artifacts are written as CSV"
+  },
+  "package_versions": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit-learn": "not-installed",
+    "xgboost": "3.4.1",
+    "statsmodels": "0.15.0"
+  },
+  "limitations": [
+    "Sales and load-shedding are synthetic; import duties are backfilled before FY2025-26.",
+    "Channel and segment are structurally confounded; structural missingness can act as an identifier proxy.",
+    "PAMA is segment-month level and identical across regions; it cannot explain regional differences.",
+    "Only 59 total months exist (36 training months), so seasonal models are data-limited.",
+    "Post-test refit through 2026-11 is for production use after the single test evaluation, not for tuning."
+  ]
+}

@@ -1,0 +1,13 @@
+year_month,region,channel,segment,units_sold,horizon,prediction
+2025-01,Central,Dealer,Automotive,14056,1,13885.897843548975
+2025-02,Central,Dealer,Automotive,13762,2,13442.884305158645
+2025-03,Central,Dealer,Automotive,11693,3,11225.918584396666
+2025-04,Central,Dealer,Automotive,12199,4,11765.165150747978
+2025-05,Central,Dealer,Automotive,11677,5,12124.468733891532
+2025-06,Central,Dealer,Automotive,13221,6,11603.738505465699
+2025-07,Central,Dealer,Automotive,11843,7,11453.362495340973
+2025-08,Central,Dealer,Automotive,11720,8,10956.772943953354
+2025-09,Central,Dealer,Automotive,10750,9,11152.543585310514
+2025-10,Central,Dealer,Automotive,11686,10,11516.975137519317
+2025-11,Central,Dealer,Automotive,12500,11,11585.16530727792
+2025-12,Central,Dealer,Automotive,12989,12,13082.201036003718

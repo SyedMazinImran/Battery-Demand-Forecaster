@@ -1,0 +1,26 @@
+{
+  "region": "Central",
+  "channel": "Dealer",
+  "segment": "Automotive",
+  "order": [
+    1,
+    1,
+    1
+  ],
+  "seasonal_order": [
+    0,
+    1,
+    1,
+    12
+  ],
+  "converged": true,
+  "warnings_count": 1,
+  "metrics": {
+    "n": 12,
+    "wape_pct": 4.17792045821375,
+    "mae": 515.6110901496863,
+    "rmse": 653.4181228684145,
+    "bias_pct": -2.904134055872345,
+    "monthly_aggregate_wape_pct": 4.17792045821375
+  }
+}
