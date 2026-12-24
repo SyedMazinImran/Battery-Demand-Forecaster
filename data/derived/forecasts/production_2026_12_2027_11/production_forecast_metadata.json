@@ -1,0 +1,96 @@
+{
+  "status": "production_forecast_not_evaluation",
+  "generated_at_utc": "2026-12-24T05:35:51.648889+00:00",
+  "forecast_origin": "2026-11",
+  "target_start": "2026-12",
+  "target_end": "2027-11",
+  "horizon_months": 12,
+  "forecast_rows": 384,
+  "series": 32,
+  "frozen_config": {
+    "selected_model": "ensemble",
+    "sarimax_method": "sarimax_temp_raw",
+    "xgboost_method": "xgb_raw_core",
+    "weight_sarimax": 0.65,
+    "weight_xgboost": 0.35,
+    "sarimax_target_transform": "raw",
+    "sarimax_exog": [
+      "avg_temp_c"
+    ],
+    "sarimax_selected_order_counts": {
+      "(0, 1, 1) x (0, 1, 1, 12)": 31,
+      "(1, 1, 0) x (0, 1, 1, 12)": 1
+    },
+    "xgboost_target_transform": "raw",
+    "xgboost_features": [
+      "region",
+      "channel",
+      "segment",
+      "horizon",
+      "month_sin",
+      "month_cos",
+      "units_origin",
+      "units_trailing_3m_mean",
+      "units_trailing_6m_mean",
+      "units_lag_12",
+      "avg_temp_c",
+      "hot_days_gt_35c",
+      "cold_days_lt_10c",
+      "scheduled_hours_per_day",
+      "pama_prod_lag_2",
+      "pama_prod_rolling_3m_lag_2"
+    ],
+    "xgboost_params": {
+      "n_estimators": 300,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 1.0
+    }
+  },
+  "training_data": {
+    "source_sha256": "460578e56f370b3aa05e43c27bebbb1130510369fae2100918ebe2e558696df5",
+    "source_validation_passed": true,
+    "sarimax_history_start": "2022-01",
+    "sarimax_history_end": "2026-11",
+    "sarimax_history_months": 59,
+    "xgboost_refit_rows": 15936,
+    "xgboost_refit_origins": 47,
+    "xgboost_refit_origin_start": "2022-12",
+    "xgboost_refit_origin_end": "2026-10",
+    "xgboost_refit_target_end": "2026-11"
+  },
+  "scenario": {
+    "scenario_id": "production_2026_12_2027_11",
+    "file": "scenario_exog_production.csv",
+    "policy": "Operational as-of-origin assumptions using data <= 2026-11; no realized future values.",
+    "weather_and_outage": "Region/calendar climatology computed from data <= origin; Export outages remain NaN.",
+    "pama": "Persistence of latest lag-2 PAMA production values known at origin; UPS / Solar and Export remain NaN.",
+    "duty": "Customs duty frozen at origin-month rate; scenario only and not a model feature."
+  },
+  "sarimax_fit": {
+    "maxiter": 100,
+    "enforce_stationarity": false,
+    "enforce_invertibility": true,
+    "numerical_safeguard_reason": "Unconstrained refit on the 59-month history hit non-invertible boundary solutions for most series; invertibility is enforced for production only. Evaluation fits keep their original unconstrained settings.",
+    "fallback_series_count": 0,
+    "fallback_series": [],
+    "fit_log_file": "sarimax_production_fit_log.json"
+  },
+  "artifacts": {
+    "scenario_exog_production.csv": 324,
+    "direct_horizon_refit_full.csv": 15936,
+    "direct_horizon_future.csv": 384,
+    "production_forecasts.csv": 384,
+    "production_forecast_monthly_summary.csv": 12,
+    "production_forecast_series_summary.csv": 32,
+    "xgboost_production_feature_importance.csv": 16
+  },
+  "caveats": [
+    "This is a production refit for forward use, not an evaluation; it uses 2026 actuals including the test period.",
+    "It does not change the frozen 2026 test metrics in data/derived/experiments/final_test/.",
+    "The frozen validation-selected ensemble underperformed seasonal_naive on the 2026 test, especially post-duty; seasonal_naive is included here as a benchmark only.",
+    "Forecast target range is 2026-12..2027-11 so all frozen 12-month lag features are available from observed history through 2026-11."
+  ]
+}

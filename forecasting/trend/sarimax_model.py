@@ -78,6 +78,8 @@ def fit_sarimax(
     seasonal_order: tuple[int, int, int, int],
     target_transform: str,
     maxiter: int = 100,
+    enforce_stationarity: bool = False,
+    enforce_invertibility: bool = False,
 ):
     df = train_df.sort_values("year_month").reset_index(drop=True)
     idx = monthly_index(df["year_month"])
@@ -95,8 +97,8 @@ def fit_sarimax(
         order=order,
         seasonal_order=seasonal_order,
         trend="c",
-        enforce_stationarity=False,
-        enforce_invertibility=False,
+        enforce_stationarity=enforce_stationarity,
+        enforce_invertibility=enforce_invertibility,
     )
     with warnings.catch_warnings(record=True) as caught:
         warnings.simplefilter("always")
